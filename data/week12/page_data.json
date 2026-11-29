@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 238,
+"total": 276,
 "comm": null,
 "prev": 3468,
 "alive": true,
@@ -39,8 +39,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -76,8 +75,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -110,8 +108,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -129,8 +126,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -139,8 +135,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -170,12 +165,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -186,14 +189,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -209,22 +211,25 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -232,12 +237,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -248,18 +253,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -267,23 +271,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Ben",
 "champ": false,
-"total": 125,
+"total": 157,
 "comm": null,
 "prev": 3492,
 "alive": true,
@@ -292,24 +295,23 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -327,8 +329,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -389,8 +390,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -399,8 +400,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -418,8 +418,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -442,8 +441,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
@@ -469,8 +468,7 @@
 -9
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -496,14 +494,13 @@
 2
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -511,12 +508,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -527,18 +524,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -550,19 +546,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Ian",
 "champ": false,
-"total": 230,
+"total": 274,
 "comm": null,
 "prev": 3606,
 "alive": true,
@@ -585,24 +584,27 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -667,23 +669,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"77 rec yds",
+7
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -741,12 +742,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -757,14 +766,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -772,12 +780,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -788,12 +796,11 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -814,7 +821,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 183,
+"total": 210,
 "comm": null,
 "prev": 3256,
 "alive": true,
@@ -823,11 +830,16 @@
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "QB",
@@ -845,8 +857,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -939,8 +950,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -963,8 +974,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
@@ -984,12 +995,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -1000,14 +1019,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -1015,33 +1033,45 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"1 sacks",
+2
+],
+[
+"2 fum rec",
+4
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 }
 ]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 180,
+"total": 232,
 "comm": null,
 "prev": 3392,
 "alive": true,
@@ -1050,24 +1080,27 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "QB",
@@ -1085,8 +1118,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1156,8 +1188,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1166,8 +1197,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1185,8 +1215,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1216,11 +1245,16 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "K",
@@ -1236,7 +1270,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -1244,12 +1278,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -1260,18 +1294,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -1283,19 +1316,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 179,
+"total": 196,
 "comm": null,
 "prev": 3472,
 "alive": true,
@@ -1330,8 +1366,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1392,8 +1427,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -1402,8 +1437,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1421,8 +1455,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1466,7 +1499,7 @@
 "pos": "K",
 "name": "Dominik Zvada",
 "team": "NYG",
-"pts": 12,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -1478,18 +1511,17 @@
 3
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -1497,12 +1529,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -1513,18 +1545,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -1532,23 +1563,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 140,
+"total": 167,
 "comm": null,
 "prev": 2908,
 "alive": true,
@@ -1557,24 +1587,23 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -1592,8 +1621,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1639,18 +1667,25 @@
 6
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Josh Cameron",
 "team": "JAX",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"58 rec yds",
+5
+]
+],
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1668,8 +1703,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1678,23 +1712,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"77 rec yds",
+7
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1708,8 +1741,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1718,29 +1750,41 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Andres Borregales",
 "team": "NE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -1751,8 +1795,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -1776,8 +1819,8 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -1788,19 +1831,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Snipes",
 "champ": false,
-"total": 175,
+"total": 206,
 "comm": null,
 "prev": 3269,
 "alive": true,
@@ -1835,8 +1877,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1915,8 +1956,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1925,8 +1965,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -1935,8 +1975,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1972,19 +2011,26 @@
 -9
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -1995,14 +2041,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -2014,18 +2059,21 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -2033,19 +2081,18 @@
 0
 ],
 [
-"Trailing",
-0
+"Win",
+5
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 }
 ]
 },
 {
 "owner": "Bronson",
 "champ": false,
-"total": 208,
+"total": 246,
 "comm": null,
 "prev": 3182,
 "alive": true,
@@ -2080,8 +2127,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2156,8 +2202,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2166,8 +2211,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -2176,8 +2221,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -2207,7 +2252,7 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -2223,22 +2268,25 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -2246,12 +2294,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -2262,29 +2310,41 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"1 sacks",
+2
+],
+[
+"2 fum rec",
+4
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 }
 ]
 },
 {
 "owner": "Hummer",
 "champ": false,
-"total": 200,
+"total": 225,
 "comm": null,
 "prev": 3290,
 "alive": true,
@@ -2319,8 +2379,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2385,8 +2444,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -2395,8 +2454,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2414,8 +2472,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -2459,12 +2516,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -2475,8 +2540,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2496,18 +2560,31 @@
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"1 sacks",
+2
+],
+[
+"2 fum rec",
+4
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 }
 ]
 },
 {
 "owner": "Cobb",
 "champ": false,
-"total": 205,
+"total": 259,
 "comm": null,
 "prev": 3360,
 "alive": true,
@@ -2528,31 +2605,33 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -2582,11 +2661,15 @@
 "pos": "RB",
 "name": "Cam Skattebo",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"bd": [
+[
+"53 rush yds",
+5
+]
+],
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2618,8 +2701,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2628,8 +2710,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2638,8 +2719,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -2662,19 +2743,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -2685,14 +2774,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -2704,18 +2792,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -2723,12 +2814,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -2739,12 +2830,11 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2754,8 +2844,8 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -2766,19 +2856,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Nutting",
 "champ": false,
-"total": 154,
+"total": 204,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -2801,11 +2890,16 @@
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -2875,8 +2969,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2885,8 +2978,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -2895,8 +2988,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -2926,7 +3018,7 @@
 "pos": "K",
 "name": "Dominik Zvada",
 "team": "NYG",
-"pts": 12,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -2938,18 +3030,17 @@
 3
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -2965,22 +3056,25 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -2992,29 +3086,41 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 127,
+"total": 160,
 "comm": null,
 "prev": 3280,
 "alive": true,
@@ -3049,8 +3155,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3125,8 +3230,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3135,8 +3239,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -3166,12 +3270,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -3182,8 +3294,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -3192,14 +3303,13 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -3207,22 +3317,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -3234,19 +3343,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Romano",
 "champ": false,
-"total": 145,
+"total": 153,
 "comm": null,
 "prev": 3048,
 "alive": true,
@@ -3267,18 +3379,22 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -3301,8 +3417,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "RB",
@@ -3335,8 +3451,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3345,8 +3460,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3364,8 +3478,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3413,7 +3526,7 @@
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -3425,18 +3538,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -3444,16 +3560,15 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3463,8 +3578,8 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -3475,19 +3590,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 281,
+"total": 324,
 "comm": null,
 "prev": 3417,
 "alive": true,
@@ -3594,16 +3708,15 @@
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"77 rec yds",
+7
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3621,8 +3734,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3666,12 +3778,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -3682,24 +3802,32 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -3707,12 +3835,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -3723,19 +3851,18 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 184,
+"total": 220,
 "comm": null,
 "prev": 3106,
 "alive": true,
@@ -3770,8 +3897,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3832,8 +3958,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3842,8 +3967,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3861,8 +3985,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3885,14 +4008,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Dominik Zvada",
 "team": "NYG",
-"pts": 12,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -3904,23 +4027,30 @@
 3
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -3931,14 +4061,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -3946,12 +4075,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -3962,18 +4091,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -3985,19 +4113,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 201,
+"total": 211,
 "comm": null,
 "prev": 3208,
 "alive": true,
@@ -4032,8 +4163,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4131,8 +4261,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -4182,18 +4311,22 @@
 2
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4209,7 +4342,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -4217,12 +4350,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -4233,19 +4366,18 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 196,
+"total": 221,
 "comm": null,
 "prev": 3450,
 "alive": true,
@@ -4402,14 +4534,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -4425,16 +4556,19 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "K",
@@ -4448,14 +4582,13 @@
 4
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -4463,22 +4596,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -4486,19 +4618,18 @@
 0
 ],
 [
-"Trailing",
-0
+"Win",
+5
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 }
 ]
 },
 {
 "owner": "Kearney",
 "champ": false,
-"total": 248,
+"total": 302,
 "comm": null,
 "prev": 2948,
 "alive": true,
@@ -4519,31 +4650,33 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -4593,8 +4726,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4645,8 +4777,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -4674,8 +4806,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -4701,14 +4832,13 @@
 -9
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -4724,22 +4854,25 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -4747,22 +4880,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -4770,12 +4902,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -4786,19 +4918,18 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Paradis",
 "champ": false,
-"total": 247,
+"total": 299,
 "comm": null,
 "prev": 3294,
 "alive": true,
@@ -4833,8 +4964,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4892,20 +5022,23 @@
 "pos": "WR",
 "name": "Zay Flowers",
 "team": "BAL",
-"pts": 21,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"96 rec yds",
-9
+"5 catches",
+5
+],
+[
+"110 rec yds",
+11
 ],
 [
 "75-yd TD catch",
 12
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "WR",
@@ -4914,8 +5047,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4924,8 +5056,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -4941,30 +5073,29 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 25,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"4 catches",
-7
+"5 catches",
+9
 ],
 [
-"60 rec yds",
-11
+"73 rec yds",
+13
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -4976,23 +5107,34 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -5003,14 +5145,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -5018,12 +5159,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -5034,18 +5175,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -5057,19 +5197,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 232,
+"total": 255,
 "comm": null,
 "prev": 3185,
 "alive": true,
@@ -5104,8 +5247,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5179,8 +5321,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5189,8 +5330,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5208,8 +5348,7 @@
 14
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5242,14 +5381,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -5261,12 +5400,15 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -5286,7 +5428,7 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -5298,19 +5440,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 177,
+"total": 214,
 "comm": null,
 "prev": 2808,
 "alive": true,
@@ -5425,8 +5570,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5435,8 +5579,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -5464,14 +5608,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -5487,16 +5630,19 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "K",
@@ -5512,7 +5658,7 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -5520,22 +5666,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -5547,19 +5692,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Finger",
 "champ": false,
-"total": 130,
+"total": 137,
 "comm": null,
 "prev": 3347,
 "alive": true,
@@ -5594,8 +5742,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5684,8 +5831,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5713,8 +5859,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -5762,7 +5907,7 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -5770,23 +5915,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Adam",
 "champ": false,
-"total": 195,
+"total": 235,
 "comm": null,
 "prev": 3038,
 "alive": true,
@@ -5795,47 +5939,49 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -5914,23 +6060,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"77 rec yds",
+7
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5953,8 +6098,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
@@ -5974,17 +6119,22 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -5992,16 +6142,15 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6011,8 +6160,8 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -6023,19 +6172,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Pacman",
 "champ": false,
-"total": 200,
+"total": 204,
 "comm": null,
 "prev": 3107,
 "alive": true,
@@ -6070,8 +6218,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6145,8 +6292,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6155,8 +6301,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -6165,8 +6311,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -6199,14 +6345,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Riley Patterson",
 "team": "BAL",
-"pts": 14,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -6222,12 +6368,15 @@
 6
 ],
 [
+"missed 41-yd FG",
+-3
+],
+[
 "2 XP",
 2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
@@ -6247,7 +6396,7 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -6255,23 +6404,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Svendson",
 "champ": false,
-"total": 234,
+"total": 268,
 "comm": null,
 "prev": 3494,
 "alive": true,
@@ -6306,8 +6454,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6386,8 +6533,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6405,31 +6551,29 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 25,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"4 catches",
-7
+"5 catches",
+9
 ],
 [
-"60 rec yds",
-11
+"73 rec yds",
+13
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6438,8 +6582,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
@@ -6459,7 +6603,7 @@
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -6471,18 +6615,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -6494,18 +6641,21 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -6513,23 +6663,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tansey",
 "champ": false,
-"total": 166,
+"total": 207,
 "comm": null,
 "prev": 2913,
 "alive": true,
@@ -6564,8 +6713,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6587,8 +6735,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6649,8 +6796,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -6659,8 +6806,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6674,8 +6820,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6684,8 +6829,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "K",
@@ -6694,45 +6839,72 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Andres Borregales",
 "team": "NE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"1 sacks",
+2
+],
+[
+"2 fum rec",
+4
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 214,
+"total": 254,
 "comm": null,
 "prev": 2966,
 "alive": true,
@@ -6767,8 +6939,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6852,8 +7023,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6862,8 +7032,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6893,12 +7062,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -6909,8 +7086,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -6936,24 +7112,32 @@
 3
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -6961,23 +7145,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 221,
+"total": 264,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -6998,31 +7181,29 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7101,27 +7282,25 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Garrett Wilson",
 "team": "NYJ",
-"pts": 4,
+"pts": 6,
 "comm": null,
 "bd": [
 [
-"70 rec yds",
-7
+"94 rec yds",
+9
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -7144,14 +7323,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -7163,18 +7342,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -7190,22 +7372,25 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -7213,12 +7398,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -7229,18 +7414,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -7248,23 +7432,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 214,
+"total": 232,
 "comm": null,
 "prev": 2919,
 "alive": true,
@@ -7287,11 +7470,16 @@
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -7352,8 +7540,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -7371,8 +7559,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7381,8 +7568,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -7406,14 +7593,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -7425,12 +7611,15 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -7456,8 +7645,7 @@
 -9
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -7473,7 +7661,7 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -7485,19 +7673,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 231,
+"total": 274,
 "comm": null,
 "prev": 3307,
 "alive": true,
@@ -7532,8 +7723,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7607,8 +7797,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7617,8 +7806,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7627,8 +7815,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -7644,35 +7832,42 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 25,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"4 catches",
-7
+"5 catches",
+9
 ],
 [
-"60 rec yds",
-11
+"73 rec yds",
+13
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -7683,14 +7878,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -7702,18 +7896,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -7721,22 +7918,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -7748,19 +7944,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 162,
+"total": 194,
 "comm": null,
 "prev": 3334,
 "alive": true,
@@ -7795,8 +7994,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7894,8 +8092,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -7923,14 +8120,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -7942,12 +8138,15 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -7956,14 +8155,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -7971,12 +8170,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -7987,18 +8186,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -8010,19 +8208,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 166,
+"total": 194,
 "comm": null,
 "prev": 2945,
 "alive": true,
@@ -8043,31 +8244,29 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8090,8 +8289,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "RB",
@@ -8128,8 +8327,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8138,8 +8336,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -8157,8 +8355,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8202,7 +8399,7 @@
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -8214,18 +8411,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -8233,12 +8433,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -8249,18 +8449,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -8268,23 +8467,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Putin",
 "champ": false,
-"total": 256,
+"total": 272,
 "comm": null,
 "prev": 2971,
 "alive": true,
@@ -8394,8 +8592,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8413,8 +8610,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8458,12 +8654,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -8474,8 +8678,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8485,8 +8688,8 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -8497,18 +8700,17 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -8516,23 +8718,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 176,
+"total": 208,
 "comm": null,
 "prev": 3050,
 "alive": true,
@@ -8553,18 +8754,22 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -8634,27 +8839,29 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Zay Flowers",
 "team": "BAL",
-"pts": 21,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"96 rec yds",
-9
+"5 catches",
+5
+],
+[
+"110 rec yds",
+11
 ],
 [
 "75-yd TD catch",
 12
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "WR",
@@ -8663,8 +8870,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -8692,14 +8899,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -8711,12 +8917,15 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8742,14 +8951,13 @@
 -9
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -8757,22 +8965,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -8784,19 +8991,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Hurls",
 "champ": false,
-"total": 139,
+"total": 221,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -8805,47 +9015,49 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -8854,18 +9066,21 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Cam Skattebo",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"bd": [
+[
+"53 rush yds",
+5
+]
+],
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8887,8 +9102,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8897,27 +9111,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 12,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"71 rec yds",
-7
+"102 rec yds",
+10
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "WR",
@@ -8935,8 +9148,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8954,8 +9166,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8964,8 +9175,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -8989,19 +9200,26 @@
 4
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -9012,14 +9230,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -9027,12 +9244,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -9043,29 +9260,37 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Dogga",
 "champ": false,
-"total": 205,
+"total": 228,
 "comm": null,
 "prev": 2192,
 "alive": true,
@@ -9086,31 +9311,29 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9212,8 +9435,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9241,8 +9463,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9251,24 +9472,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -9276,12 +9502,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -9292,18 +9518,17 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -9311,23 +9536,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "TJP",
 "champ": false,
-"total": 150,
+"total": 187,
 "comm": null,
 "prev": 3331,
 "alive": true,
@@ -9362,8 +9586,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9413,8 +9636,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9465,8 +9687,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9475,8 +9696,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -9490,14 +9711,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -9509,12 +9729,15 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9528,24 +9751,32 @@
 4
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -9553,23 +9784,22 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Jori",
 "champ": false,
-"total": 199,
+"total": 240,
 "comm": null,
 "prev": 2529,
 "alive": false,
@@ -9604,8 +9834,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9642,8 +9871,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -9675,8 +9904,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9685,8 +9913,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "WR",
@@ -9695,31 +9923,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 25,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"4 catches",
-7
+"5 catches",
+9
 ],
 [
-"60 rec yds",
-11
+"73 rec yds",
+13
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9728,14 +9954,13 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -9751,16 +9976,19 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "K",
@@ -9774,14 +10002,13 @@
 4
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -9789,22 +10016,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -9816,19 +10042,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 104,
+"total": 165,
 "comm": null,
 "prev": 2837,
 "alive": false,
@@ -9837,34 +10066,42 @@
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -9873,8 +10110,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9906,8 +10142,7 @@
 6
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9916,8 +10151,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -9935,8 +10170,7 @@
 14
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9954,8 +10188,7 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9964,8 +10197,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -9989,8 +10222,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9999,8 +10231,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "K",
@@ -10026,24 +10258,32 @@
 -9
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -10055,19 +10295,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Shane H",
 "champ": false,
-"total": 200,
+"total": 244,
 "comm": null,
 "prev": 3018,
 "alive": false,
@@ -10090,11 +10333,16 @@
 "pos": "QB",
 "name": "Jayden Daniels",
 "team": "WAS",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -10152,35 +10400,33 @@
 "pos": "WR",
 "name": "Garrett Wilson",
 "team": "NYJ",
-"pts": 4,
+"pts": 6,
 "comm": null,
 "bd": [
 [
-"70 rec yds",
-7
+"94 rec yds",
+9
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"77 rec yds",
+7
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10189,8 +10435,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -10214,14 +10460,13 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -10237,16 +10482,19 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "K",
@@ -10260,14 +10508,13 @@
 4
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -10275,12 +10522,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -10291,29 +10538,37 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Moser",
 "champ": false,
-"total": 196,
+"total": 229,
 "comm": null,
 "prev": 2988,
 "alive": false,
@@ -10336,24 +10591,23 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10403,27 +10657,25 @@
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Garrett Wilson",
 "team": "NYJ",
-"pts": 4,
+"pts": 6,
 "comm": null,
 "bd": [
 [
-"70 rec yds",
-7
+"94 rec yds",
+9
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10432,8 +10684,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10442,8 +10693,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
@@ -10462,8 +10713,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -10489,12 +10740,20 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"30-yd FG",
+6
+],
+[
+"28-yd FG",
+3
 ],
 [
 "missed 62-yd FG",
@@ -10505,14 +10764,13 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q4 15:00",
-"on": true
+"game": "NYJ 23 @ MIA 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -10520,22 +10778,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -10543,12 +10800,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -10559,19 +10816,18 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 133,
+"total": 159,
 "comm": null,
 "prev": 2616,
 "alive": false,
@@ -10594,24 +10850,23 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 20,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"227 pass yds",
-7
+"258 pass yds",
+10
 ],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10704,8 +10959,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -10745,7 +11000,7 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -10761,22 +11016,25 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -10784,16 +11042,15 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -10814,7 +11071,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 218,
+"total": 252,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -10924,8 +11181,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10934,8 +11190,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "TE",
@@ -10958,8 +11214,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
@@ -10968,24 +11224,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 27,
+"pts": 36,
 "comm": null,
 "bd": [
 [
@@ -10993,12 +11254,12 @@
 5
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"2 INT",
-4
+"3 INT",
+6
 ],
 [
 "1 fum rec",
@@ -11009,29 +11270,37 @@
 12
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 187,
+"total": 204,
 "comm": null,
 "prev": 2800,
 "alive": false,
@@ -11066,8 +11335,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11104,8 +11372,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "WR",
@@ -11225,8 +11492,7 @@
 2
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11236,8 +11502,8 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -11248,18 +11514,17 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -11271,19 +11536,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 180,
+"total": 205,
 "comm": null,
 "prev": 2962,
 "alive": false,
@@ -11318,8 +11586,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11408,8 +11675,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11418,8 +11684,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11428,18 +11693,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NE @ LAC \u00b7 Sun 4:05 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"on": true
 },
 {
 "pos": "K",
@@ -11465,14 +11735,13 @@
 2
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 4,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -11480,22 +11749,21 @@
 0
 ],
 [
-"2 sacks",
-4
+"3 sacks",
+6
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -11507,19 +11775,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Lee",
 "champ": false,
-"total": 22,
+"total": 35,
 "comm": null,
 "prev": 2279,
 "alive": false,
@@ -11559,8 +11830,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "RB",
@@ -11688,7 +11959,7 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -11704,16 +11975,19 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
@@ -11748,7 +12022,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 210,
+"total": 273,
 "comm": null,
 "prev": 3026,
 "alive": false,
@@ -11783,8 +12057,7 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11814,11 +12087,15 @@
 "pos": "RB",
 "name": "Cam Skattebo",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"bd": [
+[
+"53 rush yds",
+5
+]
+],
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11850,27 +12127,25 @@
 7
 ]
 ],
-"game": "ATL 14 @ MIN 28 \u00b7 Q4 6:49",
-"on": true
+"game": "ATL 14 @ MIN 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 12,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"71 rec yds",
-7
+"102 rec yds",
+10
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "WR",
@@ -11879,8 +12154,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11908,8 +12182,7 @@
 5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11929,7 +12202,7 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 22,
+"pts": 35,
 "comm": null,
 "bd": [
 [
@@ -11945,32 +12218,44 @@
 6
 ],
 [
+"57-yd FG",
+12
+],
+[
 "missed 43-yd FG",
 -3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 24,
 "comm": null,
-"bd": [],
-"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"2 INT",
+4
+]
+],
+"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": -3,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -11982,19 +12267,22 @@
 2
 ],
 [
-"Trailing",
-0
+"67-yd def/ST TD",
+12
+],
+[
+"Win",
+5
 ]
 ],
-"game": "NYG 27 @ IND 30 \u00b7 Q4 7:45",
-"on": true
+"game": "NYG 34 @ IND 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 204,
+"total": 247,
 "comm": null,
 "prev": 2726,
 "alive": false,
@@ -12015,31 +12303,33 @@
 6
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 20,
+"pts": 45,
 "comm": null,
 "bd": [
 [
-"20 completions",
-5
+"26 completions",
+11
 ],
 [
-"244 pass yds",
-9
+"346 pass yds",
+19
 ],
 [
 "4-yd TD pass",
 6
+],
+[
+"32-yd TD pass",
+9
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "RB",
@@ -12100,27 +12390,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Chris Olave",
 "team": "NO",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"5 catches",
-5
+"7 catches",
+7
 ],
 [
-"75 rec yds",
-7
+"129 rec yds",
+12
 ]
 ],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -12129,8 +12418,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 19 \u00b7 Q4 4:17",
-"on": true
+"game": "NO 9 @ CIN 19 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12153,8 +12441,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"on": true
 },
 {
 "pos": "K",
@@ -12174,7 +12462,7 @@
 "pos": "K",
 "name": "Cam Little",
 "team": "JAX",
-"pts": 22,
+"pts": 28,
 "comm": null,
 "bd": [
 [
@@ -12186,18 +12474,21 @@
 6
 ],
 [
+"31-yd FG",
+6
+],
+[
 "4 XP",
 4
 ]
 ],
-"game": "TEN 20 @ JAX 34 \u00b7 Q4 7:28",
-"on": true
+"game": "TEN 20 @ JAX 37 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -12205,12 +12496,11 @@
 0
 ],
 [
-"Trailing",
-0
+"Win",
+5
 ]
 ],
-"game": "BAL 23 @ HOU 16 \u00b7 Q4 5:23",
-"on": true
+"game": "BAL 23 @ HOU 26 \u00b7 Final/OT"
 },
 {
 "pos": "DEF",
@@ -12472,49 +12762,49 @@
 "live": false
 },
 {
-"t": "NYG 27 @ IND 30",
-"s": "Q4 7:45",
-"live": true
+"t": "NYG 34 @ IND 30",
+"s": "Final",
+"live": false
 },
 {
 "t": "ATL 14 @ MIN 28",
-"s": "Q4 6:49",
-"live": true
-},
-{
-"t": "TEN 20 @ JAX 34",
-"s": "Q4 7:28",
-"live": true
-},
-{
-"t": "BAL 23 @ HOU 16",
-"s": "Q4 5:23",
-"live": true
-},
-{
-"t": "NO 3 @ CIN 19",
-"s": "Q4 4:17",
-"live": true
-},
-{
-"t": "NYJ 17 @ MIA 6",
-"s": "Q4 15:00",
-"live": true
-},
-{
-"t": "NE @ LAC",
-"s": "Sun 4:05 ET",
+"s": "Final",
 "live": false
 },
 {
-"t": "SEA @ SF",
-"s": "Sun 4:25 ET",
+"t": "TEN 20 @ JAX 37",
+"s": "Final",
 "live": false
 },
 {
-"t": "WAS @ ARI",
-"s": "Sun 4:25 ET",
+"t": "BAL 23 @ HOU 26",
+"s": "Final/OT",
 "live": false
+},
+{
+"t": "NO 9 @ CIN 19",
+"s": "Final",
+"live": false
+},
+{
+"t": "NYJ 23 @ MIA 12",
+"s": "Final",
+"live": false
+},
+{
+"t": "NE 7 @ LAC 7",
+"s": "Q2 13:27",
+"live": true
+},
+{
+"t": "SEA 0 @ SF 3",
+"s": "Q1 2:07",
+"live": true
+},
+{
+"t": "WAS 0 @ ARI 0",
+"s": "Q1 0:39",
+"live": true
 },
 {
 "t": "LV @ CLE",

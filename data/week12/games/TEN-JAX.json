@@ -1,8 +1,8 @@
 {
-"status": "live",
-"clock": "Q4 7:28",
+"status": "final",
+"clock": "Final",
 "score": {
-"JAX": 34,
+"JAX": 37,
 "TEN": 20
 },
 "players": {
@@ -11,17 +11,17 @@
 "rec_yds": 141
 },
 "Trevor Lawrence": {
-"pass_cmp": 22,
-"pass_yds": 227,
-"rush_att": 1,
-"rush_yds": 2,
+"pass_cmp": 25,
+"pass_yds": 258,
+"rush_att": 2,
+"rush_yds": 1,
 "rush_td_lengths": [
 2
 ]
 },
 "Chris Rodriguez": {
-"rush_att": 11,
-"rush_yds": 36,
+"rush_att": 12,
+"rush_yds": 38,
 "rush_td_lengths": [
 1,
 1,
@@ -33,8 +33,8 @@
 "rec_yds": 60
 },
 "Josh Cameron": {
-"rec": 3,
-"rec_yds": 38
+"rec": 5,
+"rec_yds": 58
 }
 },
 "kickers": {
@@ -52,7 +52,8 @@
 "Cam Little": {
 "fg_made_dist": [
 55,
-37
+37,
+31
 ],
 "fg_missed_dist": [],
 "xp_made": 4,
@@ -68,7 +69,7 @@
 "def_st_td_lengths": []
 },
 "JAX": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

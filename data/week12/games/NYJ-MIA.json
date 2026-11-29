@@ -1,21 +1,23 @@
 {
-"status": "live",
-"clock": "Q4 15:00",
+"status": "final",
+"clock": "Final",
 "score": {
-"MIA": 6,
-"NYJ": 17
+"MIA": 12,
+"NYJ": 23
 },
 "players": {
 "Garrett Wilson": {
-"rec": 3,
-"rec_yds": 70,
+"rec": 4,
+"rec_yds": 94,
 "fl": 1
 }
 },
 "kickers": {
 "Jason Sanders": {
 "fg_made_dist": [
-41
+41,
+30,
+28
 ],
 "fg_missed_dist": [
 62
@@ -26,8 +28,8 @@
 },
 "defenses": {
 "NYJ": {
-"sacks": 4,
-"int": 0,
+"sacks": 5,
+"int": 2,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
