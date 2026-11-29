@@ -1,14 +1,15 @@
 {
 "status": "live",
-"clock": "Q1 5:30",
+"clock": "Q1 2:56",
 "score": {
 "MIA": 0,
 "NYJ": 3
 },
 "players": {
 "Garrett Wilson": {
-"rec": 1,
-"rec_yds": 14
+"rec": 2,
+"rec_yds": 52,
+"fl": 1
 }
 },
 "kickers": {
@@ -32,7 +33,7 @@
 "MIA": {
 "sacks": 0,
 "int": 0,
-"fum_rec": 0,
+"fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
 }

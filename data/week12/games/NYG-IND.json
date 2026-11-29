@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q1 2:00",
+"clock": "Q2 14:15",
 "score": {
 "IND": 7,
-"NYG": 3
+"NYG": 13
 },
 "players": {
 "Cam Skattebo": {
-"rush_att": 3,
-"rush_yds": 6
+"rush_att": 6,
+"rush_yds": 14
 },
 "Malik Nabers": {
 "rec": 2,
@@ -19,10 +19,11 @@
 "kickers": {
 "Dominik Zvada": {
 "fg_made_dist": [
-31
+31,
+24
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 },
 "Spencer Shrader": {
@@ -35,7 +36,7 @@
 "defenses": {
 "NYG": {
 "sacks": 0,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
