@@ -1,19 +1,24 @@
 {
 "status": "live",
-"clock": "Q2 8:54",
+"clock": "Q2 5:50",
 "score": {
-"JAX": 14,
-"TEN": 7
+"JAX": 21,
+"TEN": 10
 },
 "players": {
+"Carnell Tate": {
+"rec": 1,
+"rec_yds": 49
+},
 "Trevor Lawrence": {
-"pass_cmp": 8,
-"pass_yds": 107
+"pass_cmp": 9,
+"pass_yds": 118
 },
 "Chris Rodriguez": {
-"rush_att": 5,
-"rush_yds": 16,
+"rush_att": 7,
+"rush_yds": 21,
 "rush_td_lengths": [
+1,
 1,
 1
 ]
@@ -29,7 +34,9 @@
 },
 "kickers": {
 "Joey Slye": {
-"fg_made_dist": [],
+"fg_made_dist": [
+39
+],
 "fg_missed_dist": [],
 "xp_made": 1,
 "xp_missed": 0
@@ -37,7 +44,7 @@
 "Cam Little": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
