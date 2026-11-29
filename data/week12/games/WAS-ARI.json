@@ -1,21 +1,21 @@
 {
 "status": "live",
-"clock": "Q4 8:15",
+"clock": "Q4 7:15",
 "score": {
 "ARI": 7,
-"WAS": 10
+"WAS": 24
 },
 "players": {
 "Jayden Daniels": {
-"pass_cmp": 20,
-"pass_yds": 146,
+"pass_cmp": 21,
+"pass_yds": 160,
 "int": 1,
 "rush_att": 5,
 "rush_yds": 27
 },
 "Stefon Diggs": {
-"rec": 6,
-"rec_yds": 52
+"rec": 7,
+"rec_yds": 66
 },
 "Antonio Williams": {
 "rec": 4,
@@ -38,7 +38,7 @@
 "fg_missed_dist": [
 34
 ],
-"xp_made": 1,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
@@ -46,7 +46,7 @@
 "WAS": {
 "sacks": 0,
 "int": 3,
-"fum_rec": 1,
+"fum_rec": 2,
 "safeties": 0,
 "def_st_td_lengths": []
 },
