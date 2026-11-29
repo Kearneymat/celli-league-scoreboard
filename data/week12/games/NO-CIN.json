@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q3 4:17",
+"clock": "Q4 15:00",
 "score": {
-"CIN": 9,
+"CIN": 12,
 "NO": 3
 },
 "players": {
@@ -15,10 +15,10 @@
 "rec_yds": 29
 },
 "Joe Burrow": {
-"pass_cmp": 7,
-"pass_yds": 121,
-"rush_att": 4,
-"rush_yds": 20,
+"pass_cmp": 8,
+"pass_yds": 124,
+"rush_att": 5,
+"rush_yds": 28,
 "rush_td_lengths": [
 5
 ]
@@ -39,7 +39,8 @@
 "kickers": {
 "Evan McPherson": {
 "fg_made_dist": [
-54
+54,
+31
 ],
 "fg_missed_dist": [],
 "xp_made": 0,
