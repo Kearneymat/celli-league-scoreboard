@@ -1,17 +1,19 @@
 {
 "status": "live",
-"clock": "Q2 1:55",
+"clock": "Halftime",
 "score": {
 "HOU": 6,
-"BAL": 10
+"BAL": 13
 },
 "players": {
-"Zay Flowers": {},
+"Zay Flowers": {
+"rec": 1
+},
 "C.J. Stroud": {
-"pass_cmp": 9,
-"pass_yds": 96,
-"rush_att": 2,
-"rush_yds": 11
+"pass_cmp": 11,
+"pass_yds": 123,
+"rush_att": 3,
+"rush_yds": 22
 },
 "Woody Marks": {
 "rush_att": 3,
@@ -27,7 +29,8 @@
 "kickers": {
 "Riley Patterson": {
 "fg_made_dist": [
-22
+22,
+27
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
@@ -38,14 +41,16 @@
 41,
 41
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+43
+],
 "xp_made": 0,
 "xp_missed": 0
 }
 },
 "defenses": {
 "BAL": {
-"sacks": 1,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

@@ -1,18 +1,23 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Halftime",
 "score": {
-"JAX": 21,
+"JAX": 28,
 "TEN": 10
 },
 "players": {
 "Carnell Tate": {
-"rec": 1,
-"rec_yds": 49
+"rec": 3,
+"rec_yds": 62
 },
 "Trevor Lawrence": {
 "pass_cmp": 13,
-"pass_yds": 167
+"pass_yds": 167,
+"rush_att": 1,
+"rush_yds": 2,
+"rush_td_lengths": [
+2
+]
 },
 "Chris Rodriguez": {
 "rush_att": 8,
@@ -37,14 +42,16 @@
 "fg_made_dist": [
 39
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+43
+],
 "xp_made": 1,
 "xp_missed": 0
 },
 "Cam Little": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 3,
+"xp_made": 4,
 "xp_missed": 0
 }
 },
