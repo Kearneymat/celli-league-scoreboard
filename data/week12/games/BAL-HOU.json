@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q4 15:00",
+"clock": "Q4 9:22",
 "score": {
 "HOU": 13,
-"BAL": 20
+"BAL": 23
 },
 "players": {
 "Zay Flowers": {
-"rush_att": 1,
-"rush_yds": 3,
+"rush_att": 2,
+"rush_yds": -1,
 "rec": 4,
 "rec_yds": 97,
 "rec_td_lengths": [
@@ -16,8 +16,8 @@
 ]
 },
 "C.J. Stroud": {
-"pass_cmp": 15,
-"pass_yds": 182,
+"pass_cmp": 20,
+"pass_yds": 244,
 "rush_att": 3,
 "rush_yds": 22,
 "pass_td_lengths": [
@@ -31,15 +31,16 @@
 "rec_yds": 29
 },
 "Nico Collins": {
-"rec": 4,
-"rec_yds": 65
+"rec": 5,
+"rec_yds": 71
 }
 },
 "kickers": {
 "Riley Patterson": {
 "fg_made_dist": [
 22,
-27
+27,
+31
 ],
 "fg_missed_dist": [],
 "xp_made": 2,

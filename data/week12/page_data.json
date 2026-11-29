@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 217,
+"total": 225,
 "comm": null,
 "prev": 3468,
 "alive": true,
@@ -27,15 +27,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -72,7 +76,7 @@
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -106,7 +110,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -125,7 +129,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -135,7 +139,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -182,7 +186,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -209,14 +213,14 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -228,15 +232,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -247,7 +255,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -259,7 +267,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -267,7 +275,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 91,
+"total": 109,
 "comm": null,
 "prev": 3492,
 "alive": true,
@@ -276,30 +284,38 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -371,7 +387,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -390,7 +406,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -421,7 +437,7 @@
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
@@ -433,23 +449,31 @@
 6
 ],
 [
+"1 XP",
+1
+],
+[
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 5,
+"pts": 14,
 "comm": null,
 "bd": [
 [
 "39-yd FG",
 6
+],
+[
+"42-yd FG",
+9
 ],
 [
 "missed 43-yd FG",
@@ -460,14 +484,14 @@
 2
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -479,27 +503,31 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -510,7 +538,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -518,7 +546,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 210,
+"total": 226,
 "comm": null,
 "prev": 3606,
 "alive": true,
@@ -541,15 +569,23 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -630,7 +666,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -705,14 +741,14 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -724,15 +760,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -754,7 +794,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 177,
+"total": 183,
 "comm": null,
 "prev": 3256,
 "alive": true,
@@ -773,15 +813,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -936,7 +980,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -947,7 +991,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -959,7 +1003,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -977,7 +1021,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 144,
+"total": 161,
 "comm": null,
 "prev": 3392,
 "alive": true,
@@ -986,30 +1030,42 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1080,7 +1136,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -1090,7 +1146,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1100,7 +1156,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -1151,7 +1207,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -1163,27 +1219,31 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -1194,7 +1254,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -1202,7 +1262,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 163,
+"total": 171,
 "comm": null,
 "prev": 3472,
 "alive": true,
@@ -1225,15 +1285,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1305,7 +1369,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1324,7 +1388,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -1385,14 +1449,14 @@
 2
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -1404,15 +1468,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -1423,7 +1491,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -1435,7 +1503,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -1443,7 +1511,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 109,
+"total": 125,
 "comm": null,
 "prev": 2908,
 "alive": true,
@@ -1452,30 +1520,38 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1522,7 +1598,7 @@
 6
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -1532,7 +1608,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -1551,7 +1627,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -1576,17 +1652,22 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -1596,7 +1677,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1629,7 +1710,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -1670,7 +1751,7 @@
 0
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 }
 ]
@@ -1678,7 +1759,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 173,
+"total": 175,
 "comm": null,
 "prev": 3269,
 "alive": true,
@@ -1701,15 +1782,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1789,7 +1874,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1809,7 +1894,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1826,7 +1911,7 @@
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
@@ -1838,11 +1923,15 @@
 6
 ],
 [
+"1 XP",
+1
+],
+[
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -1865,19 +1954,19 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -1888,7 +1977,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -1899,7 +1988,7 @@
 "comm": null,
 "bd": [
 [
-"20 pts allowed",
+"23 pts allowed",
 0
 ],
 [
@@ -1907,7 +1996,7 @@
 0
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 }
 ]
@@ -1915,7 +2004,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 190,
+"total": 198,
 "comm": null,
 "prev": 3182,
 "alive": true,
@@ -1938,15 +2027,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2022,7 +2115,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2093,14 +2186,14 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -2112,15 +2205,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -2138,7 +2235,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 191,
+"total": 197,
 "comm": null,
 "prev": 3290,
 "alive": true,
@@ -2161,15 +2258,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2245,7 +2346,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2264,7 +2365,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -2325,7 +2426,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -2357,7 +2458,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 170,
+"total": 192,
 "comm": null,
 "prev": 3360,
 "alive": true,
@@ -2366,30 +2467,42 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -2423,7 +2536,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -2456,7 +2569,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -2466,7 +2579,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2523,7 +2636,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -2542,14 +2655,14 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -2561,15 +2674,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -2596,7 +2713,7 @@
 0
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 }
 ]
@@ -2604,7 +2721,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 149,
+"total": 144,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -2701,7 +2818,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -2721,7 +2838,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2768,7 +2885,7 @@
 2
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -2795,19 +2912,19 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -2818,7 +2935,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -2836,7 +2953,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 126,
+"total": 127,
 "comm": null,
 "prev": 3280,
 "alive": true,
@@ -2859,15 +2976,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -2943,7 +3064,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3000,7 +3121,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -3010,7 +3131,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3021,7 +3142,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -3033,19 +3154,19 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -3056,7 +3177,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -3064,7 +3185,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 130,
+"total": 136,
 "comm": null,
 "prev": 3048,
 "alive": true,
@@ -3073,15 +3194,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3149,7 +3274,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3159,7 +3284,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3178,7 +3303,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -3239,7 +3364,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -3250,7 +3375,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -3262,7 +3387,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -3289,7 +3414,7 @@
 0
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 }
 ]
@@ -3297,7 +3422,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 263,
+"total": 265,
 "comm": null,
 "prev": 3417,
 "alive": true,
@@ -3412,7 +3537,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -3422,7 +3547,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -3483,7 +3608,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -3500,7 +3625,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -3512,15 +3637,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 }
 ]
@@ -3528,7 +3657,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 173,
+"total": 176,
 "comm": null,
 "prev": 3106,
 "alive": true,
@@ -3551,15 +3680,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3621,7 +3754,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3631,7 +3764,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3650,7 +3783,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -3697,7 +3830,7 @@
 2
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -3720,14 +3853,14 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -3739,27 +3872,31 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -3770,7 +3907,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -3778,7 +3915,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 177,
+"total": 194,
 "comm": null,
 "prev": 3208,
 "alive": true,
@@ -3801,15 +3938,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -3908,7 +4049,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -3939,12 +4080,16 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 5,
+"pts": 14,
 "comm": null,
 "bd": [
 [
 "39-yd FG",
 6
+],
+[
+"42-yd FG",
+9
 ],
 [
 "missed 43-yd FG",
@@ -3955,7 +4100,7 @@
 2
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -3982,7 +4127,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -3994,15 +4139,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 }
 ]
@@ -4010,7 +4159,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 183,
+"total": 189,
 "comm": null,
 "prev": 3450,
 "alive": true,
@@ -4159,10 +4308,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -4189,22 +4343,22 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -4215,7 +4369,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -4227,7 +4381,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -4238,7 +4392,7 @@
 "comm": null,
 "bd": [
 [
-"20 pts allowed",
+"23 pts allowed",
 0
 ],
 [
@@ -4246,7 +4400,7 @@
 0
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 }
 ]
@@ -4254,7 +4408,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 210,
+"total": 238,
 "comm": null,
 "prev": 2948,
 "alive": true,
@@ -4263,30 +4417,42 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -4337,7 +4503,7 @@
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -4410,17 +4576,22 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
@@ -4432,11 +4603,15 @@
 6
 ],
 [
+"1 XP",
+1
+],
+[
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -4463,7 +4638,7 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -4474,7 +4649,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -4486,14 +4661,14 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -4505,15 +4680,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 }
 ]
@@ -4521,7 +4700,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 221,
+"total": 237,
 "comm": null,
 "prev": 3294,
 "alive": true,
@@ -4544,15 +4723,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -4623,7 +4806,7 @@
 12
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -4633,7 +4816,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -4660,19 +4843,23 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 25,
 "comm": null,
 "bd": [
 [
-"31 rec yds",
-5
+"4 catches",
+7
+],
+[
+"60 rec yds",
+11
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -4691,7 +4878,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -4714,14 +4901,14 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -4733,27 +4920,31 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -4764,7 +4955,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -4772,7 +4963,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 222,
+"total": 223,
 "comm": null,
 "prev": 3185,
 "alive": true,
@@ -4795,15 +4986,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -4878,7 +5073,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -4888,7 +5083,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -4907,7 +5102,7 @@
 14
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -4960,7 +5155,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -4981,12 +5176,12 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -4997,7 +5192,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -5120,7 +5315,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -5151,10 +5346,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -5181,7 +5381,7 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -5202,7 +5402,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -5214,19 +5414,19 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -5237,7 +5437,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -5245,7 +5445,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 119,
+"total": 130,
 "comm": null,
 "prev": 3347,
 "alive": true,
@@ -5268,15 +5468,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -5366,7 +5570,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -5387,10 +5591,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -5443,7 +5652,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -5455,7 +5664,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -5463,7 +5672,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 167,
+"total": 186,
 "comm": null,
 "prev": 3038,
 "alive": true,
@@ -5472,30 +5681,42 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -5590,7 +5811,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -5649,7 +5870,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -5661,7 +5882,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -5688,7 +5909,7 @@
 0
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 }
 ]
@@ -5696,7 +5917,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 185,
+"total": 197,
 "comm": null,
 "prev": 3107,
 "alive": true,
@@ -5719,15 +5940,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -5802,7 +6027,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -5863,7 +6088,7 @@
 "pos": "K",
 "name": "Riley Patterson",
 "team": "BAL",
-"pts": 8,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -5875,11 +6100,15 @@
 3
 ],
 [
+"31-yd FG",
+6
+],
+[
 "2 XP",
 2
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -5904,7 +6133,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -5916,7 +6145,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -5924,7 +6153,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 211,
+"total": 225,
 "comm": null,
 "prev": 3494,
 "alive": true,
@@ -5947,15 +6176,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -6035,7 +6268,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -6054,26 +6287,30 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 25,
 "comm": null,
 "bd": [
 [
-"31 rec yds",
-5
+"4 catches",
+7
+],
+[
+"60 rec yds",
+11
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -6116,19 +6353,19 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -6139,7 +6376,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -6150,7 +6387,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -6162,7 +6399,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -6170,7 +6407,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 155,
+"total": 166,
 "comm": null,
 "prev": 2913,
 "alive": true,
@@ -6193,15 +6430,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -6224,7 +6465,7 @@
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -6296,17 +6537,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -6364,7 +6610,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 195,
+"total": 202,
 "comm": null,
 "prev": 2966,
 "alive": true,
@@ -6387,15 +6633,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -6471,7 +6721,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -6481,7 +6731,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -6528,14 +6778,14 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
 "pos": "K",
 "name": "Spencer Shrader",
 "team": "IND",
-"pts": 26,
+"pts": 27,
 "comm": null,
 "bd": [
 [
@@ -6551,11 +6801,11 @@
 9
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -6576,7 +6826,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -6588,7 +6838,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -6596,7 +6846,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 181,
+"total": 194,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -6605,30 +6855,38 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -6708,7 +6966,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -6727,7 +6985,7 @@
 -3
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -6770,7 +7028,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -6797,14 +7055,14 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -6816,15 +7074,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -6835,7 +7097,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -6847,7 +7109,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -6855,7 +7117,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 204,
+"total": 205,
 "comm": null,
 "prev": 2919,
 "alive": true,
@@ -6962,7 +7224,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -6989,10 +7251,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -7011,14 +7278,14 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
@@ -7030,11 +7297,15 @@
 6
 ],
 [
+"1 XP",
+1
+],
+[
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -7051,12 +7322,12 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -7067,7 +7338,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -7075,7 +7346,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 208,
+"total": 222,
 "comm": null,
 "prev": 3307,
 "alive": true,
@@ -7098,15 +7369,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -7181,7 +7456,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -7191,7 +7466,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -7218,19 +7493,23 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 25,
 "comm": null,
 "bd": [
 [
-"31 rec yds",
-5
+"4 catches",
+7
+],
+[
+"60 rec yds",
+11
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -7253,7 +7532,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -7272,7 +7551,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -7283,7 +7562,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -7295,19 +7574,19 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -7318,7 +7597,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -7326,7 +7605,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 141,
+"total": 149,
 "comm": null,
 "prev": 3334,
 "alive": true,
@@ -7349,15 +7628,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -7456,7 +7739,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -7477,10 +7760,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -7499,7 +7787,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -7516,7 +7804,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -7528,27 +7816,31 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -7559,7 +7851,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -7567,7 +7859,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 131,
+"total": 144,
 "comm": null,
 "prev": 2945,
 "alive": true,
@@ -7576,30 +7868,38 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -7661,7 +7961,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -7690,7 +7990,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -7747,14 +8047,14 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -7766,15 +8066,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -7785,7 +8089,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -7797,7 +8101,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -7915,7 +8219,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -7934,7 +8238,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -7995,7 +8299,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -8022,7 +8326,7 @@
 0
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -8033,7 +8337,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -8045,7 +8349,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -8053,7 +8357,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 160,
+"total": 167,
 "comm": null,
 "prev": 3050,
 "alive": true,
@@ -8062,15 +8366,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -8151,7 +8459,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8170,7 +8478,7 @@
 12
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -8201,10 +8509,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -8223,14 +8536,14 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
@@ -8242,11 +8555,15 @@
 6
 ],
 [
+"1 XP",
+1
+],
+[
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -8257,7 +8574,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -8269,19 +8586,19 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -8292,7 +8609,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -8300,7 +8617,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 82,
+"total": 110,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -8309,30 +8626,42 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -8342,7 +8671,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -8352,7 +8681,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -8375,7 +8704,7 @@
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -8392,15 +8721,19 @@
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"5 catches",
+5
+],
+[
+"71 rec yds",
+7
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -8419,7 +8752,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8429,7 +8762,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -8456,15 +8789,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8487,14 +8820,14 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -8506,15 +8839,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8532,7 +8869,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 171,
+"total": 189,
 "comm": null,
 "prev": 2192,
 "alive": true,
@@ -8541,30 +8878,38 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -8667,7 +9012,7 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8688,10 +9033,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -8718,7 +9068,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -8730,15 +9080,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8749,7 +9103,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -8761,7 +9115,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -8769,7 +9123,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 131,
+"total": 143,
 "comm": null,
 "prev": 3331,
 "alive": true,
@@ -8792,15 +9146,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -8851,7 +9209,7 @@
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -8903,7 +9261,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -8920,10 +9278,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -8942,22 +9305,22 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -8978,7 +9341,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -8990,7 +9353,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 }
 ]
@@ -8998,7 +9361,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 165,
+"total": 180,
 "comm": null,
 "prev": 2529,
 "alive": false,
@@ -9021,15 +9384,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -9091,7 +9458,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -9111,26 +9478,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 25,
 "comm": null,
 "bd": [
 [
-"31 rec yds",
-5
+"4 catches",
+7
+],
+[
+"60 rec yds",
+11
 ],
 [
 "19-yd TD catch",
 7
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -9140,7 +9511,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -9167,22 +9538,22 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -9193,7 +9564,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -9205,19 +9576,19 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -9228,7 +9599,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -9236,7 +9607,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 74,
+"total": 89,
 "comm": null,
 "prev": 2837,
 "alive": false,
@@ -9255,15 +9626,23 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -9273,7 +9652,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -9306,7 +9685,7 @@
 6
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -9335,7 +9714,7 @@
 14
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -9345,7 +9724,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -9372,10 +9751,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -9392,7 +9776,7 @@
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
@@ -9404,11 +9788,15 @@
 6
 ],
 [
+"1 XP",
+1
+],
+[
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -9425,12 +9813,12 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -9441,7 +9829,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -9449,7 +9837,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 179,
+"total": 187,
 "comm": null,
 "prev": 3018,
 "alive": false,
@@ -9546,7 +9934,7 @@
 -3
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -9561,7 +9949,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -9588,10 +9976,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -9618,29 +10011,29 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -9652,15 +10045,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -9678,7 +10075,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 174,
+"total": 181,
 "comm": null,
 "prev": 2988,
 "alive": false,
@@ -9701,15 +10098,19 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -9760,7 +10161,7 @@
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -9779,7 +10180,7 @@
 -3
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -9789,7 +10190,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -9862,7 +10263,7 @@
 2
 ]
 ],
-"game": "NYJ 17 @ MIA 6 \u00b7 Q3 5:41",
+"game": "NYJ 17 @ MIA 6 \u00b7 Q3 2:25",
 "on": true
 },
 {
@@ -9873,7 +10274,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -9885,14 +10286,14 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -9904,15 +10305,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 }
 ]
@@ -9920,7 +10325,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 113,
+"total": 118,
 "comm": null,
 "prev": 2616,
 "alive": false,
@@ -9943,15 +10348,19 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 6,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"209 pass yds",
+5
+],
 [
 "2-yd TD run",
 6
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -10106,7 +10515,7 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -10117,7 +10526,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -10129,7 +10538,7 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -10151,7 +10560,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 212,
+"total": 214,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -10261,7 +10670,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -10322,7 +10731,7 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -10334,15 +10743,19 @@
 2
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "99-yd def/ST TD",
 12
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
@@ -10360,7 +10773,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 177,
+"total": 187,
 "comm": null,
 "prev": 2800,
 "alive": false,
@@ -10383,15 +10796,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -10429,7 +10846,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -10530,12 +10947,16 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 5,
+"pts": 14,
 "comm": null,
 "bd": [
 [
 "39-yd FG",
 6
+],
+[
+"42-yd FG",
+9
 ],
 [
 "missed 43-yd FG",
@@ -10546,7 +10967,7 @@
 2
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -10573,19 +10994,19 @@
 0
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -10596,7 +11017,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -10604,7 +11025,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 170,
+"total": 180,
 "comm": null,
 "prev": 2962,
 "alive": false,
@@ -10627,15 +11048,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -10725,7 +11150,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -10735,7 +11160,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -10762,12 +11187,16 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 5,
+"pts": 14,
 "comm": null,
 "bd": [
 [
 "39-yd FG",
 6
+],
+[
+"42-yd FG",
+9
 ],
 [
 "missed 43-yd FG",
@@ -10778,7 +11207,7 @@
 2
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -10789,7 +11218,7 @@
 "comm": null,
 "bd": [
 [
-"17 pts allowed",
+"20 pts allowed",
 0
 ],
 [
@@ -10801,19 +11230,19 @@
 0
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -10824,7 +11253,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -11021,7 +11450,7 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -11057,7 +11486,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 189,
+"total": 201,
 "comm": null,
 "prev": 3026,
 "alive": false,
@@ -11080,15 +11509,19 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -11122,7 +11555,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -11155,22 +11588,26 @@
 5
 ]
 ],
-"game": "ATL 14 @ MIN 14 \u00b7 Q4 14:00",
+"game": "ATL 14 @ MIN 21 \u00b7 Q4 10:24",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"65 rec yds",
-6
+"5 catches",
+5
+],
+[
+"71 rec yds",
+7
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -11180,7 +11617,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -11201,10 +11638,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 },
 {
@@ -11245,7 +11687,7 @@
 1
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -11262,12 +11704,12 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 2,
+"pts": -3,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 INT",
@@ -11278,7 +11720,7 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 23 \u00b7 Q3 1:52",
+"game": "NYG 20 @ IND 30 \u00b7 Q4 13:53",
 "on": true
 }
 ]
@@ -11286,7 +11728,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 166,
+"total": 186,
 "comm": null,
 "prev": 2726,
 "alive": false,
@@ -11295,30 +11737,42 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"1-yd TD pass",
+6
+],
 [
 "5-yd TD run",
 6
 ]
 ],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 6,
+"pts": 20,
 "comm": null,
 "bd": [
+[
+"20 completions",
+5
+],
+[
+"244 pass yds",
+9
+],
 [
 "4-yd TD pass",
 6
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -11390,7 +11844,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -11400,7 +11854,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ CIN 12 \u00b7 Q4 11:13",
+"game": "NO 3 @ CIN 19 \u00b7 Q4 7:58",
 "on": true
 },
 {
@@ -11457,7 +11911,7 @@
 4
 ]
 ],
-"game": "TEN 17 @ JAX 31 \u00b7 Q3 0:31",
+"game": "TEN 20 @ JAX 31 \u00b7 Q4 13:10",
 "on": true
 },
 {
@@ -11468,7 +11922,7 @@
 "comm": null,
 "bd": [
 [
-"20 pts allowed",
+"23 pts allowed",
 0
 ],
 [
@@ -11476,7 +11930,7 @@
 0
 ]
 ],
-"game": "BAL 20 @ HOU 13 \u00b7 Q4 15:00",
+"game": "BAL 23 @ HOU 13 \u00b7 Q4 9:22",
 "on": true
 },
 {
@@ -11739,33 +12193,33 @@
 "live": false
 },
 {
-"t": "NYG 20 @ IND 23",
-"s": "Q3 1:52",
+"t": "NYG 20 @ IND 30",
+"s": "Q4 13:53",
 "live": true
 },
 {
-"t": "ATL 14 @ MIN 14",
-"s": "Q4 14:00",
+"t": "ATL 14 @ MIN 21",
+"s": "Q4 10:24",
 "live": true
 },
 {
-"t": "TEN 17 @ JAX 31",
-"s": "Q3 0:31",
+"t": "TEN 20 @ JAX 31",
+"s": "Q4 13:10",
 "live": true
 },
 {
-"t": "BAL 20 @ HOU 13",
-"s": "Q4 15:00",
+"t": "BAL 23 @ HOU 13",
+"s": "Q4 9:22",
 "live": true
 },
 {
-"t": "NO 3 @ CIN 12",
-"s": "Q4 11:13",
+"t": "NO 3 @ CIN 19",
+"s": "Q4 7:58",
 "live": true
 },
 {
 "t": "NYJ 17 @ MIA 6",
-"s": "Q3 5:41",
+"s": "Q3 2:25",
 "live": true
 },
 {

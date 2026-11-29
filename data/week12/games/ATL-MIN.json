@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q4 14:00",
+"clock": "Q4 10:24",
 "score": {
-"MIN": 14,
+"MIN": 21,
 "ATL": 14
 },
 "players": {
@@ -15,23 +15,23 @@
 3
 ]
 },
-"Justin Jefferson": {
-"rec": 7,
-"rec_yds": 58
-},
 "T.J. Hockenson": {
-"rec": 2,
-"rec_yds": 31,
+"rec": 4,
+"rec_yds": 60,
 "rec_td_lengths": [
 19
 ]
+},
+"Justin Jefferson": {
+"rec": 7,
+"rec_yds": 58
 }
 },
 "kickers": {
 "Will Reichard": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
@@ -45,7 +45,7 @@
 },
 "MIN": {
 "sacks": 1,
-"int": 1,
+"int": 2,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": [
