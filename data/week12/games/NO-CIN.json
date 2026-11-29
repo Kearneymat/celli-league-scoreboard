@@ -1,14 +1,19 @@
 {
 "status": "live",
-"clock": "Q1 10:41",
+"clock": "Q1 8:23",
 "score": {
-"CIN": 0,
+"CIN": 6,
 "NO": 0
 },
 "players": {
 "Joe Burrow": {
-"pass_cmp": 2,
-"pass_yds": 45
+"pass_cmp": 3,
+"pass_yds": 53,
+"rush_att": 1,
+"rush_yds": 5,
+"rush_td_lengths": [
+5
+]
 },
 "Chase Brown": {
 "rush_att": 1,
@@ -16,7 +21,14 @@
 },
 "Ja'Marr Chase": {}
 },
-"kickers": {},
+"kickers": {
+"Evan McPherson": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 1
+}
+},
 "defenses": {
 "NO": {
 "sacks": 0,

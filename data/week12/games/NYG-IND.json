@@ -1,17 +1,25 @@
 {
 "status": "live",
-"clock": "Q1 11:59",
+"clock": "Q1 8:54",
 "score": {
 "IND": 7,
-"NYG": 0
+"NYG": 3
 },
 "players": {
 "Cam Skattebo": {
-"rush_att": 1,
-"rush_yds": 5
+"rush_att": 3,
+"rush_yds": 6
 }
 },
 "kickers": {
+"Dominik Zvada": {
+"fg_made_dist": [
+31
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+},
 "Spencer Shrader": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
