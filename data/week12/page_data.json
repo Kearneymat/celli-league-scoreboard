@@ -5,7 +5,7 @@
 "owner": "D Maze",
 "champ": false,
 "total": 129,
-"comm": 129,
+"comm": null,
 "prev": 3468,
 "alive": true,
 "lineup": [
@@ -14,111 +14,350 @@
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chris Rodriguez",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jordyn Tyson",
+"team": "NO",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Ben",
 "champ": false,
-"total": 17,
-"comm": 17,
+"total": 30,
+"comm": null,
 "prev": 3492,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "DJ Moore",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Evan McPherson",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Ian",
 "champ": false,
-"total": 154,
-"comm": 154,
+"total": 166,
+"comm": null,
 "prev": 3606,
 "alive": true,
 "lineup": [
@@ -127,205 +366,378 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Malik Nabers",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Dalton Kincaid",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
 "pts": 25,
-"comm": 25,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 25
 ]
 ],
-"game": "BUF \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": -1,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-1
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Bella",
 "champ": false,
-"total": 143,
-"comm": 143,
+"total": 156,
+"comm": null,
 "prev": 3256,
 "alive": true,
 "lineup": [
 {
 "pos": "QB",
-"name": "Patrick Mahomes",
-"team": "KC",
+"name": "Jayden Daniels",
+"team": "WAS",
 "pts": 0,
-"comm": 0,
+"comm": null,
 "bd": [],
-"game": "KC \u00b7 Week 12 final"
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Javonte Williams",
 "team": "DAL",
 "pts": 49,
-"comm": 49,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 49
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
 "pts": 13,
-"comm": 13,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 13
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Patriots D",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
 }
 ]
 },
@@ -333,73 +745,183 @@
 "owner": "Tuttle",
 "champ": false,
 "total": 97,
-"comm": 97,
+"comm": null,
 "prev": 3392,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 96,
-"comm": 96,
+"total": 109,
+"comm": null,
 "prev": 3472,
 "alive": true,
 "lineup": [
@@ -408,87 +930,350 @@
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
 "pts": 6,
-"comm": 6,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 6
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Dominik Zvada",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 0,
-"comm": 0,
+"total": 12,
+"comm": null,
 "prev": 2908,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Bijan Robinson",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Josh Cameron",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Malik Nabers",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Mike Gesicki",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Andres Borregales",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": -1,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-1
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Bengals D",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Snipes",
 "champ": false,
-"total": 132,
-"comm": 132,
+"total": 145,
+"comm": null,
 "prev": 3269,
 "alive": true,
 "lineup": [
@@ -497,74 +1282,174 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
-"name": "Brock Bowers",
-"team": "LV",
+"name": "Mike Gesicki",
+"team": "CIN",
 "pts": 0,
-"comm": 0,
+"comm": null,
 "bd": [],
-"game": "LV \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Evan McPherson",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Texans D",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -572,7 +1457,7 @@
 "owner": "Bronson",
 "champ": false,
 "total": 147,
-"comm": 147,
+"comm": null,
 "prev": 3182,
 "alive": true,
 "lineup": [
@@ -581,87 +1466,182 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Javonte Williams",
 "team": "DAL",
 "pts": 49,
-"comm": 49,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 49
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "DJ Moore",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jordyn Tyson",
+"team": "NO",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Michael Mayer",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
 "pts": 25,
-"comm": 25,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 25
 ]
 ],
-"game": "BUF \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Patriots D",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Hummer",
 "champ": false,
-"total": 150,
-"comm": 150,
+"total": 162,
+"comm": null,
 "prev": 3290,
 "alive": true,
 "lineup": [
@@ -670,84 +1650,182 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Javonte Williams",
 "team": "DAL",
 "pts": 49,
-"comm": 49,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 49
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
 "pts": 35,
-"comm": 35,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 35
 ]
 ],
-"game": "LAR \u00b7 Week 12 final"
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": -1,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-1
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Patriots D",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
 }
 ]
 },
@@ -755,59 +1833,179 @@
 "owner": "Cobb",
 "champ": false,
 "total": 77,
-"comm": 77,
+"comm": null,
 "prev": 3360,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Cam Skattebo",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Stefon Diggs",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Chig Okonkwo",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Bengals D",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Nutting",
 "champ": false,
-"total": 95,
-"comm": 95,
+"total": 108,
+"comm": null,
 "prev": 3282,
 "alive": true,
 "lineup": [
@@ -816,64 +2014,178 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Jayden Daniels",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
 "pts": 46,
-"comm": 46,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 46
 ]
 ],
-"game": "LAR \u00b7 Week 12 final"
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Dominik Zvada",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 90,
-"comm": 90,
+"total": 103,
+"comm": null,
 "prev": 3280,
 "alive": true,
 "lineup": [
@@ -882,70 +2194,174 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Daniel Carlson",
+"team": "NO",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -953,87 +2369,187 @@
 "owner": "Romano",
 "champ": false,
 "total": 71,
-"comm": 71,
+"comm": null,
 "prev": 3048,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Jayden Daniels",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Christian McCaffrey",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Tee Higgins",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
 "pts": 14,
-"comm": 14,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 14
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Bengals D",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 212,
-"comm": 212,
+"total": 225,
+"comm": null,
 "prev": 3417,
 "alive": true,
 "lineup": [
@@ -1042,120 +2558,194 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Malik Nabers",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
 "pts": 14,
-"comm": 14,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 14
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 97,
-"comm": 97,
+"total": 110,
+"comm": null,
 "prev": 3106,
 "alive": true,
 "lineup": [
@@ -1164,64 +2754,178 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
 "pts": 12,
-"comm": 12,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 12
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Tee Higgins",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Chig Okonkwo",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Dominik Zvada",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 120,
-"comm": 120,
+"total": 133,
+"comm": null,
 "prev": 3208,
 "alive": true,
 "lineup": [
@@ -1230,87 +2934,186 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
 "pts": 11,
-"comm": 11,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 11
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 137,
-"comm": 137,
+"total": 161,
+"comm": null,
 "prev": 3450,
 "alive": true,
 "lineup": [
@@ -1319,116 +3122,190 @@
 "name": "Jordan Love",
 "team": "GB",
 "pts": -4,
-"comm": -4,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -4
 ]
 ],
-"game": "GB \u00b7 Week 12 final"
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
 "pts": 12,
-"comm": 12,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 12
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
-"pts": 0,
-"comm": 0,
-"bd": [],
-"game": "DAL \u00b7 Week 12 final"
+"pts": 11,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+11
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Texans D",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1436,83 +3313,183 @@
 "owner": "Kearney",
 "champ": false,
 "total": 130,
-"comm": 130,
+"comm": null,
 "prev": 2948,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chris Rodriguez",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
 "pts": 30,
-"comm": 30,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 30
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Tyler Higbee",
 "team": "LAR",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "LAR \u00b7 Week 12 final"
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Evan McPherson",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1520,7 +3497,7 @@
 "owner": "Paradis",
 "champ": false,
 "total": 132,
-"comm": 132,
+"comm": null,
 "prev": 3294,
 "alive": true,
 "lineup": [
@@ -1529,64 +3506,174 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Zay Flowers",
+"team": "BAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Antonio Williams",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 152,
-"comm": 152,
+"total": 164,
+"comm": null,
 "prev": 3185,
 "alive": true,
 "lineup": [
@@ -1595,78 +3682,186 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": -1,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-1
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 121,
-"comm": 121,
+"total": 134,
+"comm": null,
 "prev": 2808,
 "alive": true,
 "lineup": [
@@ -1675,87 +3870,186 @@
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Finger",
 "champ": false,
-"total": 72,
-"comm": 72,
+"total": 109,
+"comm": null,
 "prev": 3347,
 "alive": true,
 "lineup": [
@@ -1764,194 +4058,386 @@
 "name": "Patrick Mahomes",
 "team": "KC",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "KC \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 0,
-"comm": 0,
-"bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"pts": 25,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+25
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
 "pts": 14,
-"comm": 14,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 14
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": -1,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-1
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Adam",
 "champ": false,
-"total": 111,
-"comm": 111,
+"total": 124,
+"comm": null,
 "prev": 3038,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Malik Nabers",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Chig Okonkwo",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
 "pts": 14,
-"comm": 14,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 14
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Bengals D",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Pacman",
 "champ": false,
-"total": 150,
-"comm": 150,
+"total": 155,
+"comm": null,
 "prev": 3107,
 "alive": true,
 "lineup": [
@@ -1960,87 +4446,186 @@
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Mike Evans",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Riley Patterson",
+"team": "BAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
 "name": "Cowboys D",
 "team": "DAL",
+"pts": -8,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-8
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
 "pts": 0,
-"comm": 0,
+"comm": null,
 "bd": [],
-"game": "DAL \u00b7 Week 12 final"
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Svendson",
 "champ": false,
-"total": 146,
-"comm": 146,
+"total": 159,
+"comm": null,
 "prev": 3494,
 "alive": true,
 "lineup": [
@@ -2049,79 +4634,178 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Chig Okonkwo",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
 "pts": 14,
-"comm": 14,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 14
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2129,7 +4813,7 @@
 "owner": "Tansey",
 "champ": false,
 "total": 131,
-"comm": 131,
+"comm": null,
 "prev": 2913,
 "alive": true,
 "lineup": [
@@ -2138,56 +4822,166 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chris Rodriguez",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
 "pts": 30,
-"comm": 30,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 30
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "DeVonta Smith",
 "team": "PHI",
 "pts": 53,
-"comm": 53,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 53
 ]
 ],
-"game": "PHI \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "George Kittle",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Andres Borregales",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Patriots D",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -2195,7 +4989,7 @@
 "owner": "Macbeth",
 "champ": false,
 "total": 148,
-"comm": 148,
+"comm": null,
 "prev": 2966,
 "alive": true,
 "lineup": [
@@ -2204,154 +4998,358 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 97,
-"comm": 97,
+"total": 110,
+"comm": null,
 "prev": 3144,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Garrett Wilson",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Chig Okonkwo",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2359,7 +5357,7 @@
 "owner": "Paul Dej",
 "champ": false,
 "total": 165,
-"comm": 165,
+"comm": null,
 "prev": 2919,
 "alive": true,
 "lineup": [
@@ -2368,64 +5366,174 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Jayden Daniels",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "DeVonta Smith",
 "team": "PHI",
 "pts": 53,
-"comm": 53,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 53
 ]
 ],
-"game": "PHI \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Antonio Williams",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Evan McPherson",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Browns D",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 132,
-"comm": 132,
+"total": 145,
+"comm": null,
 "prev": 3307,
 "alive": true,
 "lineup": [
@@ -2434,56 +5542,170 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Mike Evans",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2491,7 +5713,7 @@
 "owner": "Tre/Connor",
 "champ": false,
 "total": 84,
-"comm": 84,
+"comm": null,
 "prev": 3334,
 "alive": true,
 "lineup": [
@@ -2500,162 +5722,366 @@
 "name": "Jordan Love",
 "team": "GB",
 "pts": -4,
-"comm": -4,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -4
 ]
 ],
-"game": "GB \u00b7 Week 12 final"
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
 "pts": 11,
-"comm": 11,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 11
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 53,
-"comm": 53,
+"total": 66,
+"comm": null,
 "prev": 2945,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Christian McCaffrey",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
 "pts": 11,
-"comm": 11,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 11
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
 "pts": 25,
-"comm": 25,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 25
 ]
 ],
-"game": "BUF \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Putin",
 "champ": false,
-"total": 192,
-"comm": 192,
+"total": 205,
+"comm": null,
 "prev": 2971,
 "alive": true,
 "lineup": [
@@ -2664,159 +6090,362 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
 "pts": 14,
-"comm": 14,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 14
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Bengals D",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 77,
-"comm": 77,
+"total": 90,
+"comm": null,
 "prev": 3050,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Jayden Daniels",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Zay Flowers",
+"team": "BAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Antonio Williams",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Evan McPherson",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2824,105 +6453,355 @@
 "owner": "Hurls",
 "champ": false,
 "total": 0,
-"comm": 0,
+"comm": null,
 "prev": 3144,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chase Brown",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Cam Skattebo",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chris Rodriguez",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Nico Collins",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Dogga",
 "champ": false,
-"total": 109,
-"comm": 109,
+"total": 122,
+"comm": null,
 "prev": 2192,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
 "pts": 11,
-"comm": 11,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 11
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "TJP",
 "champ": false,
-"total": 72,
-"comm": 72,
+"total": 85,
+"comm": null,
 "prev": 3331,
 "alive": true,
 "lineup": [
@@ -2931,60 +6810,174 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chris Rodriguez",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2992,7 +6985,7 @@
 "owner": "Jori",
 "champ": false,
 "total": 123,
-"comm": 123,
+"comm": null,
 "prev": 2529,
 "alive": false,
 "lineup": [
@@ -3001,56 +6994,166 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Christian McCaffrey",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
 "pts": 11,
-"comm": 11,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 11
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ladd McConkey",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Mike Gesicki",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3058,16 +7161,167 @@
 "owner": "Kawazoe",
 "champ": false,
 "total": 0,
-"comm": 0,
+"comm": null,
 "prev": 2837,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Jayden Daniels",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chase Brown",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Bijan Robinson",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Mike Evans",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Myers",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Evan McPherson",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Shane H",
 "champ": false,
 "total": 132,
-"comm": 132,
+"comm": null,
 "prev": 3018,
 "alive": false,
 "lineup": [
@@ -3076,56 +7330,166 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Jayden Daniels",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Garrett Wilson",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Malik Nabers",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Antonio Williams",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -3133,7 +7497,7 @@
 "owner": "Moser",
 "champ": false,
 "total": 112,
-"comm": 112,
+"comm": null,
 "prev": 2988,
 "alive": false,
 "lineup": [
@@ -3142,50 +7506,170 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chris Rodriguez",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Garrett Wilson",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Mike Evans",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Matt Gay",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 78,
-"comm": 78,
+"total": 87,
+"comm": null,
 "prev": 2616,
 "alive": false,
 "lineup": [
@@ -3194,86 +7678,194 @@
 "name": "Patrick Mahomes",
 "team": "KC",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Trevor Lawrence",
+"team": "JAX",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "KC \u00b7 Week 12 final"
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
 "pts": 46,
-"comm": 46,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 46
 ]
 ],
-"game": "LAR \u00b7 Week 12 final"
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "KC \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jaylen Warren",
+"team": "PIT",
+"pts": 10,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+10
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "GB \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Khalil Shakir",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
 "pts": 12,
-"comm": 12,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 12
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": -1,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+-1
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 178,
-"comm": 178,
+"total": 191,
+"comm": null,
 "prev": 3148,
 "alive": false,
 "lineup": [
@@ -3282,93 +7874,182 @@
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+13
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Chig Okonkwo",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Vikings D",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -3376,7 +8057,7 @@
 "owner": "Chi Chi",
 "champ": false,
 "total": 143,
-"comm": 143,
+"comm": null,
 "prev": 2800,
 "alive": false,
 "lineup": [
@@ -3385,111 +8066,186 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Saquon Barkley",
 "team": "PHI",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Woody Marks",
+"team": "HOU",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "PHI \u00b7 Week 12 final"
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Khalil Shakir",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "LV @ CLE \u00b7 Sun 8:20 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
 "pts": 13,
-"comm": 13,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 13
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Bengals D",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3497,7 +8253,7 @@
 "owner": "Max Cat",
 "champ": false,
 "total": 153,
-"comm": 153,
+"comm": null,
 "prev": 2962,
 "alive": false,
 "lineup": [
@@ -3506,74 +8262,174 @@
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "DJ Moore",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Luther Burden",
 "team": "CHI",
 "pts": 0,
-"comm": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
 "bd": [],
-"game": "CHI \u00b7 Week 12 final"
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Mike Gesicki",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "George Kittle",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ LAC \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jaguars D",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3581,16 +8437,215 @@
 "owner": "Lee",
 "champ": false,
 "total": 0,
-"comm": 0,
+"comm": null,
 "prev": 2279,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Christian McCaffrey",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Javonte Williams",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "J.K. Dobbins",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "DEN 5 @ PIT 27 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Tetairoa McMillan",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "DeVonta Smith",
+"team": "PHI",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "DJ Moore",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Tucker Kraft",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Jake Ferguson",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Brandon Aubrey",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Rams D",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "GB 13 @ LAR 26 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Bears D",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+}
+]
 },
 {
 "owner": "Pizzi",
 "champ": false,
 "total": 147,
-"comm": 147,
+"comm": null,
 "prev": 3026,
 "alive": false,
 "lineup": [
@@ -3599,70 +8654,170 @@
 "name": "Caleb Williams",
 "team": "CHI",
 "pts": 52,
-"comm": 52,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 52
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bucky Irving",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Cam Skattebo",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
 "name": "DeVonta Smith",
 "team": "PHI",
 "pts": 53,
-"comm": 53,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 53
 ]
 ],
-"game": "PHI \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Nico Collins",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
 "pts": 25,
-"comm": 25,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 25
 ]
 ],
-"game": "BUF \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "WAS @ ARI \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYG @ IND \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3670,79 +8825,179 @@
 "owner": "Maffeo",
 "champ": false,
 "total": 138,
-"comm": 138,
+"comm": null,
 "prev": 2726,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "C.J. Stroud",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "D'Andre Swift",
 "team": "CHI",
 "pts": 31,
-"comm": 31,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 31
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Mike Evans",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Chris Olave",
+"team": "NO",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ CIN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "TE",
 "name": "Sam LaPorta",
 "team": "DET",
 "pts": 21,
-"comm": 21,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 21
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "AJ Barner",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA @ SF \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
 "pts": 6,
-"comm": 6,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 6
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Texans D",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CAR @ TB \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -3750,7 +9005,7 @@
 "owner": "Matt CH",
 "champ": false,
 "total": 213,
-"comm": 213,
+"comm": null,
 "prev": 2705,
 "alive": false,
 "lineup": [
@@ -3759,208 +9014,293 @@
 "name": "Dak Prescott",
 "team": "DAL",
 "pts": 32,
-"comm": 32,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 32
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
 "pts": 28,
-"comm": 28,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 28
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "pts": 60,
-"comm": 60,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 60
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Emmett Johnson",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Saquon Barkley",
 "team": "PHI",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "PHI \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "DJ Moore",
 "team": "BUF",
 "pts": 0,
-"comm": 0,
-"bd": [],
-"game": "BUF \u00b7 Week 12 final"
+"comm": null,
+"bd": [
+[
+"Commissioner sheet",
+0
+]
+],
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "CeeDee Lamb",
 "team": "DAL",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "George Pickens",
 "team": "DAL",
 "pts": 11,
-"comm": 11,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 11
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
 "pts": 12,
-"comm": 12,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 12
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
 "pts": 20,
-"comm": 20,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 20
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Colston Loveland",
 "team": "CHI",
 "pts": -3,
-"comm": -3,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -3
 ]
 ],
-"game": "CHI \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
 "pts": 25,
-"comm": 25,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 25
 ]
 ],
-"game": "BUF \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Harrison Butker",
 "team": "KC",
 "pts": 1,
-"comm": 1,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 1
 ]
 ],
-"game": "KC \u00b7 Week 12 final"
+"game": "KC 10 @ BUF 13 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Cowboys D",
 "team": "DAL",
 "pts": -8,
-"comm": -8,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -8
 ]
 ],
-"game": "DAL \u00b7 Week 12 final"
+"game": "PHI 39 @ DAL 38 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
 "pts": -5,
-"comm": -5,
+"comm": null,
 "bd": [
 [
-"Official score",
+"Commissioner sheet",
 -5
 ]
 ],
-"game": "DET \u00b7 Week 12 final"
+"game": "CHI 39 @ DET 35 \u00b7 Final"
 }
 ]
 }
 ],
 "games": [
 {
-"t": "Week 12",
-"s": "Official",
+"t": "GB 13 @ LAR 26",
+"s": "Final",
+"live": false
+},
+{
+"t": "CHI 39 @ DET 35",
+"s": "Final",
+"live": false
+},
+{
+"t": "PHI 39 @ DAL 38",
+"s": "Final",
+"live": false
+},
+{
+"t": "KC 10 @ BUF 13",
+"s": "Final",
+"live": false
+},
+{
+"t": "DEN 5 @ PIT 27",
+"s": "Final",
+"live": false
+},
+{
+"t": "NYG @ IND",
+"s": "Sun 1:00 ET",
+"live": false
+},
+{
+"t": "ATL @ MIN",
+"s": "Sun 1:00 ET",
+"live": false
+},
+{
+"t": "TEN @ JAX",
+"s": "Sun 1:00 ET",
+"live": false
+},
+{
+"t": "BAL @ HOU",
+"s": "Sun 1:00 ET",
+"live": false
+},
+{
+"t": "NO @ CIN",
+"s": "Sun 1:00 ET",
+"live": false
+},
+{
+"t": "NYJ @ MIA",
+"s": "Sun 1:00 ET",
+"live": false
+},
+{
+"t": "NE @ LAC",
+"s": "Sun 4:05 ET",
+"live": false
+},
+{
+"t": "SEA @ SF",
+"s": "Sun 4:25 ET",
+"live": false
+},
+{
+"t": "WAS @ ARI",
+"s": "Sun 4:25 ET",
+"live": false
+},
+{
+"t": "LV @ CLE",
+"s": "Sun 8:20 ET",
+"live": false
+},
+{
+"t": "CAR @ TB",
+"s": "Mon 8:15 ET",
 "live": false
 }
 ]

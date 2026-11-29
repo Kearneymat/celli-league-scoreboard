@@ -121,3 +121,6 @@ PL.update({'mcghlaughlin': ('Chase McLaughlin', 'TB'), 'ward': ('Cam Ward', 'TEN
  'jjefferson': ('Justin Jefferson', 'MIN'), 'tate': ('Carnell Tate', 'TEN')})
 DF.update({'billls': 'BUF'})
 PL.update({'dsmith': ('DeVonta Smith', 'PHI')})
+PL.update({'ncpherson': ('Evan McPherson', 'CIN'), 'lawrences': ('Trevor Lawrence', 'JAX'), 'crod': ('Chris Rodriguez', 'JAX'), 'crodriguez': ('Chris Rodriguez', 'JAX'),
+ 'skattebo': ('Cam Skattebo', 'NYG'), 'barner': ('AJ Barner', 'SEA'), 'TE:barner': ('AJ Barner', 'SEA'), 'awilliams': ('Antonio Williams', 'WAS'), 'cameron': ('Josh Cameron', 'JAX'),
+ 'jmeyers': ('Jakobi Meyers', 'JAX'), 'meyers': ('Jakobi Meyers', 'JAX')})

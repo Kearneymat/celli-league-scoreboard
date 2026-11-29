@@ -43,7 +43,9 @@ for t in teams:
             else:
                 if d['status'] == 'live': e['on'] = True
                 fin = d['status'] == 'final'
-                if name in d.get('override', {}):
+                if d.get('use_sheet') and x.get('sheet_pts') is not None:
+                    pts = x['sheet_pts']; br = [('Commissioner sheet', pts)]
+                elif name in d.get('override', {}):
                     pts = d['override'][name]; br = [('Commissioner sheet', pts)]
                 elif x['pos'] == 'K':
                     s = d.get('kickers', {}).get(name)

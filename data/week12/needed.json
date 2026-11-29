@@ -1,0 +1,508 @@
+{
+"CHI": [
+[
+"DEF",
+"Bears D"
+],
+[
+"K",
+"Cairo Santos"
+],
+[
+"QB",
+"Caleb Williams"
+],
+[
+"RB",
+"D'Andre Swift"
+],
+[
+"TE",
+"Colston Loveland"
+],
+[
+"WR",
+"Luther Burden"
+],
+[
+"WR",
+"Rome Odunze"
+]
+],
+"CIN": [
+[
+"DEF",
+"Bengals D"
+],
+[
+"K",
+"Evan McPherson"
+],
+[
+"QB",
+"Joe Burrow"
+],
+[
+"RB",
+"Chase Brown"
+],
+[
+"TE",
+"Mike Gesicki"
+],
+[
+"WR",
+"Ja'Marr Chase"
+],
+[
+"WR",
+"Tee Higgins"
+]
+],
+"DET": [
+[
+"DEF",
+"Lions D"
+],
+[
+"K",
+"Jake Bates"
+],
+[
+"QB",
+"Jared Goff"
+],
+[
+"RB",
+"Jahmyr Gibbs"
+],
+[
+"TE",
+"Sam LaPorta"
+],
+[
+"WR",
+"Amon-Ra St. Brown"
+],
+[
+"WR",
+"Jameson Williams"
+]
+],
+"JAX": [
+[
+"DEF",
+"Jaguars D"
+],
+[
+"K",
+"Cam Little"
+],
+[
+"QB",
+"Trevor Lawrence"
+],
+[
+"RB",
+"Chris Rodriguez"
+],
+[
+"WR",
+"Jakobi Meyers"
+],
+[
+"WR",
+"Josh Cameron"
+]
+],
+"TB": [
+[
+"DEF",
+"Buccaneers D"
+],
+[
+"K",
+"Chase McLaughlin"
+],
+[
+"RB",
+"Bucky Irving"
+]
+],
+"DAL": [
+[
+"DEF",
+"Cowboys D"
+],
+[
+"K",
+"Brandon Aubrey"
+],
+[
+"QB",
+"Dak Prescott"
+],
+[
+"RB",
+"Javonte Williams"
+],
+[
+"TE",
+"Jake Ferguson"
+],
+[
+"WR",
+"CeeDee Lamb"
+],
+[
+"WR",
+"George Pickens"
+]
+],
+"MIN": [
+[
+"DEF",
+"Vikings D"
+],
+[
+"K",
+"Will Reichard"
+],
+[
+"TE",
+"T.J. Hockenson"
+],
+[
+"WR",
+"Justin Jefferson"
+]
+],
+"NO": [
+[
+"K",
+"Daniel Carlson"
+],
+[
+"WR",
+"Chris Olave"
+],
+[
+"WR",
+"Jordyn Tyson"
+]
+],
+"CLE": [
+[
+"DEF",
+"Browns D"
+],
+[
+"TE",
+"Harold Fannin"
+],
+[
+"WR",
+"KC Concepcion"
+]
+],
+"NYJ": [
+[
+"K",
+"Jason Sanders"
+],
+[
+"WR",
+"Garrett Wilson"
+]
+],
+"HOU": [
+[
+"DEF",
+"Texans D"
+],
+[
+"K",
+"Ka'imi Fairbairn"
+],
+[
+"QB",
+"C.J. Stroud"
+],
+[
+"RB",
+"Woody Marks"
+],
+[
+"WR",
+"Nico Collins"
+]
+],
+"KC": [
+[
+"K",
+"Harrison Butker"
+],
+[
+"QB",
+"Patrick Mahomes"
+],
+[
+"RB",
+"Emmett Johnson"
+],
+[
+"RB",
+"Kenneth Walker"
+],
+[
+"TE",
+"Travis Kelce"
+]
+],
+"DEN": [
+[
+"DEF",
+"Broncos D"
+],
+[
+"RB",
+"J.K. Dobbins"
+],
+[
+"RB",
+"Jonah Coleman"
+]
+],
+"BUF": [
+[
+"K",
+"Tyler Bass"
+],
+[
+"QB",
+"Josh Allen"
+],
+[
+"TE",
+"Dalton Kincaid"
+],
+[
+"WR",
+"DJ Moore"
+],
+[
+"WR",
+"Khalil Shakir"
+]
+],
+"SEA": [
+[
+"K",
+"Jason Myers"
+],
+[
+"TE",
+"AJ Barner"
+],
+[
+"WR",
+"Jaxon Smith-Njigba"
+]
+],
+"ARI": [
+[
+"TE",
+"Trey McBride"
+]
+],
+"TEN": [
+[
+"K",
+"Joey Slye"
+],
+[
+"WR",
+"Carnell Tate"
+]
+],
+"NYG": [
+[
+"DEF",
+"Giants D"
+],
+[
+"K",
+"Dominik Zvada"
+],
+[
+"RB",
+"Cam Skattebo"
+],
+[
+"TE",
+"Isaiah Likely"
+],
+[
+"WR",
+"Malik Nabers"
+]
+],
+"WAS": [
+[
+"DEF",
+"Commanders D"
+],
+[
+"K",
+"Drew Stevens"
+],
+[
+"QB",
+"Jayden Daniels"
+],
+[
+"TE",
+"Chig Okonkwo"
+],
+[
+"WR",
+"Antonio Williams"
+],
+[
+"WR",
+"Stefon Diggs"
+]
+],
+"NE": [
+[
+"DEF",
+"Patriots D"
+],
+[
+"K",
+"Andres Borregales"
+]
+],
+"LAC": [
+[
+"K",
+"Cameron Dicker"
+],
+[
+"WR",
+"Ladd McConkey"
+]
+],
+"ATL": [
+[
+"RB",
+"Bijan Robinson"
+]
+],
+"LV": [
+[
+"K",
+"Matt Gay"
+],
+[
+"TE",
+"Michael Mayer"
+]
+],
+"LAR": [
+[
+"DEF",
+"Rams D"
+],
+[
+"K",
+"Brandon McManus"
+],
+[
+"RB",
+"Blake Corum"
+],
+[
+"TE",
+"Tyler Higbee"
+]
+],
+"SF": [
+[
+"RB",
+"Christian McCaffrey"
+],
+[
+"TE",
+"George Kittle"
+],
+[
+"WR",
+"Mike Evans"
+]
+],
+"GB": [
+[
+"QB",
+"Jordan Love"
+],
+[
+"TE",
+"Tucker Kraft"
+],
+[
+"WR",
+"Christian Watson"
+],
+[
+"WR",
+"Matthew Golden"
+]
+],
+"BAL": [
+[
+"K",
+"Riley Patterson"
+],
+[
+"WR",
+"Zay Flowers"
+]
+],
+"PHI": [
+[
+"RB",
+"Saquon Barkley"
+],
+[
+"WR",
+"DeVonta Smith"
+]
+],
+"IND": [
+[
+"K",
+"Spencer Shrader"
+]
+],
+"CAR": [
+[
+"RB",
+"Chuba Hubbard"
+],
+[
+"WR",
+"Jalen Coker"
+],
+[
+"WR",
+"Tetairoa McMillan"
+]
+],
+"PIT": [
+[
+"RB",
+"Jaylen Warren"
+]
+]
+}
