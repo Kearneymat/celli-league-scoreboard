@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 129,
+"total": 190,
 "comm": null,
 "prev": 3468,
 "alive": true,
@@ -30,8 +30,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -54,8 +54,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -88,8 +88,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -98,8 +98,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -108,8 +108,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -142,45 +142,68 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Ben",
 "champ": false,
-"total": 30,
+"total": 72,
 "comm": null,
 "prev": 3492,
 "alive": true,
@@ -192,8 +215,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "QB",
@@ -202,8 +225,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -274,8 +297,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -284,8 +307,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -318,8 +341,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "K",
@@ -328,35 +351,57 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Ian",
 "champ": false,
-"total": 166,
+"total": 198,
 "comm": null,
 "prev": 3606,
 "alive": true,
@@ -382,8 +427,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -458,8 +503,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "WR",
@@ -520,18 +565,31 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
@@ -552,7 +610,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 156,
+"total": 176,
 "comm": null,
 "prev": 3256,
 "alive": true,
@@ -574,8 +632,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -716,18 +774,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
@@ -744,7 +807,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 97,
+"total": 139,
 "comm": null,
 "prev": 3392,
 "alive": true,
@@ -756,8 +819,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "QB",
@@ -766,8 +829,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -828,8 +891,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -838,8 +901,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -848,8 +911,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -899,28 +962,50 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 109,
+"total": 161,
 "comm": null,
 "prev": 3472,
 "alive": true,
@@ -946,8 +1031,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -1018,8 +1103,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -1028,8 +1113,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -1076,35 +1161,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 12,
+"total": 32,
 "comm": null,
 "prev": 2908,
 "alive": true,
@@ -1116,8 +1219,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "QB",
@@ -1126,8 +1229,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -1160,8 +1263,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -1170,8 +1273,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -1180,8 +1283,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -1200,8 +1303,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "TE",
@@ -1210,8 +1313,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "TE",
@@ -1220,8 +1323,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "K",
@@ -1240,8 +1343,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1261,18 +1364,23 @@
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 }
 ]
 },
 {
 "owner": "Snipes",
 "champ": false,
-"total": 145,
+"total": 175,
 "comm": null,
 "prev": 3269,
 "alive": true,
@@ -1298,8 +1406,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -1378,8 +1486,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -1398,8 +1506,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -1418,8 +1526,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "K",
@@ -1428,35 +1536,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 }
 ]
 },
 {
 "owner": "Bronson",
 "champ": false,
-"total": 147,
+"total": 188,
 "comm": null,
 "prev": 3182,
 "alive": true,
@@ -1482,8 +1608,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -1558,8 +1684,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -1609,21 +1735,39 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1666,8 +1810,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -1742,8 +1886,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -1752,8 +1896,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -1800,8 +1944,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1832,7 +1976,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 77,
+"total": 129,
 "comm": null,
 "prev": 3360,
 "alive": true,
@@ -1844,8 +1988,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -1854,8 +1998,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -1888,8 +2032,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "WR",
@@ -1912,8 +2056,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -1922,8 +2066,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -1966,8 +2110,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "K",
@@ -1976,35 +2120,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 }
 ]
 },
 {
 "owner": "Nutting",
 "champ": false,
-"total": 108,
+"total": 127,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -2092,8 +2254,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -2112,8 +2274,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -2146,28 +2308,42 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2184,7 +2360,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 103,
+"total": 133,
 "comm": null,
 "prev": 3280,
 "alive": true,
@@ -2210,8 +2386,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -2286,8 +2462,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -2330,8 +2506,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "K",
@@ -2340,35 +2516,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Romano",
 "champ": false,
-"total": 71,
+"total": 111,
 "comm": null,
 "prev": 3048,
 "alive": true,
@@ -2380,8 +2570,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -2448,8 +2638,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -2458,8 +2648,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -2468,8 +2658,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -2520,35 +2710,45 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 225,
+"total": 257,
 "comm": null,
 "prev": 3417,
 "alive": true,
@@ -2658,8 +2858,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "WR",
@@ -2668,8 +2868,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -2716,8 +2916,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2733,18 +2933,31 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 }
 ]
 },
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 110,
+"total": 152,
 "comm": null,
 "prev": 3106,
 "alive": true,
@@ -2770,8 +2983,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -2832,8 +3045,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -2842,8 +3055,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -2852,8 +3065,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -2886,8 +3099,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -2896,35 +3109,57 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 133,
+"total": 165,
 "comm": null,
 "prev": 3208,
 "alive": true,
@@ -2950,8 +3185,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -3040,8 +3275,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -3074,8 +3309,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
@@ -3101,18 +3336,31 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 161,
+"total": 211,
 "comm": null,
 "prev": 3450,
 "alive": true,
@@ -3264,55 +3512,79 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 }
 ]
 },
 {
 "owner": "Kearney",
 "champ": false,
-"total": 130,
+"total": 191,
 "comm": null,
 "prev": 2948,
 "alive": true,
@@ -3324,8 +3596,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -3334,8 +3606,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -3372,8 +3644,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -3448,8 +3720,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -3458,45 +3730,68 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 }
 ]
 },
 {
 "owner": "Paradis",
 "champ": false,
-"total": 132,
+"total": 174,
 "comm": null,
 "prev": 3294,
 "alive": true,
@@ -3522,8 +3817,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -3584,8 +3879,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "WR",
@@ -3594,8 +3889,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -3624,8 +3919,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "K",
@@ -3634,8 +3929,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
@@ -3644,35 +3939,57 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 164,
+"total": 174,
 "comm": null,
 "prev": 3185,
 "alive": true,
@@ -3698,8 +4015,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -3764,8 +4081,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -3774,8 +4091,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -3784,8 +4101,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -3828,8 +4145,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3849,18 +4166,27 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 134,
+"total": 173,
 "comm": null,
 "prev": 2808,
 "alive": true,
@@ -3966,8 +4292,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -4000,18 +4326,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "K",
@@ -4027,28 +4358,42 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Finger",
 "champ": false,
-"total": 109,
+"total": 129,
 "comm": null,
 "prev": 3347,
 "alive": true,
@@ -4074,8 +4419,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -4164,8 +4509,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -4188,8 +4533,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -4237,18 +4582,23 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Adam",
 "champ": false,
-"total": 124,
+"total": 164,
 "comm": null,
 "prev": 3038,
 "alive": true,
@@ -4260,8 +4610,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "QB",
@@ -4270,8 +4620,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -4360,8 +4710,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "TE",
@@ -4415,28 +4765,38 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 }
 ]
 },
 {
 "owner": "Pacman",
 "champ": false,
-"total": 155,
+"total": 175,
 "comm": null,
 "prev": 3107,
 "alive": true,
@@ -4462,8 +4822,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -4528,8 +4888,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -4592,8 +4952,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4613,18 +4973,23 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Svendson",
 "champ": false,
-"total": 159,
+"total": 189,
 "comm": null,
 "prev": 3494,
 "alive": true,
@@ -4650,8 +5015,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -4730,8 +5095,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -4740,8 +5105,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -4750,8 +5115,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -4784,28 +5149,42 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
@@ -4838,8 +5217,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -4848,8 +5227,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -4920,8 +5299,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -4930,8 +5309,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "TE",
@@ -4988,7 +5367,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 148,
+"total": 169,
 "comm": null,
 "prev": 2966,
 "alive": true,
@@ -5014,8 +5393,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -5090,8 +5469,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -5100,8 +5479,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -5134,18 +5513,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "K",
 "name": "Spencer Shrader",
 "team": "IND",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5161,18 +5545,23 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 110,
+"total": 171,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -5184,8 +5573,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -5194,8 +5583,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -5274,8 +5663,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -5284,8 +5673,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "TE",
@@ -5318,45 +5707,68 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 165,
+"total": 175,
 "comm": null,
 "prev": 2919,
 "alive": true,
@@ -5454,8 +5866,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -5484,8 +5896,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -5494,8 +5906,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
@@ -5504,8 +5916,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5521,18 +5933,27 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 145,
+"total": 175,
 "comm": null,
 "prev": 3307,
 "alive": true,
@@ -5558,8 +5979,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -5624,8 +6045,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -5634,8 +6055,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -5664,8 +6085,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "K",
@@ -5674,8 +6095,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "K",
@@ -5684,35 +6105,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 84,
+"total": 126,
 "comm": null,
 "prev": 3334,
 "alive": true,
@@ -5738,8 +6173,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -5828,8 +6263,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -5852,8 +6287,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -5862,8 +6297,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
@@ -5879,28 +6314,50 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 66,
+"total": 118,
 "comm": null,
 "prev": 2945,
 "alive": true,
@@ -5912,8 +6369,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -5922,8 +6379,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -5984,8 +6441,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -6004,8 +6461,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -6052,35 +6509,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Putin",
 "champ": false,
-"total": 205,
+"total": 245,
 "comm": null,
 "prev": 2971,
 "alive": true,
@@ -6190,8 +6665,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -6200,8 +6675,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -6248,35 +6723,45 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 90,
+"total": 120,
 "comm": null,
 "prev": 3050,
 "alive": true,
@@ -6288,8 +6773,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -6360,8 +6845,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -6370,8 +6855,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "WR",
@@ -6404,8 +6889,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -6414,8 +6899,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
@@ -6424,35 +6909,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Hurls",
 "champ": false,
-"total": 0,
+"total": 33,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -6464,8 +6963,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "QB",
@@ -6474,8 +6973,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -6484,8 +6983,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -6494,8 +6993,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "RB",
@@ -6504,8 +7003,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -6524,8 +7023,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "WR",
@@ -6534,8 +7033,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -6544,8 +7043,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -6571,11 +7070,16 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "K",
@@ -6584,18 +7088,31 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6612,7 +7129,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 122,
+"total": 174,
 "comm": null,
 "prev": 2192,
 "alive": true,
@@ -6624,8 +7141,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -6634,8 +7151,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -6728,8 +7245,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -6752,8 +7269,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -6779,28 +7296,46 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "TJP",
 "champ": false,
-"total": 85,
+"total": 106,
 "comm": null,
 "prev": 3331,
 "alive": true,
@@ -6826,8 +7361,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -6864,8 +7399,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -6916,8 +7451,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -6936,8 +7471,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -6946,18 +7481,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6973,18 +7513,23 @@
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Jori",
 "champ": false,
-"total": 123,
+"total": 163,
 "comm": null,
 "prev": 2529,
 "alive": false,
@@ -7010,8 +7555,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -7072,8 +7617,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -7092,8 +7637,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -7102,8 +7647,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "TE",
@@ -7112,55 +7657,79 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 0,
+"total": 10,
 "comm": null,
 "prev": 2837,
 "alive": false,
@@ -7182,8 +7751,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -7192,8 +7761,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -7212,8 +7781,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -7232,8 +7801,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -7242,8 +7811,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -7272,8 +7841,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -7292,8 +7861,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7309,18 +7878,27 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Shane H",
 "champ": false,
-"total": 132,
+"total": 174,
 "comm": null,
 "prev": 3018,
 "alive": false,
@@ -7408,8 +7986,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "WR",
@@ -7418,8 +7996,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "WR",
@@ -7448,38 +8026,61 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7496,7 +8097,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 112,
+"total": 164,
 "comm": null,
 "prev": 2988,
 "alive": false,
@@ -7522,8 +8123,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -7560,8 +8161,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -7570,8 +8171,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "WR",
@@ -7580,8 +8181,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -7640,35 +8241,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYJ 0 @ MIA 0 \u00b7 Q1 13:06",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 }
 ]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 87,
+"total": 116,
 "comm": null,
 "prev": 2616,
 "alive": false,
@@ -7694,8 +8313,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -7829,21 +8448,31 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7864,7 +8493,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 191,
+"total": 223,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -7974,8 +8603,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -8035,11 +8664,24 @@
 "pos": "DEF",
 "name": "Vikings D",
 "team": "MIN",
-"pts": 0,
+"pts": 32,
 "comm": null,
-"bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"99-yd def/ST TD",
+12
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "DEF",
@@ -8056,7 +8698,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 143,
+"total": 173,
 "comm": null,
 "prev": 2800,
 "alive": false,
@@ -8082,8 +8724,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -8120,8 +8762,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "WR",
@@ -8224,35 +8866,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 153,
+"total": 183,
 "comm": null,
 "prev": 2962,
 "alive": false,
@@ -8278,8 +8934,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -8368,8 +9024,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -8378,8 +9034,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -8408,35 +9064,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jaguars D",
 "team": "JAX",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Lee",
 "champ": false,
-"total": 0,
+"total": 9,
 "comm": null,
 "prev": 2279,
 "alive": false,
@@ -8605,11 +9275,16 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
@@ -8644,7 +9319,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 147,
+"total": 166,
 "comm": null,
 "prev": 3026,
 "alive": false,
@@ -8670,8 +9345,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "RB",
@@ -8704,8 +9379,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "WR",
@@ -8728,8 +9403,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ MIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ MIN 7 \u00b7 Q1 12:15",
+"on": true
 },
 {
 "pos": "WR",
@@ -8738,8 +9413,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "WR",
@@ -8748,8 +9423,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -8772,8 +9447,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 },
 {
 "pos": "K",
@@ -8793,11 +9468,16 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
@@ -8813,18 +9493,27 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 0,
+"pts": 10,
 "comm": null,
-"bd": [],
-"game": "NYG @ IND \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
+]
+],
+"game": "NYG 0 @ IND 7 \u00b7 Q1 11:59",
+"on": true
 }
 ]
 },
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 138,
+"total": 158,
 "comm": null,
 "prev": 2726,
 "alive": false,
@@ -8836,8 +9525,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "QB",
@@ -8846,8 +9535,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "RB",
@@ -8918,8 +9607,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "WR",
@@ -8928,8 +9617,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CIN 0 \u00b7 Q1 10:41",
+"on": true
 },
 {
 "pos": "TE",
@@ -8976,18 +9665,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ JAX \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ JAX 0 \u00b7 Q1 11:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "BAL @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "BAL 0 @ HOU 3 \u00b7 Q1 11:30",
+"on": true
 },
 {
 "pos": "DEF",
@@ -9249,34 +9947,34 @@
 "live": false
 },
 {
-"t": "NYG @ IND",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "NYG 0 @ IND 7",
+"s": "Q1 11:59",
+"live": true
 },
 {
-"t": "ATL @ MIN",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "ATL 0 @ MIN 7",
+"s": "Q1 12:15",
+"live": true
 },
 {
-"t": "TEN @ JAX",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "TEN 0 @ JAX 0",
+"s": "Q1 11:02",
+"live": true
 },
 {
-"t": "BAL @ HOU",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "BAL 0 @ HOU 3",
+"s": "Q1 11:30",
+"live": true
 },
 {
-"t": "NO @ CIN",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "NO 0 @ CIN 0",
+"s": "Q1 10:41",
+"live": true
 },
 {
-"t": "NYJ @ MIA",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "NYJ 0 @ MIA 0",
+"s": "Q1 13:06",
+"live": true
 },
 {
 "t": "NE @ LAC",

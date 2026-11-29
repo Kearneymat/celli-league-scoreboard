@@ -1,0 +1,41 @@
+{
+"status": "live",
+"clock": "Q1 12:15",
+"score": {
+"MIN": 7,
+"ATL": 0
+},
+"players": {
+"Bijan Robinson": {
+"rush_att": 3,
+"rush_yds": 20
+}
+},
+"kickers": {
+"Will Reichard": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
+"defenses": {
+"ATL": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"MIN": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": [
+99
+]
+}
+},
+"src": "ESPN"
+}

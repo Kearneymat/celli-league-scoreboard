@@ -1,0 +1,41 @@
+{
+"status": "live",
+"clock": "Q1 11:30",
+"score": {
+"HOU": 3,
+"BAL": 0
+},
+"players": {
+"C.J. Stroud": {
+"pass_cmp": 3,
+"pass_yds": 45
+}
+},
+"kickers": {
+"Ka'imi Fairbairn": {
+"fg_made_dist": [
+41
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"BAL": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"HOU": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

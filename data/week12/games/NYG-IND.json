@@ -1,0 +1,39 @@
+{
+"status": "live",
+"clock": "Q1 11:59",
+"score": {
+"IND": 7,
+"NYG": 0
+},
+"players": {
+"Cam Skattebo": {
+"rush_att": 1,
+"rush_yds": 5
+}
+},
+"kickers": {
+"Spencer Shrader": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
+"defenses": {
+"NYG": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"IND": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}
