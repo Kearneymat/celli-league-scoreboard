@@ -1,32 +1,39 @@
 {
 "status": "live",
-"clock": "Q1 2:07",
+"clock": "Q2 9:57",
 "score": {
 "SF": 3,
-"SEA": 0
+"SEA": 7
 },
 "players": {
 "Jaxon Smith-Njigba": {
-"rec": 1,
-"rec_yds": 17
+"rec": 2,
+"rec_yds": 38
 },
 "AJ Barner": {
 "rec": 1,
 "rec_yds": 2
 },
 "Christian McCaffrey": {
-"rush_att": 4,
-"rush_yds": 29,
-"rec": 1,
-"rec_yds": 7
+"rush_att": 5,
+"rush_yds": 31,
+"rec": 2,
+"rec_yds": 13
 },
 "Mike Evans": {},
 "George Kittle": {}
 },
-"kickers": {},
+"kickers": {
+"Jason Myers": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
 "defenses": {
 "SEA": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

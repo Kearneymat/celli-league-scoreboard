@@ -390,7 +390,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -441,7 +441,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -669,7 +669,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -821,7 +821,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 210,
+"total": 212,
 "comm": null,
 "prev": 3256,
 "alive": true,
@@ -838,7 +838,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -950,7 +950,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -974,7 +974,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -1047,7 +1047,7 @@
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 16,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -1055,15 +1055,19 @@
 10
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "2 fum rec",
 4
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 }
 ]
@@ -1253,7 +1257,7 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -1427,7 +1431,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -1578,7 +1582,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 167,
+"total": 168,
 "comm": null,
 "prev": 2908,
 "alive": true,
@@ -1712,7 +1716,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -1756,15 +1760,15 @@
 "pos": "K",
 "name": "Andres Borregales",
 "team": "NE",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -1965,7 +1969,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -2092,7 +2096,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 246,
+"total": 248,
 "comm": null,
 "prev": 3182,
 "alive": true,
@@ -2211,7 +2215,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -2221,7 +2225,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -2320,7 +2324,7 @@
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 16,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -2328,15 +2332,19 @@
 10
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "2 fum rec",
 4
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 }
 ]
@@ -2344,7 +2352,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 225,
+"total": 227,
 "comm": null,
 "prev": 3290,
 "alive": true,
@@ -2444,7 +2452,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -2560,7 +2568,7 @@
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 16,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -2568,15 +2576,19 @@
 10
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "2 fum rec",
 4
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 }
 ]
@@ -2719,7 +2731,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -2743,7 +2755,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -2867,7 +2879,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 204,
+"total": 194,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -2898,7 +2910,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -2978,7 +2990,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -3100,19 +3112,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 }
 ]
@@ -3239,7 +3251,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -3393,7 +3405,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -3417,7 +3429,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -3601,7 +3613,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 324,
+"total": 314,
 "comm": null,
 "prev": 3417,
 "alive": true,
@@ -3808,19 +3820,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -4008,7 +4020,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -4325,7 +4337,7 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -4777,7 +4789,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -5056,7 +5068,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -5212,7 +5224,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 255,
+"total": 256,
 "comm": null,
 "prev": 3185,
 "alive": true,
@@ -5378,10 +5390,15 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -5579,7 +5596,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -6060,7 +6077,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -6098,7 +6115,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -6127,7 +6144,7 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -6183,7 +6200,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 204,
+"total": 205,
 "comm": null,
 "prev": 3107,
 "alive": true,
@@ -6301,7 +6318,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -6311,7 +6328,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -6342,10 +6359,15 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -6582,7 +6604,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -6678,7 +6700,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 207,
+"total": 201,
 "comm": null,
 "prev": 2913,
 "alive": true,
@@ -6796,7 +6818,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -6829,23 +6851,13 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
-"on": true
-},
-{
-"pos": "K",
-"name": "Andres Borregales",
-"team": "NE",
 "pts": 1,
 "comm": null,
 "bd": [
@@ -6854,14 +6866,29 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
+"on": true
+},
+{
+"pos": "K",
+"name": "Andres Borregales",
+"team": "NE",
+"pts": 2,
+"comm": null,
+"bd": [
+[
+"2 XP",
+2
+]
+],
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Patriots D",
 "team": "NE",
-"pts": 16,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -6869,34 +6896,38 @@
 10
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "2 fum rec",
 4
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 }
 ]
@@ -6904,7 +6935,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 254,
+"total": 244,
 "comm": null,
 "prev": 2966,
 "alive": true,
@@ -7118,19 +7149,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -7323,7 +7354,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -7478,7 +7509,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -7540,7 +7571,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -7568,7 +7599,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -7815,7 +7846,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -7959,7 +7990,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 194,
+"total": 195,
 "comm": null,
 "prev": 3334,
 "alive": true,
@@ -8152,10 +8183,15 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -8289,7 +8325,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -8336,7 +8372,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -8768,7 +8804,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -8870,7 +8906,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -9006,7 +9042,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 221,
+"total": 211,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -9111,7 +9147,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -9175,7 +9211,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -9270,19 +9306,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 }
 ]
@@ -9290,7 +9326,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 228,
+"total": 229,
 "comm": null,
 "prev": 2192,
 "alive": true,
@@ -9469,10 +9505,15 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -9487,7 +9528,7 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -9551,7 +9592,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 187,
+"total": 177,
 "comm": null,
 "prev": 3331,
 "alive": true,
@@ -9696,7 +9737,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -9757,19 +9798,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -9871,7 +9912,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -9913,7 +9954,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -10057,7 +10098,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 165,
+"total": 156,
 "comm": null,
 "prev": 2837,
 "alive": false,
@@ -10074,7 +10115,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -10151,7 +10192,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -10197,7 +10238,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -10228,10 +10269,15 @@
 "pos": "K",
 "name": "Jason Myers",
 "team": "SEA",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -10264,19 +10310,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -10310,7 +10356,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 244,
+"total": 234,
 "comm": null,
 "prev": 3018,
 "alive": false,
@@ -10341,7 +10387,7 @@
 -5
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -10435,7 +10481,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -10548,19 +10594,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 }
 ]
@@ -10693,7 +10739,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -10713,7 +10759,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -10959,7 +11005,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -11071,7 +11117,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 252,
+"total": 243,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -11190,7 +11236,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -11214,17 +11260,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -11239,7 +11290,7 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -11280,19 +11331,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 }
 ]
@@ -11693,7 +11744,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -11708,7 +11759,7 @@
 1
 ]
 ],
-"game": "NE 7 @ LAC 7 \u00b7 Q2 13:27",
+"game": "NE 14 @ LAC 7 \u00b7 Q2 4:13",
 "on": true
 },
 {
@@ -11830,7 +11881,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -12022,7 +12073,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 273,
+"total": 263,
 "comm": null,
 "prev": 3026,
 "alive": false,
@@ -12236,19 +12287,19 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 24,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
 "2 INT",
 4
 ]
 ],
-"game": "WAS 0 @ ARI 0 \u00b7 Q1 0:39",
+"game": "WAS 7 @ ARI 7 \u00b7 Q2 6:37",
 "on": true
 },
 {
@@ -12390,7 +12441,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -12441,7 +12492,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SEA 0 @ SF 3 \u00b7 Q1 2:07",
+"game": "SEA 7 @ SF 3 \u00b7 Q2 9:57",
 "on": true
 },
 {
@@ -12792,18 +12843,18 @@
 "live": false
 },
 {
-"t": "NE 7 @ LAC 7",
-"s": "Q2 13:27",
+"t": "NE 14 @ LAC 7",
+"s": "Q2 4:13",
 "live": true
 },
 {
-"t": "SEA 0 @ SF 3",
-"s": "Q1 2:07",
+"t": "SEA 7 @ SF 3",
+"s": "Q2 9:57",
 "live": true
 },
 {
-"t": "WAS 0 @ ARI 0",
-"s": "Q1 0:39",
+"t": "WAS 7 @ ARI 7",
+"s": "Q2 6:37",
 "live": true
 },
 {
