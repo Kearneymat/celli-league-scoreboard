@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q2 2:41",
+"clock": "Q2 0:19",
 "score": {
 "ARI": 7,
 "WAS": 7
 },
 "players": {
 "Jayden Daniels": {
-"pass_cmp": 9,
-"pass_yds": 68,
+"pass_cmp": 10,
+"pass_yds": 72,
 "int": 1,
 "rush_att": 1,
 "rush_yds": 11
@@ -26,14 +26,16 @@
 "rec_yds": 1
 },
 "Trey McBride": {
-"rec": 1,
-"rec_yds": 9
+"rec": 2,
+"rec_yds": 13
 }
 },
 "kickers": {
 "Drew Stevens": {
 "fg_made_dist": [],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+34
+],
 "xp_made": 1,
 "xp_missed": 0
 }
