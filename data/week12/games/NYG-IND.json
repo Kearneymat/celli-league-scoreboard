@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q2 5:02",
+"clock": "Q2 2:11",
 "score": {
-"IND": 10,
+"IND": 20,
 "NYG": 20
 },
 "players": {
 "Cam Skattebo": {
-"rush_att": 8,
-"rush_yds": 32
+"rush_att": 9,
+"rush_yds": 38
 },
 "Malik Nabers": {
 "rec": 2,
@@ -28,10 +28,11 @@
 },
 "Spencer Shrader": {
 "fg_made_dist": [
-49
+49,
+38
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
@@ -45,7 +46,7 @@
 },
 "IND": {
 "sacks": 1,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []

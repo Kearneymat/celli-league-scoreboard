@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Halftime",
 "score": {
-"CIN": 6,
+"CIN": 9,
 "NO": 0
 },
 "players": {
@@ -17,15 +17,15 @@
 "Joe Burrow": {
 "pass_cmp": 6,
 "pass_yds": 110,
-"rush_att": 3,
-"rush_yds": 17,
+"rush_att": 4,
+"rush_yds": 20,
 "rush_td_lengths": [
 5
 ]
 },
 "Chase Brown": {
 "rush_att": 5,
-"rush_yds": 11
+"rush_yds": 10
 },
 "Ja'Marr Chase": {
 "rec": 1,
@@ -35,7 +35,9 @@
 },
 "kickers": {
 "Evan McPherson": {
-"fg_made_dist": [],
+"fg_made_dist": [
+54
+],
 "fg_missed_dist": [],
 "xp_made": 0,
 "xp_missed": 1
@@ -43,15 +45,15 @@
 },
 "defenses": {
 "NO": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "CIN": {
-"sacks": 0,
-"int": 0,
+"sacks": 1,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []

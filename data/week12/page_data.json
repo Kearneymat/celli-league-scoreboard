@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 212,
+"total": 222,
 "comm": null,
 "prev": 3468,
 "alive": true,
@@ -35,7 +35,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -72,7 +72,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -106,7 +106,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -117,11 +117,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -131,7 +131,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -162,30 +162,38 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -208,7 +216,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -231,7 +239,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -239,7 +247,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 73,
+"total": 75,
 "comm": null,
 "prev": 3492,
 "alive": true,
@@ -251,7 +259,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -266,7 +274,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -338,7 +346,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -349,11 +357,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -384,15 +392,19 @@
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": -9,
+"pts": 3,
 "comm": null,
 "bd": [
+[
+"54-yd FG",
+12
+],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -411,7 +423,7 @@
 1
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -434,30 +446,26 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -465,7 +473,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 203,
+"total": 204,
 "comm": null,
 "prev": 3606,
 "alive": true,
@@ -491,7 +499,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -572,7 +580,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -631,15 +639,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -662,7 +674,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -684,7 +696,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 185,
+"total": 186,
 "comm": null,
 "prev": 3256,
 "alive": true,
@@ -711,7 +723,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -850,15 +862,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -881,7 +897,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -899,7 +915,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 142,
+"total": 132,
 "comm": null,
 "prev": 3392,
 "alive": true,
@@ -911,7 +927,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -926,7 +942,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -989,11 +1005,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -1003,7 +1019,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1013,7 +1029,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1080,30 +1096,26 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -1142,7 +1154,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1214,7 +1226,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1225,11 +1237,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -1290,7 +1302,7 @@
 2
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -1313,7 +1325,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -1336,7 +1348,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -1344,7 +1356,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 70,
+"total": 75,
 "comm": null,
 "prev": 2908,
 "alive": true,
@@ -1356,7 +1368,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1371,7 +1383,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1414,7 +1426,7 @@
 6
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -1424,7 +1436,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1435,11 +1447,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -1464,7 +1476,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -1474,7 +1486,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -1484,7 +1496,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1501,15 +1513,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -1530,7 +1546,7 @@
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
@@ -1538,11 +1554,19 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
+"1 INT",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -1550,7 +1574,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 173,
+"total": 176,
 "comm": null,
 "prev": 3269,
 "alive": true,
@@ -1581,7 +1605,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1661,7 +1685,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1681,7 +1705,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1698,53 +1722,57 @@
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": -9,
+"pts": 3,
 "comm": null,
 "bd": [
+[
+"54-yd FG",
+12
+],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -1763,7 +1791,7 @@
 0
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 }
 ]
@@ -1771,7 +1799,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 184,
+"total": 193,
 "comm": null,
 "prev": 3182,
 "alive": true,
@@ -1802,7 +1830,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1878,7 +1906,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1929,15 +1957,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -1960,7 +1992,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -1978,7 +2010,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 182,
+"total": 183,
 "comm": null,
 "prev": 3290,
 "alive": true,
@@ -2009,7 +2041,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2085,7 +2117,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2096,11 +2128,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -2145,15 +2177,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -2185,7 +2221,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 142,
+"total": 147,
 "comm": null,
 "prev": 3360,
 "alive": true,
@@ -2202,7 +2238,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2212,7 +2248,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -2246,7 +2282,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -2271,11 +2307,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -2285,7 +2321,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2326,15 +2362,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -2349,7 +2389,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -2372,14 +2412,14 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
@@ -2387,11 +2427,19 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
+"1 INT",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -2399,7 +2447,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 145,
+"total": 144,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -2488,11 +2536,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -2512,7 +2560,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2559,45 +2607,45 @@
 2
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -2615,7 +2663,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 144,
+"total": 135,
 "comm": null,
 "prev": 3280,
 "alive": true,
@@ -2646,7 +2694,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2722,7 +2770,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2763,15 +2811,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -2781,7 +2833,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2804,30 +2856,26 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -2835,7 +2883,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 119,
+"total": 123,
 "comm": null,
 "prev": 3048,
 "alive": true,
@@ -2852,7 +2900,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2920,7 +2968,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2930,7 +2978,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2941,11 +2989,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -3002,7 +3050,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3025,14 +3073,14 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
@@ -3040,11 +3088,19 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
+"1 INT",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -3052,7 +3108,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 262,
+"total": 263,
 "comm": null,
 "prev": 3417,
 "alive": true,
@@ -3167,7 +3223,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -3177,7 +3233,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3222,15 +3278,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -3263,7 +3323,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 }
 ]
@@ -3271,7 +3331,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 175,
+"total": 166,
 "comm": null,
 "prev": 3106,
 "alive": true,
@@ -3302,7 +3362,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3364,7 +3424,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3374,7 +3434,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3385,11 +3445,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -3436,22 +3496,26 @@
 2
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -3474,30 +3538,26 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -3536,7 +3596,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3627,11 +3687,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -3674,7 +3734,7 @@
 1
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3717,7 +3777,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 }
 ]
@@ -3725,7 +3785,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 196,
+"total": 205,
 "comm": null,
 "prev": 3450,
 "alive": true,
@@ -3877,22 +3937,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -3907,7 +3971,7 @@
 2
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -3930,7 +3994,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3949,7 +4013,7 @@
 0
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 }
 ]
@@ -3957,7 +4021,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 190,
+"total": 211,
 "comm": null,
 "prev": 2948,
 "alive": true,
@@ -3974,7 +4038,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3984,7 +4048,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -4035,7 +4099,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4111,37 +4175,45 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": -9,
+"pts": 3,
 "comm": null,
 "bd": [
+[
+"54-yd FG",
+12
+],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -4164,7 +4236,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4187,7 +4259,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 }
 ]
@@ -4195,7 +4267,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 196,
+"total": 187,
 "comm": null,
 "prev": 3294,
 "alive": true,
@@ -4226,7 +4298,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4288,7 +4360,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -4298,7 +4370,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4337,7 +4409,7 @@
 7
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -4352,22 +4424,26 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -4390,30 +4466,26 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -4421,7 +4493,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 190,
+"total": 180,
 "comm": null,
 "prev": 3185,
 "alive": true,
@@ -4452,7 +4524,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4519,11 +4591,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -4533,7 +4605,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4543,7 +4615,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4592,7 +4664,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4613,23 +4685,19 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -4637,7 +4705,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 174,
+"total": 173,
 "comm": null,
 "prev": 2808,
 "alive": true,
@@ -4744,11 +4812,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -4782,22 +4850,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -4830,30 +4902,26 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -4892,7 +4960,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4982,7 +5050,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5006,7 +5074,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -5071,7 +5139,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -5079,7 +5147,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 164,
+"total": 168,
 "comm": null,
 "prev": 3038,
 "alive": true,
@@ -5091,7 +5159,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -5101,7 +5169,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -5196,7 +5264,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -5267,14 +5335,14 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
@@ -5282,11 +5350,19 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
+"1 INT",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -5325,7 +5401,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5392,11 +5468,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -5469,7 +5545,7 @@
 1
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -5506,7 +5582,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -5514,7 +5590,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 211,
+"total": 201,
 "comm": null,
 "prev": 3494,
 "alive": true,
@@ -5545,7 +5621,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5625,7 +5701,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5636,11 +5712,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -5659,7 +5735,7 @@
 7
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -5698,30 +5774,26 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -5744,7 +5816,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -5783,7 +5855,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5806,7 +5878,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -5878,7 +5950,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5888,7 +5960,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -5946,7 +6018,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 187,
+"total": 195,
 "comm": null,
 "prev": 2966,
 "alive": true,
@@ -5977,7 +6049,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6053,7 +6125,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6063,7 +6135,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6094,26 +6166,11 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
-"comm": null,
-"bd": [
-[
-"41-yd FG",
-9
-]
-],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
-"on": true
-},
-{
-"pos": "K",
-"name": "Spencer Shrader",
-"team": "IND",
 "pts": 10,
 "comm": null,
 "bd": [
 [
-"49-yd FG",
+"41-yd FG",
 9
 ],
 [
@@ -6121,7 +6178,30 @@
 1
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
+"on": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 17,
+"comm": null,
+"bd": [
+[
+"49-yd FG",
+9
+],
+[
+"38-yd FG",
+6
+],
+[
+"2 XP",
+2
+]
+],
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -6154,7 +6234,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -6162,7 +6242,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 166,
+"total": 175,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -6179,7 +6259,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6189,7 +6269,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6269,7 +6349,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6288,7 +6368,7 @@
 -3
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -6327,22 +6407,26 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -6365,7 +6449,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -6388,7 +6472,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -6396,7 +6480,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 176,
+"total": 178,
 "comm": null,
 "prev": 2919,
 "alive": true,
@@ -6495,11 +6579,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -6529,7 +6613,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -6544,22 +6628,26 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": -9,
+"pts": 3,
 "comm": null,
 "bd": [
+[
+"54-yd FG",
+12
+],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6576,23 +6664,19 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -6600,7 +6684,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 206,
+"total": 197,
 "comm": null,
 "prev": 3307,
 "alive": true,
@@ -6631,7 +6715,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6698,11 +6782,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -6712,7 +6796,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6751,22 +6835,26 @@
 7
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -6781,7 +6869,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6804,30 +6892,26 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -6835,7 +6919,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 132,
+"total": 122,
 "comm": null,
 "prev": 3334,
 "alive": true,
@@ -6866,7 +6950,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6957,11 +7041,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -6985,7 +7069,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -7000,7 +7084,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7033,30 +7117,26 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -7081,7 +7161,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7091,7 +7171,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7153,7 +7233,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7174,11 +7254,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -7231,7 +7311,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7254,7 +7334,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -7277,7 +7357,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -7285,7 +7365,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 253,
+"total": 258,
 "comm": null,
 "prev": 2971,
 "alive": true,
@@ -7395,7 +7475,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7406,11 +7486,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -7455,22 +7535,26 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
@@ -7478,11 +7562,19 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
+"1 INT",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7505,7 +7597,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -7513,7 +7605,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 121,
+"total": 123,
 "comm": null,
 "prev": 3050,
 "alive": true,
@@ -7530,7 +7622,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7603,11 +7695,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -7617,7 +7709,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -7651,7 +7743,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -7666,22 +7758,26 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": -9,
+"pts": 3,
 "comm": null,
 "bd": [
+[
+"54-yd FG",
+12
+],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7704,30 +7800,26 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -7735,7 +7827,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 56,
+"total": 57,
 "comm": null,
 "prev": 3144,
 "alive": true,
@@ -7747,7 +7839,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7757,7 +7849,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -7767,7 +7859,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7777,7 +7869,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -7800,7 +7892,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7820,7 +7912,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -7831,11 +7923,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -7845,7 +7937,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7880,22 +7972,26 @@
 2
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -7918,7 +8014,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -7953,7 +8049,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7963,7 +8059,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8058,11 +8154,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8086,7 +8182,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -8129,7 +8225,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8152,7 +8248,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -8191,7 +8287,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8242,7 +8338,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8294,7 +8390,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8314,7 +8410,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -8329,7 +8425,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8344,7 +8440,7 @@
 2
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8377,7 +8473,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 }
 ]
@@ -8385,7 +8481,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 178,
+"total": 177,
 "comm": null,
 "prev": 2529,
 "alive": false,
@@ -8416,7 +8512,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8478,7 +8574,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8498,7 +8594,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8517,7 +8613,7 @@
 7
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8527,22 +8623,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -8557,7 +8657,7 @@
 2
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8580,30 +8680,26 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -8611,7 +8707,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 15,
+"total": 17,
 "comm": null,
 "prev": 2837,
 "alive": false,
@@ -8633,7 +8729,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -8643,7 +8739,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8672,7 +8768,7 @@
 6
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8692,7 +8788,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8702,7 +8798,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8732,7 +8828,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -8749,15 +8845,19 @@
 "pos": "K",
 "name": "Evan McPherson",
 "team": "CIN",
-"pts": -9,
+"pts": 3,
 "comm": null,
 "bd": [
+[
+"54-yd FG",
+12
+],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8774,23 +8874,19 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -8798,7 +8894,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 173,
+"total": 182,
 "comm": null,
 "prev": 3018,
 "alive": false,
@@ -8895,7 +8991,7 @@
 -3
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -8910,7 +9006,7 @@
 6
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -8940,22 +9036,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -8970,7 +9070,7 @@
 2
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -8993,7 +9093,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -9011,7 +9111,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 177,
+"total": 178,
 "comm": null,
 "prev": 2988,
 "alive": false,
@@ -9037,7 +9137,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -9088,7 +9188,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -9107,7 +9207,7 @@
 -3
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -9117,7 +9217,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9174,15 +9274,19 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 10,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "NYJ 3 @ MIA 0 \u00b7 Q2 10:52",
+"game": "NYJ 10 @ MIA 0 \u00b7 Q2 6:11",
 "on": true
 },
 {
@@ -9205,7 +9309,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -9228,7 +9332,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 }
 ]
@@ -9236,7 +9340,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 110,
+"total": 119,
 "comm": null,
 "prev": 2616,
 "alive": false,
@@ -9262,7 +9366,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -9397,15 +9501,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -9428,7 +9536,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -9560,7 +9668,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9637,7 +9745,7 @@
 0
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -9655,7 +9763,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 188,
+"total": 182,
 "comm": null,
 "prev": 2800,
 "alive": false,
@@ -9686,7 +9794,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9724,7 +9832,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -9837,14 +9945,14 @@
 1
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
@@ -9852,23 +9960,8 @@
 20
 ],
 [
-"Leading",
-0
-]
-],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
-"on": true
-},
-{
-"pos": "DEF",
-"name": "Giants D",
-"team": "NYG",
-"pts": 12,
-"comm": null,
-"bd": [
-[
-"10 pts allowed",
-10
+"1 sacks",
+2
 ],
 [
 "1 INT",
@@ -9879,7 +9972,26 @@
 0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Giants D",
+"team": "NYG",
+"pts": 2,
+"comm": null,
+"bd": [
+[
+"20 pts allowed",
+0
+],
+[
+"1 INT",
+2
+]
+],
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -9887,7 +9999,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 192,
+"total": 182,
 "comm": null,
 "prev": 2962,
 "alive": false,
@@ -9918,7 +10030,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10008,7 +10120,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10018,7 +10130,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10057,7 +10169,7 @@
 1
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -10080,30 +10192,26 @@
 0
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -10111,7 +10219,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 9,
+"total": 18,
 "comm": null,
 "prev": 2279,
 "alive": false,
@@ -10280,15 +10388,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -10324,7 +10436,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 179,
+"total": 178,
 "comm": null,
 "prev": 3026,
 "alive": false,
@@ -10355,7 +10467,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10389,7 +10501,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -10414,11 +10526,11 @@
 "comm": null,
 "bd": [
 [
-"50 rec yds",
+"5 catches",
 5
 ]
 ],
-"game": "ATL 7 @ MIN 14 \u00b7 Q2 4:01",
+"game": "ATL 7 @ MIN 14 \u00b7 Q2 1:37",
 "on": true
 },
 {
@@ -10428,7 +10540,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -10438,7 +10550,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10462,7 +10574,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 },
 {
@@ -10483,15 +10595,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 9,
+"pts": 18,
 "comm": null,
 "bd": [
 [
 "41-yd FG",
 9
+],
+[
+"41-yd FG",
+9
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -10508,23 +10624,19 @@
 "pos": "DEF",
 "name": "Giants D",
 "team": "NYG",
-"pts": 12,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"20 pts allowed",
+0
 ],
 [
 "1 INT",
 2
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "NYG 20 @ IND 10 \u00b7 Q2 5:02",
+"game": "NYG 20 @ IND 20 \u00b7 Q2 2:11",
 "on": true
 }
 ]
@@ -10549,7 +10661,7 @@
 6
 ]
 ],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10559,7 +10671,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -10631,7 +10743,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10641,7 +10753,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 0 @ CIN 6 \u00b7 Q2 2:00",
+"game": "NO 0 @ CIN 9 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10694,7 +10806,7 @@
 3
 ]
 ],
-"game": "TEN 10 @ JAX 21 \u00b7 Q2 5:50",
+"game": "TEN 10 @ JAX 21 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -10713,7 +10825,7 @@
 0
 ]
 ],
-"game": "BAL 10 @ HOU 3 \u00b7 Q2 4:47",
+"game": "BAL 10 @ HOU 6 \u00b7 Q2 1:55",
 "on": true
 },
 {
@@ -10976,33 +11088,33 @@
 "live": false
 },
 {
-"t": "NYG 20 @ IND 10",
-"s": "Q2 5:02",
+"t": "NYG 20 @ IND 20",
+"s": "Q2 2:11",
 "live": true
 },
 {
 "t": "ATL 7 @ MIN 14",
-"s": "Q2 4:01",
+"s": "Q2 1:37",
 "live": true
 },
 {
 "t": "TEN 10 @ JAX 21",
-"s": "Q2 5:50",
-"live": true
-},
-{
-"t": "BAL 10 @ HOU 3",
-"s": "Q2 4:47",
-"live": true
-},
-{
-"t": "NO 0 @ CIN 6",
 "s": "Q2 2:00",
 "live": true
 },
 {
-"t": "NYJ 3 @ MIA 0",
-"s": "Q2 10:52",
+"t": "BAL 10 @ HOU 6",
+"s": "Q2 1:55",
+"live": true
+},
+{
+"t": "NO 0 @ CIN 9",
+"s": "Halftime",
+"live": true
+},
+{
+"t": "NYJ 10 @ MIA 0",
+"s": "Q2 6:11",
 "live": true
 },
 {
