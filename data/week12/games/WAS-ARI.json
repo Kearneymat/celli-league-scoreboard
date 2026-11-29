@@ -1,25 +1,25 @@
 {
 "status": "live",
-"clock": "Q3 4:58",
+"clock": "Q3 1:12",
 "score": {
 "ARI": 7,
-"WAS": 7
+"WAS": 10
 },
 "players": {
 "Jayden Daniels": {
-"pass_cmp": 12,
-"pass_yds": 80,
+"pass_cmp": 14,
+"pass_yds": 100,
 "int": 1,
-"rush_att": 3,
-"rush_yds": 11
+"rush_att": 4,
+"rush_yds": 17
 },
 "Stefon Diggs": {
 "rec": 5,
 "rec_yds": 46
 },
 "Antonio Williams": {
-"rec": 3,
-"rec_yds": 23
+"rec": 4,
+"rec_yds": 32
 },
 "Chig Okonkwo": {
 "rec": 2,
@@ -32,7 +32,9 @@
 },
 "kickers": {
 "Drew Stevens": {
-"fg_made_dist": [],
+"fg_made_dist": [
+52
+],
 "fg_missed_dist": [
 34
 ],
