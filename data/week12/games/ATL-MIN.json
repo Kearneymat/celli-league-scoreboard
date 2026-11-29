@@ -1,19 +1,23 @@
 {
 "status": "live",
-"clock": "Q4 10:24",
+"clock": "Q4 6:49",
 "score": {
-"MIN": 21,
+"MIN": 28,
 "ATL": 14
 },
 "players": {
 "Bijan Robinson": {
-"rush_att": 25,
-"rush_yds": 149,
-"rec": 1,
-"rec_yds": 23,
+"rush_att": 27,
+"rush_yds": 151,
+"rec": 2,
+"rec_yds": 32,
 "rush_td_lengths": [
 3
 ]
+},
+"Justin Jefferson": {
+"rec": 8,
+"rec_yds": 74
 },
 "T.J. Hockenson": {
 "rec": 4,
@@ -21,17 +25,13 @@
 "rec_td_lengths": [
 19
 ]
-},
-"Justin Jefferson": {
-"rec": 7,
-"rec_yds": 58
 }
 },
 "kickers": {
 "Will Reichard": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 3,
+"xp_made": 4,
 "xp_missed": 0
 }
 },
@@ -44,9 +44,9 @@
 "def_st_td_lengths": []
 },
 "MIN": {
-"sacks": 1,
+"sacks": 2,
 "int": 2,
-"fum_rec": 0,
+"fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": [
 99
