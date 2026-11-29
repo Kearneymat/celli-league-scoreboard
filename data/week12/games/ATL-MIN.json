@@ -1,19 +1,23 @@
 {
 "status": "live",
-"clock": "Q2 12:00",
+"clock": "Q2 8:23",
 "score": {
 "MIN": 14,
 "ATL": 7
 },
 "players": {
 "Bijan Robinson": {
-"rush_att": 11,
-"rush_yds": 40,
+"rush_att": 14,
+"rush_yds": 66,
 "rec": 1,
 "rec_yds": 23,
 "rush_td_lengths": [
 3
 ]
+},
+"Justin Jefferson": {
+"rec": 3,
+"rec_yds": 34
 },
 "T.J. Hockenson": {
 "rec": 2,
@@ -21,10 +25,6 @@
 "rec_td_lengths": [
 19
 ]
-},
-"Justin Jefferson": {
-"rec": 2,
-"rec_yds": 17
 }
 },
 "kickers": {
