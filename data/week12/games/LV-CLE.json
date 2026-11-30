@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q3 1:04",
+"clock": "Q4 13:01",
 "score": {
 "CLE": 13,
-"LV": 10
+"LV": 13
 },
 "players": {
 "Michael Mayer": {
@@ -20,14 +20,17 @@
 "rec_yds": 62
 },
 "Harold Fannin": {
-"rec": 3,
-"rec_yds": 21
+"rush_att": 1,
+"rush_yds": -3,
+"rec": 4,
+"rec_yds": 32
 }
 },
 "kickers": {
 "Matt Gay": {
 "fg_made_dist": [
-54
+54,
+38
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
@@ -43,7 +46,7 @@
 "def_st_td_lengths": []
 },
 "CLE": {
-"sacks": 3,
+"sacks": 4,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
