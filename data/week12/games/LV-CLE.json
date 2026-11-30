@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Q2 0:31",
 "score": {
 "CLE": 3,
-"LV": 0
+"LV": 3
 },
 "players": {
 "Michael Mayer": {
@@ -13,15 +13,24 @@
 "KC Concepcion": {
 "rush_att": 1,
 "rush_yds": 1,
-"rec": 3,
-"rec_yds": 44
+"rec": 4,
+"rec_yds": 50
 },
 "Harold Fannin": {
 "rec": 2,
 "rec_yds": 15
 }
 },
-"kickers": {},
+"kickers": {
+"Matt Gay": {
+"fg_made_dist": [
+54
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
 "defenses": {
 "LV": {
 "sacks": 0,
@@ -31,7 +40,7 @@
 "def_st_td_lengths": []
 },
 "CLE": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

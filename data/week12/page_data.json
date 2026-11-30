@@ -158,7 +158,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -585,7 +585,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 306,
+"total": 311,
 "comm": null,
 "prev": 3606,
 "alive": true,
@@ -726,10 +726,15 @@
 "pos": "WR",
 "name": "KC Concepcion",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"bd": [
+[
+"50 rec yds",
+5
+]
+],
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -1308,7 +1313,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -1563,7 +1568,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -2092,7 +2097,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -2368,7 +2373,7 @@
 5
 ]
 ],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -2651,7 +2656,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -3201,7 +3206,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -3476,7 +3481,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -3985,7 +3990,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -4527,7 +4532,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -5323,7 +5328,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -5628,7 +5633,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -6650,7 +6655,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -7443,7 +7448,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -7850,7 +7855,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 294,
+"total": 291,
 "comm": null,
 "prev": 2919,
 "alive": true,
@@ -7995,7 +8000,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -8068,23 +8073,19 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 24,
+"pts": 21,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"3 pts allowed",
+15
 ],
 [
-"2 sacks",
-4
-],
-[
-"Leading",
-0
+"3 sacks",
+6
 ]
 ],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -8254,7 +8255,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -8847,7 +8848,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -9102,7 +9103,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -9680,7 +9681,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -10780,7 +10781,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -11039,7 +11040,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -11173,7 +11174,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 257,
+"total": 269,
 "comm": null,
 "prev": 2988,
 "alive": false,
@@ -11339,17 +11340,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"bd": [
+[
+"54-yd FG",
+12
+]
+],
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -11611,7 +11617,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -12125,7 +12131,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LV 0 @ CLE 3 \u00b7 Q2 2:00",
+"game": "LV 3 @ CLE 3 \u00b7 Q2 0:31",
 "on": true
 },
 {
@@ -13518,8 +13524,8 @@
 "live": false
 },
 {
-"t": "LV 0 @ CLE 3",
-"s": "Q2 2:00",
+"t": "LV 3 @ CLE 3",
+"s": "Q2 0:31",
 "live": true
 },
 {
