@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q4 3:46",
+"clock": "Q4 1:49",
 "score": {
-"ARI": 10,
-"WAS": 24
+"ARI": 17,
+"WAS": 27
 },
 "players": {
 "Jayden Daniels": {
@@ -26,14 +26,18 @@
 "rec_yds": 28
 },
 "Trey McBride": {
-"rec": 3,
-"rec_yds": 24
+"rec": 6,
+"rec_yds": 67,
+"rec_td_lengths": [
+6
+]
 }
 },
 "kickers": {
 "Drew Stevens": {
 "fg_made_dist": [
-52
+52,
+53
 ],
 "fg_missed_dist": [
 34
