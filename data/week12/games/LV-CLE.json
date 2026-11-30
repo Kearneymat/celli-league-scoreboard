@@ -1,14 +1,17 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 13:16",
 "score": {
 "CLE": 10,
-"LV": 3
+"LV": 10
 },
 "players": {
 "Michael Mayer": {
-"rec": 3,
-"rec_yds": 28
+"rec": 4,
+"rec_yds": 50,
+"rec_td_lengths": [
+22
+]
 },
 "KC Concepcion": {
 "rush_att": 1,
@@ -27,7 +30,7 @@
 54
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
@@ -35,7 +38,7 @@
 "LV": {
 "sacks": 0,
 "int": 0,
-"fum_rec": 0,
+"fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
 },
