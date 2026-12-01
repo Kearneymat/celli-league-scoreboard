@@ -84,8 +84,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -374,8 +374,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -1157,7 +1157,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 247,
+"total": 246,
 "comm": null,
 "prev": 3392,
 "alive": true,
@@ -1241,8 +1241,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -1357,11 +1357,16 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": -1,
 "comm": null,
-"bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"bd": [
+[
+"missed 55-yd FG",
+-1
+]
+],
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1500,8 +1505,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -1761,8 +1766,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -2312,8 +2317,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -2872,8 +2877,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -3155,8 +3160,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -3456,8 +3461,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -3726,8 +3731,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -4238,8 +4243,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -4450,7 +4455,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 226,
+"total": 240,
 "comm": null,
 "prev": 3208,
 "alive": true,
@@ -4522,8 +4527,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -4665,11 +4670,24 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"bd": [
+[
+"10 pts allowed",
+10
+],
+[
+"2 sacks",
+4
+],
+[
+"Trailing",
+0
+]
+],
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5346,8 +5364,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -5831,7 +5849,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 246,
+"total": 245,
 "comm": null,
 "prev": 2808,
 "alive": true,
@@ -5899,8 +5917,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -6036,11 +6054,16 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": -1,
 "comm": null,
-"bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"bd": [
+[
+"missed 55-yd FG",
+-1
+]
+],
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6153,8 +6176,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -7204,8 +7227,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -7475,8 +7498,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -8041,8 +8064,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -8594,8 +8617,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -9428,8 +9451,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -10774,7 +10797,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 221,
+"total": 233,
 "comm": null,
 "prev": 2837,
 "alive": false,
@@ -10836,11 +10859,20 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"3-yd TD run",
+6
+]
+],
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -11140,8 +11172,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -11481,8 +11513,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "TE",
@@ -11641,7 +11673,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 203,
+"total": 202,
 "comm": null,
 "prev": 2616,
 "alive": false,
@@ -11824,11 +11856,16 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": -1,
 "comm": null,
-"bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"bd": [
+[
+"missed 55-yd FG",
+-1
+]
+],
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "K",
@@ -12511,8 +12548,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -12779,8 +12816,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -12991,8 +13028,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "RB",
@@ -13204,7 +13241,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 254,
+"total": 268,
 "comm": null,
 "prev": 2726,
 "alive": false,
@@ -13302,8 +13339,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 },
 {
 "pos": "WR",
@@ -13431,11 +13468,24 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "CAR @ TB \u00b7 Mon 8:15 ET",
-"yet": true
+"bd": [
+[
+"10 pts allowed",
+10
+],
+[
+"2 sacks",
+4
+],
+[
+"Trailing",
+0
+]
+],
+"game": "CAR 10 @ TB 0 \u00b7 Q2 12:35",
+"on": true
 }
 ]
 },
@@ -13737,9 +13787,9 @@
 "live": false
 },
 {
-"t": "CAR @ TB",
-"s": "Mon 8:15 ET",
-"live": false
+"t": "CAR 10 @ TB 0",
+"s": "Q2 12:35",
+"live": true
 }
 ]
 }
