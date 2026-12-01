@@ -1,18 +1,18 @@
 {
 "status": "live",
-"clock": "Q2 10:03",
+"clock": "Q2 5:41",
 "score": {
 "TB": 0,
 "CAR": 10
 },
 "players": {
 "Bucky Irving": {
-"rush_att": 5,
-"rush_yds": 41
+"rush_att": 6,
+"rush_yds": 43
 },
 "Chuba Hubbard": {
-"rush_att": 10,
-"rush_yds": 68,
+"rush_att": 11,
+"rush_yds": 73,
 "rec": 2,
 "rec_yds": 15,
 "rush_td_lengths": [
@@ -22,6 +22,10 @@
 "Tetairoa McMillan": {
 "rec": 2,
 "rec_yds": 29
+},
+"Jalen Coker": {
+"rec": 1,
+"rec_yds": 5
 }
 },
 "kickers": {
@@ -37,7 +41,7 @@
 },
 "defenses": {
 "CAR": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
