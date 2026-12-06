@@ -1,16 +1,16 @@
 {
 "status": "live",
-"clock": "Q2 0:25",
+"clock": "Halftime",
 "score": {
-"ARI": 14,
+"ARI": 17,
 "PHI": 28
 },
 "players": {
 "Joe Milton": {
 "pass_cmp": 7,
 "pass_yds": 58,
-"rush_att": 2,
-"rush_yds": 2,
+"rush_att": 3,
+"rush_yds": 1,
 "pass_td_lengths": [
 14
 ]
@@ -59,7 +59,9 @@
 "xp_missed": 0
 },
 "Chad Ryland": {
-"fg_made_dist": [],
+"fg_made_dist": [
+30
+],
 "fg_missed_dist": [],
 "xp_made": 2,
 "xp_missed": 0

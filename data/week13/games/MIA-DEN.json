@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q2 0:47",
+"clock": "Halftime",
 "score": {
 "DEN": 20,
 "MIA": 3
@@ -19,8 +19,8 @@
 "Bo Nix": {
 "pass_cmp": 17,
 "pass_yds": 170,
-"rush_att": 1,
-"rush_yds": 2,
+"rush_att": 2,
+"rush_yds": 1,
 "pass_td_lengths": [
 3
 ]
@@ -65,7 +65,7 @@
 "def_st_td_lengths": []
 },
 "DEN": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
