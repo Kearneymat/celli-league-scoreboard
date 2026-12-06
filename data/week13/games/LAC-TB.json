@@ -1,22 +1,22 @@
 {
 "status": "live",
-"clock": "Q3 10:01",
+"clock": "Q3 4:04",
 "score": {
 "TB": 13,
-"LAC": 3
+"LAC": 6
 },
 "players": {
 "Omarion Hampton": {
-"rush_att": 12,
-"rush_yds": 48
+"rush_att": 14,
+"rush_yds": 50
 },
 "Ladd McConkey": {
 "rec": 3,
 "rec_yds": 65
 },
 "Baker Mayfield": {
-"pass_cmp": 14,
-"pass_yds": 185,
+"pass_cmp": 15,
+"pass_yds": 202,
 "rush_att": 2,
 "rush_yds": 6,
 "pass_td_lengths": [
@@ -24,8 +24,8 @@
 ]
 },
 "Bucky Irving": {
-"rush_att": 14,
-"rush_yds": 26,
+"rush_att": 18,
+"rush_yds": 38,
 "rec": 3,
 "rec_yds": 33,
 "rec_td_lengths": [
@@ -44,7 +44,8 @@
 "kickers": {
 "Cameron Dicker": {
 "fg_made_dist": [
-41
+41,
+25
 ],
 "fg_missed_dist": [],
 "xp_made": 0,

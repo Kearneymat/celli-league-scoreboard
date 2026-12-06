@@ -1,14 +1,15 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 13:43",
 "score": {
-"CHI": 10,
+"CHI": 17,
 "JAX": 9
 },
 "players": {
 "Trevor Lawrence": {
 "pass_cmp": 9,
 "pass_yds": 59,
+"int": 1,
 "rush_att": 5,
 "rush_yds": 46,
 "rush_td_lengths": [
@@ -20,10 +21,11 @@
 "rec_yds": 40
 },
 "Caleb Williams": {
-"pass_cmp": 8,
-"pass_yds": 107,
+"pass_cmp": 9,
+"pass_yds": 139,
 "pass_td_lengths": [
-49
+49,
+32
 ]
 },
 "D'Andre Swift": {
@@ -56,7 +58,7 @@
 47
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
@@ -70,7 +72,7 @@
 },
 "CHI": {
 "sacks": 0,
-"int": 0,
+"int": 1,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
