@@ -1,17 +1,28 @@
 {
 "status": "live",
-"clock": "Q1 14:21",
+"clock": "Q1 8:05",
 "score": {
-"ARI": 0,
+"ARI": 7,
 "PHI": 0
 },
 "players": {
 "Tyler Allgeier": {
-"rush_att": 2,
-"rush_yds": 15
+"rush_att": 6,
+"rush_yds": 26,
+"rush_td_lengths": [
+9
+]
+},
+"Trey McBride": {}
+},
+"kickers": {
+"Chad Ryland": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
 }
 },
-"kickers": {},
 "defenses": {
 "PHI": {
 "sacks": 0,

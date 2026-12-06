@@ -25,8 +25,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -114,8 +113,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -124,8 +122,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -147,8 +144,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -170,8 +166,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -190,7 +185,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -213,8 +208,7 @@
 2
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -226,9 +220,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -262,7 +260,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 137,
+"total": 132,
 "comm": null,
 "prev": 3746,
 "alive": true,
@@ -295,8 +293,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -328,8 +325,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -338,7 +334,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -385,8 +381,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -408,8 +403,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -474,21 +468,25 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -503,7 +501,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 }
 ]
@@ -511,7 +509,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 149,
+"total": 158,
 "comm": null,
 "prev": 3923,
 "alive": true,
@@ -532,8 +530,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -604,7 +601,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -627,8 +624,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -637,7 +633,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -662,17 +658,21 @@
 5
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"bd": [
+[
+"47-yd FG",
+9
+]
+],
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -703,8 +703,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -716,9 +715,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -752,7 +755,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 141,
+"total": 157,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -801,8 +804,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -811,7 +813,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -889,7 +891,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -899,7 +901,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -938,10 +940,15 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"bd": [
+[
+"47-yd FG",
+9
+]
+],
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -954,16 +961,20 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -971,8 +982,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -983,19 +994,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 161,
+"total": 167,
 "comm": null,
 "prev": 3682,
 "alive": true,
@@ -1007,7 +1017,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -1038,8 +1048,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1065,17 +1074,21 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Tyler Allgeier",
 "team": "ARI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"bd": [
+[
+"9-yd TD run",
+6
+]
+],
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -1095,7 +1108,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -1128,8 +1141,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1138,8 +1150,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1167,8 +1178,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -1212,9 +1222,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -1269,8 +1283,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -1306,8 +1319,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1371,8 +1383,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1381,7 +1392,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -1410,7 +1421,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -1430,7 +1441,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -1443,9 +1454,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -1500,8 +1515,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -1542,7 +1556,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -1571,8 +1585,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1594,8 +1607,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1629,8 +1641,7 @@
 5
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1683,9 +1694,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -1731,8 +1746,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -1768,8 +1782,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1791,8 +1804,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1842,8 +1854,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1865,8 +1876,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1903,8 +1913,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -1934,8 +1943,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -1957,9 +1965,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -1993,7 +2005,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 156,
+"total": 146,
 "comm": null,
 "prev": 3564,
 "alive": true,
@@ -2026,8 +2038,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -2063,8 +2074,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2086,8 +2096,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2144,7 +2153,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -2163,7 +2172,7 @@
 11
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -2214,22 +2223,25 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -2271,7 +2283,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -2364,8 +2376,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2383,8 +2394,7 @@
 8
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2393,7 +2403,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -2462,9 +2472,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -2519,8 +2533,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -2556,8 +2569,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2643,8 +2655,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2707,8 +2718,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -2730,9 +2740,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -2766,7 +2780,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 207,
+"total": 216,
 "comm": null,
 "prev": 3582,
 "alive": true,
@@ -2850,8 +2864,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2870,8 +2883,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2915,8 +2927,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -2925,7 +2936,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -2966,17 +2977,21 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"bd": [
+[
+"47-yd FG",
+9
+]
+],
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -2989,9 +3004,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -3025,7 +3044,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 182,
+"total": 172,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -3056,8 +3075,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3083,8 +3101,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3135,7 +3152,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -3192,7 +3209,7 @@
 11
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -3237,8 +3254,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3250,24 +3266,32 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 }
 ]
@@ -3296,8 +3320,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -3316,7 +3339,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -3391,8 +3414,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3423,8 +3445,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3469,8 +3490,7 @@
 2
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3492,9 +3512,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -3524,8 +3548,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3551,8 +3574,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3574,8 +3596,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3606,7 +3627,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -3663,7 +3684,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -3708,8 +3729,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3721,9 +3741,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -3806,8 +3830,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3829,8 +3852,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3888,8 +3910,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3925,8 +3946,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3980,9 +4000,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -4089,8 +4113,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4109,8 +4132,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4165,7 +4187,7 @@
 11
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -4196,8 +4218,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -4229,9 +4250,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -4239,7 +4264,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 113,
+"total": 103,
 "comm": null,
 "prev": 3446,
 "alive": true,
@@ -4260,8 +4285,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -4317,8 +4341,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4354,8 +4377,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4392,7 +4414,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -4439,15 +4461,19 @@
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 }
 ]
@@ -4455,7 +4481,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 174,
+"total": 175,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -4492,8 +4518,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -4542,8 +4567,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4581,8 +4605,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4596,8 +4619,7 @@
 5
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4655,14 +4677,13 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
 [
@@ -4670,23 +4691,27 @@
 3
 ],
 [
+"31-yd FG",
+6
+],
+[
 "3 XP",
 3
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -4701,7 +4726,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -4714,9 +4739,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -4724,7 +4753,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 198,
+"total": 205,
 "comm": null,
 "prev": 3650,
 "alive": true,
@@ -4771,8 +4800,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4798,8 +4826,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4849,8 +4876,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4868,8 +4894,7 @@
 8
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4897,8 +4922,7 @@
 12
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -4948,8 +4972,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -4991,7 +5014,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -4999,8 +5022,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -5011,19 +5034,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 220,
+"total": 217,
 "comm": null,
 "prev": 3481,
 "alive": true,
@@ -5060,8 +5082,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -5079,8 +5100,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5121,7 +5141,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -5180,8 +5200,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5224,7 +5243,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -5253,22 +5272,26 @@
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -5276,8 +5299,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -5288,19 +5311,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 105,
+"total": 112,
 "comm": null,
 "prev": 3089,
 "alive": true,
@@ -5312,7 +5334,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -5349,8 +5371,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5372,8 +5393,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5416,7 +5436,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -5439,8 +5459,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5487,14 +5506,13 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -5502,8 +5520,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -5514,12 +5532,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -5531,9 +5548,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -5594,8 +5615,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5655,8 +5675,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5692,8 +5711,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5715,8 +5733,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5761,8 +5778,7 @@
 2
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -5774,9 +5790,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -5831,8 +5851,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -5862,8 +5881,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5894,7 +5912,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -5923,8 +5941,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5943,7 +5960,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -5953,8 +5970,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5976,8 +5992,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5995,8 +6010,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -6032,9 +6046,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -6117,8 +6135,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6140,8 +6157,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6160,8 +6176,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6193,8 +6208,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6218,8 +6232,7 @@
 5
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6228,7 +6241,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -6265,8 +6278,7 @@
 2
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6278,9 +6290,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -6314,7 +6330,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 118,
+"total": 117,
 "comm": null,
 "prev": 3769,
 "alive": true,
@@ -6335,8 +6351,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -6372,8 +6387,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6412,8 +6426,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6431,8 +6444,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6466,10 +6478,15 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"bd": [
+[
+"47-yd FG",
+9
+]
+],
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -6504,24 +6521,32 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 }
 ]
@@ -6529,7 +6554,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 97,
+"total": 98,
 "comm": null,
 "prev": 3240,
 "alive": true,
@@ -6550,8 +6575,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -6577,10 +6601,15 @@
 "pos": "RB",
 "name": "Tyler Allgeier",
 "team": "ARI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"bd": [
+[
+"9-yd TD run",
+6
+]
+],
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -6590,7 +6619,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -6619,8 +6648,7 @@
 8
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6634,8 +6662,7 @@
 5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6667,8 +6694,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6687,7 +6713,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -6718,19 +6744,18 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -6745,7 +6770,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -6775,7 +6800,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 136,
+"total": 144,
 "comm": null,
 "prev": 3278,
 "alive": true,
@@ -6806,8 +6831,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6845,7 +6869,7 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 15,
+"pts": 14,
 "comm": null,
 "bd": [
 [
@@ -6853,12 +6877,11 @@
 8
 ],
 [
-"70 rush yds",
-7
+"69 rush yds",
+6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6880,8 +6903,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6950,10 +6972,15 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"bd": [
+[
+"47-yd FG",
+9
+]
+],
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -6966,9 +6993,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -7014,7 +7045,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -7051,8 +7082,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7074,8 +7104,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7094,7 +7123,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -7123,8 +7152,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7142,7 +7170,7 @@
 17
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -7206,9 +7234,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -7242,7 +7274,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 103,
+"total": 106,
 "comm": null,
 "prev": 3253,
 "alive": true,
@@ -7254,7 +7286,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -7273,8 +7305,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7305,7 +7336,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -7364,8 +7395,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -7374,7 +7404,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -7410,29 +7440,33 @@
 2
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Chad Ryland",
 "team": "ARI",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -7447,14 +7481,14 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 20,
+"pts": 27,
 "comm": null,
 "bd": [
 [
@@ -7462,8 +7496,8 @@
 10
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "3 INT",
@@ -7474,19 +7508,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 158,
+"total": 153,
 "comm": null,
 "prev": 3601,
 "alive": true,
@@ -7519,8 +7552,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -7556,8 +7588,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7617,8 +7648,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7702,19 +7732,18 @@
 2
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -7729,7 +7758,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -7763,7 +7792,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 189,
+"total": 196,
 "comm": null,
 "prev": 3586,
 "alive": true,
@@ -7784,8 +7813,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -7822,7 +7850,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -7854,8 +7882,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7873,8 +7900,7 @@
 8
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7896,8 +7922,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7969,7 +7994,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -7977,8 +8002,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -7989,12 +8014,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8006,9 +8030,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -8016,7 +8044,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 175,
+"total": 182,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -8047,8 +8075,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8096,8 +8123,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8135,7 +8161,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -8154,8 +8180,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8177,8 +8202,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8197,7 +8221,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -8228,14 +8252,13 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -8243,8 +8266,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -8255,12 +8278,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8272,9 +8294,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -8335,7 +8361,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -8365,7 +8391,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -8388,8 +8414,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8407,8 +8432,7 @@
 8
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8430,8 +8454,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8467,8 +8490,7 @@
 2
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8490,9 +8512,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -8510,7 +8536,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 196,
+"total": 203,
 "comm": null,
 "prev": 3301,
 "alive": true,
@@ -8522,7 +8548,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -8553,8 +8579,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8563,7 +8588,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -8590,8 +8615,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8610,7 +8634,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -8633,8 +8657,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8684,7 +8707,7 @@
 11
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -8739,16 +8762,20 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -8756,8 +8783,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -8768,19 +8795,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 179,
+"total": 174,
 "comm": null,
 "prev": 3671,
 "alive": false,
@@ -8813,8 +8839,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -8832,8 +8857,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8874,7 +8898,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -8893,8 +8917,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8926,8 +8949,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8949,8 +8971,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8993,7 +9014,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -9006,21 +9027,25 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -9035,7 +9060,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 }
 ]
@@ -9086,8 +9111,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9113,8 +9137,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9123,7 +9146,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -9176,8 +9199,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9195,8 +9217,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9224,7 +9245,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -9247,8 +9268,7 @@
 2
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9260,9 +9280,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -9361,8 +9385,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9384,8 +9407,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9436,7 +9458,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -9464,7 +9486,7 @@
 11
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -9505,8 +9527,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9524,8 +9545,7 @@
 1
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9537,9 +9557,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -9573,7 +9597,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 70,
+"total": 60,
 "comm": null,
 "prev": 2785,
 "alive": false,
@@ -9594,8 +9618,7 @@
 6
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -9623,8 +9646,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9653,7 +9675,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -9682,8 +9704,7 @@
 12
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9705,8 +9726,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9715,8 +9735,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9744,8 +9763,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9757,24 +9775,32 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 }
 ]
@@ -9782,7 +9808,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 127,
+"total": 122,
 "comm": null,
 "prev": 3124,
 "alive": false,
@@ -9821,8 +9847,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9848,8 +9873,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9878,7 +9902,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -9897,8 +9921,7 @@
 12
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9930,8 +9953,7 @@
 5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9950,8 +9972,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9983,21 +10004,25 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bengals D",
 "team": "CIN",
-"pts": 6,
+"pts": 1,
 "comm": null,
 "bd": [
 [
-"24 pts allowed",
-0
+"27 pts allowed",
+-5
 ],
 [
 "2 sacks",
@@ -10012,7 +10037,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 }
 ]
@@ -10020,7 +10045,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 194,
+"total": 184,
 "comm": null,
 "prev": 3326,
 "alive": false,
@@ -10041,8 +10066,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -10077,8 +10101,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10109,7 +10132,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -10155,8 +10178,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10216,7 +10238,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -10229,24 +10251,32 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 }
 ]
@@ -10285,8 +10315,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10312,8 +10341,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10350,7 +10378,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -10385,8 +10413,7 @@
 5
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -10395,7 +10422,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -10435,8 +10462,7 @@
 3
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -10458,9 +10484,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -10542,8 +10572,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10552,7 +10581,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -10575,8 +10604,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10618,8 +10646,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10682,8 +10709,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -10731,9 +10757,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -10753,7 +10783,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -10780,8 +10810,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10807,8 +10836,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10866,8 +10894,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10881,8 +10908,7 @@
 5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10909,8 +10935,7 @@
 6
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -10977,9 +11002,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -11038,7 +11067,7 @@
 -5
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -11069,8 +11098,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11131,8 +11159,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11146,8 +11173,7 @@
 5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11174,7 +11200,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -11216,9 +11242,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -11273,7 +11303,7 @@
 -5
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -11300,8 +11330,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11323,8 +11352,7 @@
 7
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11343,7 +11371,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -11358,8 +11386,7 @@
 5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11400,8 +11427,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11423,8 +11449,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11442,7 +11467,7 @@
 11
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -11462,7 +11487,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -11475,9 +11500,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -11511,7 +11540,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 104,
+"total": 111,
 "comm": null,
 "prev": 2343,
 "alive": false,
@@ -11550,8 +11579,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11577,8 +11605,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11597,7 +11624,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -11617,7 +11644,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -11636,8 +11663,7 @@
 12
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11656,8 +11682,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11707,7 +11732,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 20,
+"pts": 27,
 "comm": null,
 "bd": [
 [
@@ -11715,8 +11740,8 @@
 10
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "3 INT",
@@ -11727,19 +11752,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 227,
+"total": 224,
 "comm": null,
 "prev": 3337,
 "alive": false,
@@ -11788,8 +11812,7 @@
 6
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11815,8 +11838,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11873,8 +11895,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11892,8 +11913,7 @@
 8
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11960,8 +11980,7 @@
 3
 ]
 ],
-"game": "JAX 9 @ CHI 27 \u00b7 Q4 2:16",
-"on": true
+"game": "JAX 9 @ CHI 27 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11987,14 +12006,13 @@
 -9
 ]
 ],
-"game": "SF 33 @ NYG 23 \u00b7 Q4 0:37",
-"on": true
+"game": "SF 33 @ NYG 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -12002,8 +12020,8 @@
 0
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
 "1 INT",
@@ -12014,26 +12032,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 }
 ]
@@ -12062,8 +12083,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -12072,7 +12092,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 },
 {
@@ -12099,8 +12119,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12233,7 +12252,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 226,
+"total": 216,
 "comm": null,
 "prev": 2918,
 "alive": false,
@@ -12266,8 +12285,7 @@
 -5
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -12317,8 +12335,7 @@
 9
 ]
 ],
-"game": "DET 20 @ ATL 12 \u00b7 Q4 2:26",
-"on": true
+"game": "DET 20 @ ATL 12 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12360,7 +12377,7 @@
 17
 ]
 ],
-"game": "CIN 10 @ CLE 24 \u00b7 Q4 5:29",
+"game": "CIN 10 @ CLE 27 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -12383,8 +12400,7 @@
 6
 ]
 ],
-"game": "GB 33 @ NO 20 \u00b7 Q4 2:00",
-"on": true
+"game": "GB 33 @ NO 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -12456,15 +12472,19 @@
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "PHI 0 @ ARI 0 \u00b7 Q1 14:21",
+"game": "PHI 0 @ ARI 7 \u00b7 Q1 8:05",
 "on": true
 },
 {
@@ -12477,9 +12497,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 0 @ DEN 0 \u00b7 Q1 14:25",
+"game": "MIA 0 @ DEN 3 \u00b7 Q1 8:14",
 "on": true
 }
 ]
@@ -12498,18 +12522,18 @@
 },
 {
 "t": "GB 33 @ NO 20",
-"s": "Q4 2:00",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "SF 33 @ NYG 23",
-"s": "Q4 0:37",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "JAX 9 @ CHI 27",
-"s": "Q4 2:16",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "LAC 12 @ TB 20",
@@ -12518,22 +12542,22 @@
 },
 {
 "t": "DET 20 @ ATL 12",
-"s": "Q4 2:26",
+"s": "Final",
+"live": false
+},
+{
+"t": "CIN 10 @ CLE 27",
+"s": "Q4 2:00",
 "live": true
 },
 {
-"t": "CIN 10 @ CLE 24",
-"s": "Q4 5:29",
+"t": "PHI 0 @ ARI 7",
+"s": "Q1 8:05",
 "live": true
 },
 {
-"t": "PHI 0 @ ARI 0",
-"s": "Q1 14:21",
-"live": true
-},
-{
-"t": "MIA 0 @ DEN 0",
-"s": "Q1 14:25",
+"t": "MIA 0 @ DEN 3",
+"s": "Q1 8:14",
 "live": true
 },
 {

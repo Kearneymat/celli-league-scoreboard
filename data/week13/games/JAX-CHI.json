@@ -1,6 +1,6 @@
 {
-"status": "live",
-"clock": "Q4 2:16",
+"status": "final",
+"clock": "Final",
 "score": {
 "CHI": 27,
 "JAX": 9
@@ -23,6 +23,8 @@
 "Caleb Williams": {
 "pass_cmp": 17,
 "pass_yds": 234,
+"rush_att": 3,
+"rush_yds": -2,
 "pass_td_lengths": [
 49,
 32,
@@ -76,7 +78,7 @@
 "def_st_td_lengths": []
 },
 "CHI": {
-"sacks": 1,
+"sacks": 2,
 "int": 3,
 "fum_rec": 1,
 "safeties": 0,

@@ -1,6 +1,6 @@
 {
-"status": "live",
-"clock": "Q4 2:00",
+"status": "final",
+"clock": "Final",
 "score": {
 "NO": 20,
 "GB": 33
@@ -18,7 +18,7 @@
 },
 "Josh Jacobs": {
 "rush_att": 18,
-"rush_yds": 70,
+"rush_yds": 69,
 "rec": 3,
 "rec_yds": 8
 },
@@ -73,14 +73,14 @@
 },
 "defenses": {
 "GB": {
-"sacks": 3,
+"sacks": 4,
 "int": 1,
 "fum_rec": 2,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "NO": {
-"sacks": 1,
+"sacks": 2,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,
