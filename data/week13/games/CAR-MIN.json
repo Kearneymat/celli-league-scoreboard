@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q2 0:39",
+"clock": "Halftime",
 "score": {
-"MIN": 17,
+"MIN": 20,
 "CAR": 0
 },
 "players": {
@@ -17,8 +17,8 @@
 },
 "Jalen Coker": {},
 "Kirk Cousins": {
-"pass_cmp": 17,
-"pass_yds": 261,
+"pass_cmp": 18,
+"pass_yds": 271,
 "int": 1,
 "rush_att": 2,
 "rush_yds": 6,
@@ -28,20 +28,21 @@
 },
 "Justin Jefferson": {
 "rec": 7,
-"rec_yds": 166,
+"rec_yds": 165,
 "rec_td_lengths": [
 64
 ]
 },
 "T.J. Hockenson": {
-"rec": 2,
-"rec_yds": 36
+"rec": 3,
+"rec_yds": 47
 }
 },
 "kickers": {
 "Will Reichard": {
 "fg_made_dist": [
-41
+41,
+45
 ],
 "fg_missed_dist": [],
 "xp_made": 2,

@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q2 1:27",
+"clock": "Halftime",
 "score": {
 "NE": 20,
-"BUF": 7
+"BUF": 10
 },
 "players": {
 "Josh Allen": {
-"pass_cmp": 6,
-"pass_yds": 108,
+"pass_cmp": 8,
+"pass_yds": 124,
 "int": 1,
 "rush_att": 1,
 "rush_yds": 20,
@@ -44,7 +44,9 @@
 },
 "kickers": {
 "Tyler Bass": {
-"fg_made_dist": [],
+"fg_made_dist": [
+49
+],
 "fg_missed_dist": [],
 "xp_made": 1,
 "xp_missed": 0

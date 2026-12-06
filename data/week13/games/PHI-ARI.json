@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q3 12:44",
+"clock": "Q3 8:50",
 "score": {
-"ARI": 17,
+"ARI": 20,
 "PHI": 28
 },
 "players": {
@@ -37,8 +37,8 @@
 "rec_yds": 9
 },
 "Tyler Allgeier": {
-"rush_att": 18,
-"rush_yds": 80,
+"rush_att": 21,
+"rush_yds": 99,
 "rush_td_lengths": [
 9
 ]
@@ -60,7 +60,8 @@
 },
 "Chad Ryland": {
 "fg_made_dist": [
-30
+30,
+49
 ],
 "fg_missed_dist": [],
 "xp_made": 2,
@@ -69,7 +70,7 @@
 },
 "defenses": {
 "PHI": {
-"sacks": 2,
+"sacks": 3,
 "int": 1,
 "fum_rec": 1,
 "safeties": 0,
