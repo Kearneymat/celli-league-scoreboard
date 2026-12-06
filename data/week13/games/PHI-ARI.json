@@ -1,23 +1,23 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 12:44",
 "score": {
 "ARI": 17,
 "PHI": 28
 },
 "players": {
 "Joe Milton": {
-"pass_cmp": 7,
-"pass_yds": 58,
-"rush_att": 3,
-"rush_yds": 1,
+"pass_cmp": 8,
+"pass_yds": 64,
+"rush_att": 4,
+"rush_yds": -1,
 "pass_td_lengths": [
 14
 ]
 },
 "Saquon Barkley": {
-"rush_att": 7,
-"rush_yds": 77,
+"rush_att": 8,
+"rush_yds": 89,
 "rec": 1,
 "rec_yds": 8,
 "rush_td_lengths": [
@@ -33,8 +33,8 @@
 ]
 },
 "Makai Lemon": {
-"rec": 1,
-"rec_yds": 3
+"rec": 2,
+"rec_yds": 9
 },
 "Tyler Allgeier": {
 "rush_att": 18,

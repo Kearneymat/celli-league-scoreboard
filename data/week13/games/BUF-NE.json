@@ -1,14 +1,15 @@
 {
 "status": "live",
-"clock": "Q2 4:27",
+"clock": "Q2 1:27",
 "score": {
-"NE": 17,
+"NE": 20,
 "BUF": 7
 },
 "players": {
 "Josh Allen": {
-"pass_cmp": 5,
-"pass_yds": 101,
+"pass_cmp": 6,
+"pass_yds": 108,
+"int": 1,
 "rush_att": 1,
 "rush_yds": 20,
 "pass_td_lengths": [
@@ -16,15 +17,15 @@
 ]
 },
 "James Cook": {
-"rush_att": 7,
-"rush_yds": 19
+"rush_att": 8,
+"rush_yds": 21
 },
 "DJ Moore": {
 "rec": 1,
 "rec_yds": 8
 },
 "Rhamondre Stevenson": {
-"rush_att": 10,
+"rush_att": 12,
 "rush_yds": 31,
 "rec": 2,
 "rec_yds": 9
@@ -59,7 +60,7 @@
 },
 "NE": {
 "sacks": 0,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
