@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 247,
+"total": 250,
 "comm": null,
 "prev": 3801,
 "alive": true,
@@ -107,7 +107,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -197,22 +197,22 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -241,7 +241,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -249,15 +249,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -291,7 +291,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 124,
+"total": 132,
 "comm": null,
 "prev": 3746,
 "alive": true,
@@ -362,10 +362,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -493,7 +498,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -501,15 +506,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -543,7 +548,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 189,
+"total": 192,
 "comm": null,
 "prev": 3923,
 "alive": true,
@@ -640,7 +645,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -672,7 +677,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -691,7 +696,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -712,7 +717,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 24,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -724,11 +729,11 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -765,7 +770,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -773,15 +778,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -815,7 +820,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 220,
+"total": 229,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -850,7 +855,7 @@
 -5
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -883,10 +888,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -969,7 +979,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -988,7 +998,7 @@
 8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -1007,7 +1017,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -1036,7 +1046,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 24,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -1048,18 +1058,18 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -1067,15 +1077,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -1113,7 +1123,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 230,
+"total": 240,
 "comm": null,
 "prev": 3682,
 "alive": true,
@@ -1122,15 +1132,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -1209,7 +1223,7 @@
 6
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -1234,7 +1248,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -1294,7 +1308,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -1335,7 +1349,7 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -1364,7 +1378,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -1372,15 +1386,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -1414,7 +1428,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 181,
+"total": 184,
 "comm": null,
 "prev": 3757,
 "alive": true,
@@ -1549,7 +1563,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -1577,7 +1591,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -1587,7 +1601,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -1610,29 +1624,29 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -1640,15 +1654,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -1682,7 +1696,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 183,
+"total": 191,
 "comm": null,
 "prev": 3207,
 "alive": true,
@@ -1741,10 +1755,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -1817,7 +1836,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -1889,7 +1908,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -1897,15 +1916,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -1939,7 +1958,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 191,
+"total": 193,
 "comm": null,
 "prev": 3527,
 "alive": true,
@@ -2157,14 +2176,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -2172,15 +2191,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -2362,7 +2381,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -2399,7 +2418,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -2409,7 +2428,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -2474,7 +2493,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -2504,7 +2523,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 219,
+"total": 229,
 "comm": null,
 "prev": 3576,
 "alive": true,
@@ -2513,15 +2532,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -2646,7 +2669,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -2679,7 +2702,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -2702,7 +2725,7 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -2731,7 +2754,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -2739,15 +2762,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -2781,7 +2804,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 227,
+"total": 229,
 "comm": null,
 "prev": 3676,
 "alive": true,
@@ -2965,7 +2988,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -3012,7 +3035,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -3020,15 +3043,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -3062,7 +3085,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 240,
+"total": 243,
 "comm": null,
 "prev": 3582,
 "alive": true,
@@ -3218,7 +3241,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -3237,7 +3260,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -3274,7 +3297,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 24,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -3286,18 +3309,18 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -3305,15 +3328,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -3347,7 +3370,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 195,
+"total": 197,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -3460,7 +3483,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -3507,7 +3530,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -3576,7 +3599,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -3584,15 +3607,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -3627,7 +3650,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 }
 ]
@@ -3635,7 +3658,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 121,
+"total": 129,
 "comm": null,
 "prev": 3263,
 "alive": true,
@@ -3672,10 +3695,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -3855,7 +3883,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -3863,15 +3891,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -3879,7 +3907,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 195,
+"total": 197,
 "comm": null,
 "prev": 3762,
 "alive": true,
@@ -3985,7 +4013,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -4041,7 +4069,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -4060,7 +4088,7 @@
 8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -4111,7 +4139,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -4119,15 +4147,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -4161,7 +4189,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 209,
+"total": 211,
 "comm": null,
 "prev": 3370,
 "alive": true,
@@ -4186,7 +4214,7 @@
 -5
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -4357,7 +4385,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -4405,7 +4433,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -4413,15 +4441,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -4452,7 +4480,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 237,
+"total": 239,
 "comm": null,
 "prev": 3465,
 "alive": true,
@@ -4614,7 +4642,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -4685,7 +4713,7 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -4708,14 +4736,14 @@
 0
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -4723,15 +4751,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -4898,7 +4926,7 @@
 8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -4917,7 +4945,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -4950,7 +4978,7 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -5008,7 +5036,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 }
 ]
@@ -5016,7 +5044,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 167,
+"total": 169,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -5266,7 +5294,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -5274,15 +5302,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -5453,7 +5481,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -5595,7 +5623,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 240,
+"total": 241,
 "comm": null,
 "prev": 3481,
 "alive": true,
@@ -5691,7 +5719,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -5792,22 +5820,22 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -5864,7 +5892,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -5902,7 +5930,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 170,
+"total": 180,
 "comm": null,
 "prev": 3089,
 "alive": true,
@@ -5911,15 +5939,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -6024,7 +6056,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -6039,7 +6071,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -6080,7 +6112,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -6154,7 +6186,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -6162,15 +6194,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -6178,7 +6210,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 198,
+"total": 200,
 "comm": null,
 "prev": 3444,
 "alive": true,
@@ -6367,7 +6399,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -6400,7 +6432,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -6408,15 +6440,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -6450,7 +6482,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 233,
+"total": 241,
 "comm": null,
 "prev": 3315,
 "alive": true,
@@ -6529,10 +6561,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -6583,7 +6620,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -6598,7 +6635,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -6684,14 +6721,14 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -6699,15 +6736,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -6741,7 +6778,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 116,
+"total": 118,
 "comm": null,
 "prev": 3384,
 "alive": true,
@@ -6896,7 +6933,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -6939,7 +6976,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -6947,15 +6984,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -6989,7 +7026,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 148,
+"total": 151,
 "comm": null,
 "prev": 3769,
 "alive": true,
@@ -7130,7 +7167,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -7146,7 +7183,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 24,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -7158,11 +7195,11 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -7191,7 +7228,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -7199,15 +7236,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -7242,7 +7279,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 }
 ]
@@ -7250,7 +7287,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 129,
+"total": 136,
 "comm": null,
 "prev": 3240,
 "alive": true,
@@ -7313,17 +7350,22 @@
 6
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -7416,22 +7458,22 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -7517,7 +7559,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 168,
+"total": 171,
 "comm": null,
 "prev": 3278,
 "alive": true,
@@ -7557,7 +7599,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -7681,7 +7723,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -7698,7 +7740,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 24,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -7710,18 +7752,18 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -7729,15 +7771,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -7771,7 +7813,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 155,
+"total": 165,
 "comm": null,
 "prev": 3415,
 "alive": true,
@@ -7780,15 +7822,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -7871,7 +7917,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -7975,7 +8021,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -7983,15 +8029,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -8025,7 +8071,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 165,
+"total": 179,
 "comm": null,
 "prev": 3253,
 "alive": true,
@@ -8034,15 +8080,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -8089,10 +8139,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -8135,7 +8190,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -8178,7 +8233,7 @@
 6
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -8236,7 +8291,7 @@
 2
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -8475,7 +8530,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -8590,7 +8645,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 215,
+"total": 223,
 "comm": null,
 "prev": 3586,
 "alive": true,
@@ -8645,10 +8700,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -8762,7 +8822,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -8840,7 +8900,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -8848,15 +8908,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -8864,7 +8924,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 183,
+"total": 186,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -8981,7 +9041,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -9038,15 +9098,15 @@
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -9113,7 +9173,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -9121,15 +9181,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -9137,7 +9197,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 186,
+"total": 194,
 "comm": null,
 "prev": 3260,
 "alive": false,
@@ -9187,10 +9247,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -9225,7 +9290,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -9306,7 +9371,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -9355,14 +9420,14 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -9370,15 +9435,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -9401,7 +9466,7 @@
 0
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 }
 ]
@@ -9409,7 +9474,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 226,
+"total": 242,
 "comm": null,
 "prev": 3301,
 "alive": true,
@@ -9418,15 +9483,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -9463,10 +9532,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -9517,7 +9591,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -9608,7 +9682,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -9647,7 +9721,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -9655,15 +9729,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -9701,7 +9775,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 190,
+"total": 199,
 "comm": null,
 "prev": 3671,
 "alive": false,
@@ -9790,10 +9864,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -9884,7 +9963,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -9920,22 +9999,22 @@
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -9943,15 +10022,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -9985,7 +10064,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 197,
+"total": 206,
 "comm": null,
 "prev": 3521,
 "alive": false,
@@ -10060,10 +10139,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -10106,7 +10190,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -10174,22 +10258,22 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -10218,7 +10302,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -10226,15 +10310,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -10268,7 +10352,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 225,
+"total": 227,
 "comm": null,
 "prev": 3547,
 "alive": false,
@@ -10406,7 +10490,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -10452,7 +10536,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -10507,7 +10591,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -10515,15 +10599,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -10557,7 +10641,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 89,
+"total": 91,
 "comm": null,
 "prev": 2785,
 "alive": false,
@@ -10615,7 +10699,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -10640,7 +10724,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -10722,7 +10806,7 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -10747,7 +10831,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -10755,15 +10839,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -10798,7 +10882,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 }
 ]
@@ -10806,7 +10890,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 140,
+"total": 142,
 "comm": null,
 "prev": 3124,
 "alive": false,
@@ -10914,7 +10998,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -10983,7 +11067,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -11019,7 +11103,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -11027,15 +11111,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -11069,7 +11153,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 212,
+"total": 221,
 "comm": null,
 "prev": 3326,
 "alive": false,
@@ -11153,10 +11237,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -11265,29 +11354,29 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -11295,15 +11384,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -11338,7 +11427,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 }
 ]
@@ -11346,7 +11435,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 237,
+"total": 239,
 "comm": null,
 "prev": 3322,
 "alive": false,
@@ -11454,7 +11543,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -11477,7 +11566,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -11487,7 +11576,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -11520,7 +11609,7 @@
 8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -11582,14 +11671,14 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -11597,15 +11686,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -11639,7 +11728,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 147,
+"total": 155,
 "comm": null,
 "prev": 2825,
 "alive": false,
@@ -11673,7 +11762,7 @@
 -5
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -11706,10 +11795,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"bd": [
+[
+"60 rush yds",
+6
+]
+],
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -11879,7 +11973,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -11887,15 +11981,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -11903,7 +11997,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 237,
+"total": 247,
 "comm": null,
 "prev": 3464,
 "alive": false,
@@ -11912,15 +12006,19 @@
 "pos": "QB",
 "name": "Joe Milton",
 "team": "PHI",
-"pts": 7,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "14-yd TD pass",
 7
+],
+[
+"21-yd TD pass",
+8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -12004,7 +12102,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -12090,7 +12188,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -12142,7 +12240,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -12150,15 +12248,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -12192,7 +12290,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 162,
+"total": 164,
 "comm": null,
 "prev": 3024,
 "alive": false,
@@ -12256,7 +12354,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -12358,7 +12456,7 @@
 8
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -12390,7 +12488,7 @@
 2
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -12416,7 +12514,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -12424,15 +12522,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -12462,7 +12560,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 218,
+"total": 221,
 "comm": null,
 "prev": 3223,
 "alive": false,
@@ -12555,7 +12653,7 @@
 "comm": null,
 "bd": [
 [
-"89 rush yds",
+"88 rush yds",
 8
 ],
 [
@@ -12567,7 +12665,7 @@
 10
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -12679,22 +12777,22 @@
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -12702,15 +12800,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -12837,7 +12935,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -12847,7 +12945,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -12862,7 +12960,7 @@
 7
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
@@ -13171,7 +13269,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -13297,7 +13395,7 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 }
 ]
@@ -13305,7 +13403,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 93,
+"total": 116,
 "comm": null,
 "prev": 3009,
 "alive": false,
@@ -13332,9 +13430,17 @@
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 12,
+"pts": 35,
 "comm": null,
 "bd": [
+[
+"21 completions",
+6
+],
+[
+"243 pass yds",
+9
+],
 [
 "3-yd TD pass",
 6
@@ -13342,9 +13448,13 @@
 [
 "1-yd TD pass",
 6
+],
+[
+"27-yd TD pass",
+8
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 },
 {
@@ -13504,7 +13614,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 286,
+"total": 288,
 "comm": null,
 "prev": 2918,
 "alive": false,
@@ -13559,7 +13669,7 @@
 -5
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -13636,7 +13746,7 @@
 12
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -13727,7 +13837,7 @@
 7
 ]
 ],
-"game": "CAR 0 @ MIN 20 \u00b7 Halftime",
+"game": "CAR 0 @ MIN 20 \u00b7 Q3 11:51",
 "on": true
 },
 {
@@ -13786,14 +13896,14 @@
 0
 ]
 ],
-"game": "PHI 28 @ ARI 20 \u00b7 Q3 8:50",
+"game": "PHI 35 @ ARI 20 \u00b7 Q3 4:57",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -13801,15 +13911,15 @@
 15
 ],
 [
-"1 sacks",
-2
+"2 sacks",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 3 @ DEN 27 \u00b7 Q3 11:50",
+"game": "MIA 3 @ DEN 34 \u00b7 Q3 5:32",
 "on": true
 }
 ]
@@ -13857,13 +13967,13 @@
 "live": false
 },
 {
-"t": "PHI 28 @ ARI 20",
-"s": "Q3 8:50",
+"t": "PHI 35 @ ARI 20",
+"s": "Q3 4:57",
 "live": true
 },
 {
-"t": "MIA 3 @ DEN 27",
-"s": "Q3 11:50",
+"t": "MIA 3 @ DEN 34",
+"s": "Q3 5:32",
 "live": true
 },
 {
@@ -13873,7 +13983,7 @@
 },
 {
 "t": "CAR 0 @ MIN 20",
-"s": "Halftime",
+"s": "Q3 11:51",
 "live": true
 },
 {
