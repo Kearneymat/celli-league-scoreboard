@@ -1,0 +1,68 @@
+{
+"status": "live",
+"clock": "Q2 11:49",
+"score": {
+"TB": 3,
+"LAC": 3
+},
+"players": {
+"Omarion Hampton": {
+"rush_att": 6,
+"rush_yds": 25
+},
+"Ladd McConkey": {
+"rec": 2,
+"rec_yds": 51
+},
+"Baker Mayfield": {
+"pass_cmp": 7,
+"pass_yds": 96,
+"rush_att": 1,
+"rush_yds": 7
+},
+"Bucky Irving": {
+"rush_att": 7,
+"rush_yds": 13
+},
+"Cade Otton": {
+"rec": 3,
+"rec_yds": 48
+},
+"Emeka Egbuka": {}
+},
+"kickers": {
+"Cameron Dicker": {
+"fg_made_dist": [
+41
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+},
+"Chase McLaughlin": {
+"fg_made_dist": [
+49
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"LAC": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 1,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"TB": {
+"sacks": 0,
+"int": 1,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

@@ -1,0 +1,69 @@
+{
+"status": "live",
+"clock": "Q1 2:33",
+"score": {
+"ATL": 2,
+"DET": 7
+},
+"players": {
+"Jared Goff": {
+"pass_cmp": 6,
+"pass_yds": 77,
+"pass_td_lengths": [
+38
+]
+},
+"Jahmyr Gibbs": {
+"rush_att": 4,
+"rush_yds": -1,
+"rec": 1,
+"rec_yds": 15
+},
+"Amon-Ra St. Brown": {
+"rec": 3,
+"rec_yds": 16
+},
+"Sam LaPorta": {
+"rec": 1,
+"rec_yds": 8
+},
+"Michael Penix Jr.": {},
+"Bijan Robinson": {
+"rush_att": 5,
+"rush_yds": 9
+},
+"Drake London": {
+"rec": 1,
+"rec_yds": 17
+},
+"Kyle Pitts": {
+"rec": 1,
+"rec_yds": 4
+}
+},
+"kickers": {
+"Jake Bates": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
+"defenses": {
+"DET": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"ATL": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 1,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

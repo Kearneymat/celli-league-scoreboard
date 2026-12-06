@@ -1,0 +1,60 @@
+{
+"status": "live",
+"clock": "Q1 2:55",
+"score": {
+"NYG": 10,
+"SF": 6
+},
+"players": {
+"Brock Purdy": {
+"pass_cmp": 5,
+"pass_yds": 42,
+"pass_td_lengths": [
+1
+]
+},
+"Christian McCaffrey": {
+"rush_att": 2,
+"rush_yds": -1,
+"rec": 1,
+"rec_yds": 2
+},
+"Mike Evans": {
+"rec": 1,
+"rec_yds": 10
+},
+"Isaiah Likely": {
+"rec": 1,
+"rec_yds": 12
+},
+"Malachi Fields": {
+"rec": 1,
+"rec_yds": 6
+}
+},
+"kickers": {
+"Eddy Pineiro": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 1
+}
+},
+"defenses": {
+"SF": {
+"sacks": 0,
+"int": 1,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"NYG": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 1,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

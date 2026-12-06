@@ -1,0 +1,56 @@
+{
+"status": "live",
+"clock": "Q1 3:59",
+"score": {
+"TEN": 10,
+"WAS": 0
+},
+"players": {
+"Jayden Daniels": {},
+"Jacory Croskey-Merritt": {
+"rush_att": 3,
+"rush_yds": 7
+},
+"Stefon Diggs": {
+"rec": 1,
+"rec_yds": 5
+},
+"Chig Okonkwo": {},
+"Cam Ward": {
+"pass_cmp": 4,
+"pass_yds": 126,
+"pass_td_lengths": [
+83
+]
+},
+"Tony Pollard": {
+"rush_att": 8,
+"rush_yds": 22
+},
+"Carnell Tate": {
+"rec": 3,
+"rec_yds": 119,
+"rec_td_lengths": [
+83
+]
+}
+},
+"kickers": {},
+"defenses": {
+"WAS": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"TEN": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}
