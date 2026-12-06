@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 7:53",
+"clock": "Q3 4:04",
 "score": {
 "NYG": 16,
-"SF": 20
+"SF": 23
 },
 "players": {
 "Brock Purdy": {
-"pass_cmp": 14,
-"pass_yds": 165,
+"pass_cmp": 16,
+"pass_yds": 175,
 "rush_att": 2,
 "rush_yds": 12,
 "pass_td_lengths": [
@@ -18,8 +18,8 @@
 ]
 },
 "Christian McCaffrey": {
-"rush_att": 6,
-"rush_yds": 10,
+"rush_att": 7,
+"rush_yds": 49,
 "rec": 3,
 "rec_yds": 26,
 "rec_td_lengths": [
@@ -48,7 +48,9 @@
 },
 "kickers": {
 "Eddy Pineiro": {
-"fg_made_dist": [],
+"fg_made_dist": [
+21
+],
 "fg_missed_dist": [],
 "xp_made": 2,
 "xp_missed": 1
