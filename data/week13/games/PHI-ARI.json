@@ -1,16 +1,16 @@
 {
 "status": "live",
-"clock": "Q4 5:36",
+"clock": "Q4 3:29",
 "score": {
-"ARI": 27,
+"ARI": 36,
 "PHI": 38
 },
 "players": {
 "Joe Milton": {
 "pass_cmp": 14,
 "pass_yds": 152,
-"rush_att": 4,
-"rush_yds": -1,
+"rush_att": 5,
+"rush_yds": -4,
 "pass_td_lengths": [
 14,
 21
@@ -48,7 +48,7 @@
 },
 "Trey McBride": {
 "rec": 3,
-"rec_yds": 63,
+"rec_yds": 64,
 "fl": 1,
 "rec_td_lengths": [
 29
@@ -67,7 +67,8 @@
 "Chad Ryland": {
 "fg_made_dist": [
 30,
-49
+49,
+35
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
@@ -85,7 +86,7 @@
 ]
 },
 "ARI": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 1,
 "safeties": 0,
