@@ -61,9 +61,10 @@ DF.update({'dallas': 'DAL', 'detroit': 'DET', 'lions': 'DET'})
 
 def resolve(pos, raw):
     k = key(raw)
+    if not k: return ('(no pick)', '')
     if pos == 'DEF':
         t = DF[k]; return TEAMNAME[t] + ' D', t
-    if pos == 'TE' and 'TE:' + k in PL: return PL['TE:' + k]
+    if pos + ':' + k in PL: return PL[pos + ':' + k]
     return PL[k]
 
 # Week 8 shorthands
@@ -124,3 +125,12 @@ PL.update({'dsmith': ('DeVonta Smith', 'PHI')})
 PL.update({'ncpherson': ('Evan McPherson', 'CIN'), 'lawrences': ('Trevor Lawrence', 'JAX'), 'crod': ('Chris Rodriguez', 'JAX'), 'crodriguez': ('Chris Rodriguez', 'JAX'),
  'skattebo': ('Cam Skattebo', 'NYG'), 'barner': ('AJ Barner', 'SEA'), 'TE:barner': ('AJ Barner', 'SEA'), 'awilliams': ('Antonio Williams', 'WAS'), 'cameron': ('Josh Cameron', 'JAX'),
  'jmeyers': ('Jakobi Meyers', 'JAX'), 'meyers': ('Jakobi Meyers', 'JAX')})
+
+# Week 13
+PL.update({'elliot': ('Jake Elliott', 'PHI'), 'mayfield': ('Baker Mayfield', 'TB'), 'algeir': ('Tyler Allgeier', 'ARI'), 'algier': ('Tyler Allgeier', 'ARI'),
+ 'allgeier': ('Tyler Allgeier', 'ARI'), 'charbonett': ('Zach Charbonnet', 'SEA'), 'charbonnett': ('Zach Charbonnet', 'SEA'),
+ 'croskeymerr': ('Jacory Croskey-Merritt', 'WAS'), 'croskeymerritt': ('Jacory Croskey-Merritt', 'WAS'), 'ohampton': ('Omarion Hampton', 'LAC'),
+ 'engram': ('Evan Engram', 'DEN'), 'doubs': ('Romeo Doubs', 'NE'), 'harrisonjr': ('Marvin Harrison Jr.', 'HOU'), 'kupp': ('Cooper Kupp', 'SEA'),
+ 'mfields': ('Malachi Fields', 'NYG'), 'mumphield': ('Konata Mumpfield', 'LAR'), 'cousins': ('Kirk Cousins', 'MIN'), 'kcousins': ('Kirk Cousins', 'MIN'),
+ 'moody': ('Jake Moody', 'ATL'), 'K:tucker': ('Justin Tucker', 'KC'), 'WR:myers': ('Jakobi Meyers', 'JAX')})
+PL.update({'': ('(no pick)', '')})
