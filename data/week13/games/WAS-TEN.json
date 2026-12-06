@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 8:36",
 "score": {
 "TEN": 13,
-"WAS": 3
+"WAS": 10
 },
 "players": {
 "Jayden Daniels": {
@@ -11,16 +11,22 @@
 "rush_yds": 4
 },
 "Jacory Croskey-Merritt": {
-"rush_att": 5,
-"rush_yds": 13,
+"rush_att": 13,
+"rush_yds": 42,
 "rec": 1,
-"rec_yds": 4
+"rec_yds": 4,
+"rush_td_lengths": [
+3
+]
 },
 "Stefon Diggs": {
-"rec": 2,
-"rec_yds": 9
+"rec": 3,
+"rec_yds": 30
 },
-"Chig Okonkwo": {},
+"Chig Okonkwo": {
+"rec": 1,
+"rec_yds": 7
+},
 "Cam Ward": {
 "pass_cmp": 10,
 "pass_yds": 208,
@@ -48,7 +54,7 @@
 42
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
