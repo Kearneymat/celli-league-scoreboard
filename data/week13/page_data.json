@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 252,
+"total": 265,
 "comm": null,
 "prev": 3801,
 "alive": true,
@@ -91,23 +91,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -185,34 +185,38 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -257,7 +261,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -291,7 +295,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 139,
+"total": 151,
 "comm": null,
 "prev": 3746,
 "alive": true,
@@ -362,19 +366,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -518,7 +526,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -552,7 +560,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 200,
+"total": 207,
 "comm": null,
 "prev": 3923,
 "alive": true,
@@ -592,7 +600,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -653,7 +661,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -685,26 +693,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -725,7 +733,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -737,11 +745,11 @@
 12
 ],
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -794,7 +802,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -828,7 +836,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 236,
+"total": 265,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -847,12 +855,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 19,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"271 pass yds",
-12
+"21 completions",
+6
+],
+[
+"313 pass yds",
+16
 ],
 [
 "64-yd TD pass",
@@ -863,7 +875,7 @@
 -5
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -896,19 +908,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -991,7 +1007,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1010,26 +1026,26 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -1058,7 +1074,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -1070,11 +1086,11 @@
 12
 ],
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1097,7 +1113,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1135,7 +1151,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 251,
+"total": 257,
 "comm": null,
 "prev": 3682,
 "alive": true,
@@ -1156,7 +1172,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -1235,7 +1251,7 @@
 6
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -1264,7 +1280,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -1312,19 +1328,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -1365,7 +1381,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -1410,7 +1426,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1444,7 +1460,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 192,
+"total": 201,
 "comm": null,
 "prev": 3757,
 "alive": true,
@@ -1583,7 +1599,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -1599,19 +1615,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -1621,7 +1637,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1644,22 +1660,26 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -1682,7 +1702,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1716,7 +1736,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 198,
+"total": 214,
 "comm": null,
 "prev": 3207,
 "alive": true,
@@ -1775,19 +1795,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -1844,23 +1868,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -1948,7 +1972,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -2205,7 +2229,7 @@
 3
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -2228,7 +2252,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -2262,7 +2286,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 163,
+"total": 169,
 "comm": null,
 "prev": 3564,
 "alive": true,
@@ -2362,7 +2386,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -2400,7 +2424,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -2410,7 +2434,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -2435,19 +2459,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -2462,7 +2486,7 @@
 3
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -2527,7 +2551,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -2557,7 +2581,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 237,
+"total": 243,
 "comm": null,
 "prev": 3576,
 "alive": true,
@@ -2578,7 +2602,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -2620,7 +2644,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -2707,7 +2731,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -2728,19 +2752,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -2763,7 +2787,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -2808,7 +2832,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -2842,7 +2866,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 231,
+"total": 237,
 "comm": null,
 "prev": 3676,
 "alive": true,
@@ -3014,19 +3038,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -3089,7 +3113,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -3123,7 +3147,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 245,
+"total": 252,
 "comm": null,
 "prev": 3582,
 "alive": true,
@@ -3279,26 +3303,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -3335,7 +3359,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -3347,11 +3371,11 @@
 12
 ],
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -3374,7 +3398,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -3408,7 +3432,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 200,
+"total": 206,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -3525,7 +3549,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -3535,7 +3559,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -3560,19 +3584,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -3657,7 +3681,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -3692,7 +3716,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 }
 ]
@@ -3700,7 +3724,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 138,
+"total": 150,
 "comm": null,
 "prev": 3263,
 "alive": true,
@@ -3737,19 +3761,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -3922,7 +3950,7 @@
 0
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -3945,7 +3973,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -3953,7 +3981,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 199,
+"total": 205,
 "comm": null,
 "prev": 3762,
 "alive": true,
@@ -4059,7 +4087,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -4103,19 +4131,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -4134,7 +4162,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -4201,7 +4229,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -4235,7 +4263,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 215,
+"total": 232,
 "comm": null,
 "prev": 3370,
 "alive": true,
@@ -4244,12 +4272,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 19,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"271 pass yds",
-12
+"21 completions",
+6
+],
+[
+"313 pass yds",
+16
 ],
 [
 "64-yd TD pass",
@@ -4260,7 +4292,7 @@
 -5
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -4419,26 +4451,26 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -4446,11 +4478,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -4495,7 +4527,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -4518,7 +4550,7 @@
 0
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 }
 ]
@@ -4526,7 +4558,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 236,
+"total": 248,
 "comm": null,
 "prev": 3465,
 "alive": true,
@@ -4535,7 +4567,7 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 7,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -4543,11 +4575,15 @@
 12
 ],
 [
+"7-yd TD pass",
+6
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -4676,19 +4712,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -4759,7 +4795,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -4782,7 +4818,7 @@
 0
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -4805,7 +4841,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -4813,7 +4849,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 158,
+"total": 164,
 "comm": null,
 "prev": 3446,
 "alive": true,
@@ -4863,7 +4899,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -4935,7 +4971,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -4972,26 +5008,26 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -5024,7 +5060,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -5047,7 +5083,7 @@
 0
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -5082,7 +5118,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 }
 ]
@@ -5356,7 +5392,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -5364,7 +5400,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 240,
+"total": 244,
 "comm": null,
 "prev": 3650,
 "alive": true,
@@ -5511,23 +5547,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -5669,7 +5705,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 236,
+"total": 245,
 "comm": null,
 "prev": 3481,
 "alive": true,
@@ -5733,7 +5769,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -5765,7 +5801,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -5833,7 +5869,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -5854,34 +5890,38 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -5938,7 +5978,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -5976,7 +6016,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 188,
+"total": 198,
 "comm": null,
 "prev": 3089,
 "alive": true,
@@ -5997,7 +6037,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -6086,23 +6126,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -6121,7 +6161,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -6150,19 +6190,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -6252,7 +6292,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -6382,7 +6422,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -6454,7 +6494,7 @@
 3
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -6503,7 +6543,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -6537,7 +6577,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 248,
+"total": 264,
 "comm": null,
 "prev": 3315,
 "alive": true,
@@ -6616,19 +6656,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -6663,23 +6707,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -6694,7 +6738,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -6780,7 +6824,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -6803,7 +6847,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -6992,7 +7036,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7051,7 +7095,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7085,7 +7129,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 148,
+"total": 155,
 "comm": null,
 "prev": 3769,
 "alive": true,
@@ -7151,7 +7195,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -7214,19 +7258,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -7242,7 +7286,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -7254,11 +7298,11 @@
 12
 ],
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7303,7 +7347,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7338,7 +7382,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 }
 ]
@@ -7346,7 +7390,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 144,
+"total": 165,
 "comm": null,
 "prev": 3240,
 "alive": true,
@@ -7386,7 +7430,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -7409,26 +7453,30 @@
 6
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7509,34 +7557,38 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -7622,7 +7674,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 173,
+"total": 180,
 "comm": null,
 "prev": 3278,
 "alive": true,
@@ -7662,7 +7714,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -7744,7 +7796,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -7774,19 +7826,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -7803,7 +7855,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -7815,11 +7867,11 @@
 12
 ],
 [
-"4 XP",
-4
+"5 XP",
+5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7842,7 +7894,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -7897,7 +7949,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -7984,7 +8036,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -8104,7 +8156,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -8138,7 +8190,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 185,
+"total": 201,
 "comm": null,
 "prev": 3253,
 "alive": true,
@@ -8159,7 +8211,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -8206,19 +8258,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -8245,23 +8301,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -8271,7 +8327,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -8304,7 +8360,7 @@
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -8362,7 +8418,7 @@
 3
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -8426,7 +8482,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 170,
+"total": 177,
 "comm": null,
 "prev": 3601,
 "alive": true,
@@ -8564,7 +8620,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -8589,19 +8645,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -8618,7 +8674,7 @@
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -8626,11 +8682,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -8716,7 +8772,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 230,
+"total": 249,
 "comm": null,
 "prev": 3586,
 "alive": true,
@@ -8771,19 +8827,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -8885,19 +8945,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -8926,7 +8986,7 @@
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -8934,11 +8994,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -8991,7 +9051,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -8999,7 +9059,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 188,
+"total": 191,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -9116,7 +9176,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -9173,15 +9233,19 @@
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -9264,7 +9328,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -9272,7 +9336,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 202,
+"total": 220,
 "comm": null,
 "prev": 3260,
 "alive": false,
@@ -9322,19 +9386,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -9373,7 +9441,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -9442,19 +9510,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -9503,7 +9571,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -9526,7 +9594,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -9549,7 +9617,7 @@
 0
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 }
 ]
@@ -9557,7 +9625,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 255,
+"total": 273,
 "comm": null,
 "prev": 3301,
 "alive": true,
@@ -9578,7 +9646,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -9615,19 +9683,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -9682,7 +9754,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -9714,7 +9786,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -9761,19 +9833,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -9828,7 +9900,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -9866,7 +9938,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 211,
+"total": 232,
 "comm": null,
 "prev": 3671,
 "alive": false,
@@ -9955,19 +10027,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -9995,7 +10071,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -10046,19 +10122,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -10077,7 +10153,7 @@
 8
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -10098,15 +10174,19 @@
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -10129,7 +10209,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -10163,7 +10243,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 213,
+"total": 238,
 "comm": null,
 "prev": 3521,
 "alive": false,
@@ -10238,19 +10318,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -10277,23 +10361,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -10349,34 +10433,38 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -10421,7 +10509,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -10455,7 +10543,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 229,
+"total": 235,
 "comm": null,
 "prev": 3547,
 "alive": false,
@@ -10593,7 +10681,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -10627,19 +10715,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -10710,7 +10798,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -10783,7 +10871,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -10802,7 +10890,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -10812,7 +10900,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -10827,7 +10915,7 @@
 5
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -10909,7 +10997,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -10950,7 +11038,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -10985,7 +11073,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 }
 ]
@@ -10993,7 +11081,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 150,
+"total": 162,
 "comm": null,
 "prev": 3124,
 "alive": false,
@@ -11002,7 +11090,7 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 7,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -11010,11 +11098,15 @@
 12
 ],
 [
+"7-yd TD pass",
+6
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -11086,7 +11178,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -11105,7 +11197,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -11162,19 +11254,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -11226,7 +11318,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -11260,7 +11352,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 223,
+"total": 238,
 "comm": null,
 "prev": 3326,
 "alive": false,
@@ -11344,19 +11436,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -11465,22 +11561,26 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -11503,7 +11603,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -11538,7 +11638,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 }
 ]
@@ -11546,7 +11646,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 247,
+"total": 257,
 "comm": null,
 "prev": 3322,
 "alive": false,
@@ -11555,7 +11655,7 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 7,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -11563,11 +11663,15 @@
 12
 ],
 [
+"7-yd TD pass",
+6
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -11639,7 +11743,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -11658,30 +11762,30 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -11691,7 +11795,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -11724,7 +11828,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -11786,7 +11890,7 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -11809,7 +11913,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -11843,7 +11947,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 162,
+"total": 184,
 "comm": null,
 "prev": 2825,
 "alive": false,
@@ -11861,12 +11965,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 19,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"271 pass yds",
-12
+"21 completions",
+6
+],
+[
+"313 pass yds",
+16
 ],
 [
 "64-yd TD pass",
@@ -11877,7 +11985,7 @@
 -5
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -11910,19 +12018,23 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 11,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"18 rushes",
+8
 ],
 [
-"67 rush yds",
+"90 rush yds",
+9
+],
+[
+"3-yd TD run",
 6
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -12108,7 +12220,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -12116,7 +12228,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 249,
+"total": 255,
 "comm": null,
 "prev": 3464,
 "alive": false,
@@ -12137,7 +12249,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -12221,7 +12333,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -12295,19 +12407,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -12375,7 +12487,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -12409,7 +12521,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 166,
+"total": 167,
 "comm": null,
 "prev": 3024,
 "alive": false,
@@ -12473,7 +12585,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -12575,7 +12687,7 @@
 8
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -12607,14 +12719,14 @@
 2
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -12622,11 +12734,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -12649,7 +12761,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -12679,7 +12791,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 223,
+"total": 228,
 "comm": null,
 "prev": 3223,
 "alive": false,
@@ -12761,19 +12873,19 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Saquon Barkley",
 "team": "PHI",
-"pts": 24,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"88 rush yds",
-8
+"100 rush yds",
+10
 ],
 [
 "1-yd TD run",
@@ -12784,7 +12896,7 @@
 10
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -12830,7 +12942,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -12896,15 +13008,19 @@
 "pos": "K",
 "name": "Jake Elliott",
 "team": "PHI",
-"pts": 5,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "5 XP",
 5
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -12927,7 +13043,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -12961,7 +13077,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 131,
+"total": 137,
 "comm": null,
 "prev": 2343,
 "alive": false,
@@ -12970,7 +13086,7 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 7,
+"pts": 13,
 "comm": null,
 "bd": [
 [
@@ -12978,11 +13094,15 @@
 12
 ],
 [
+"7-yd TD pass",
+6
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -13054,7 +13174,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -13064,7 +13184,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -13083,7 +13203,7 @@
 7
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -13111,7 +13231,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 10 @ NE 23 \u00b7 Q3 9:31",
+"game": "BUF 17 @ NE 23 \u00b7 Q3 5:16",
 "on": true
 },
 {
@@ -13202,7 +13322,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 238,
+"total": 244,
 "comm": null,
 "prev": 3337,
 "alive": false,
@@ -13380,19 +13500,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -13518,7 +13638,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 }
 ]
@@ -13526,7 +13646,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 118,
+"total": 119,
 "comm": null,
 "prev": 3009,
 "alive": false,
@@ -13553,15 +13673,15 @@
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 37,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"23 completions",
+8
 ],
 [
-"252 pass yds",
+"258 pass yds",
 10
 ],
 [
@@ -13577,7 +13697,7 @@
 8
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 },
 {
@@ -13737,7 +13857,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 285,
+"total": 305,
 "comm": null,
 "prev": 2918,
 "alive": false,
@@ -13776,12 +13896,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 19,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"271 pass yds",
-12
+"21 completions",
+6
+],
+[
+"313 pass yds",
+16
 ],
 [
 "64-yd TD pass",
@@ -13792,7 +13916,7 @@
 -5
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -13853,23 +13977,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 35,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"165 rec yds",
-16
+"186 rec yds",
+18
 ],
 [
 "64-yd TD catch",
 12
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -13948,19 +14072,19 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"4 catches",
+7
 ],
 [
-"47 rec yds",
-7
+"68 rec yds",
+11
 ]
 ],
-"game": "CAR 3 @ MIN 20 \u00b7 Q3 10:46",
+"game": "CAR 3 @ MIN 20 \u00b7 Q3 4:22",
 "on": true
 },
 {
@@ -14019,7 +14143,7 @@
 0
 ]
 ],
-"game": "PHI 35 @ ARI 27 \u00b7 Q4 15:00",
+"game": "PHI 38 @ ARI 27 \u00b7 Q4 11:01",
 "on": true
 },
 {
@@ -14042,7 +14166,7 @@
 0
 ]
 ],
-"game": "MIA 3 @ DEN 34 \u00b7 Q3 1:19",
+"game": "MIA 3 @ DEN 41 \u00b7 Q4 12:02",
 "on": true
 }
 ]
@@ -14090,23 +14214,23 @@
 "live": false
 },
 {
-"t": "PHI 35 @ ARI 27",
-"s": "Q4 15:00",
+"t": "PHI 38 @ ARI 27",
+"s": "Q4 11:01",
 "live": true
 },
 {
-"t": "MIA 3 @ DEN 34",
-"s": "Q3 1:19",
+"t": "MIA 3 @ DEN 41",
+"s": "Q4 12:02",
 "live": true
 },
 {
-"t": "BUF 10 @ NE 23",
-"s": "Q3 9:31",
+"t": "BUF 17 @ NE 23",
+"s": "Q3 5:16",
 "live": true
 },
 {
 "t": "CAR 3 @ MIN 20",
-"s": "Q3 10:46",
+"s": "Q3 4:22",
 "live": true
 },
 {
