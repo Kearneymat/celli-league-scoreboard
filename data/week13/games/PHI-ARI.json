@@ -1,25 +1,27 @@
 {
 "status": "live",
-"clock": "Q1 1:27",
+"clock": "Q2 12:26",
 "score": {
-"ARI": 7,
+"ARI": 14,
 "PHI": 7
 },
 "players": {
 "Joe Milton": {
-"pass_cmp": 2,
-"pass_yds": 17,
+"pass_cmp": 4,
+"pass_yds": 38,
+"rush_att": 1,
+"rush_yds": 2,
 "pass_td_lengths": [
 14
 ]
 },
 "Saquon Barkley": {
-"rush_att": 1,
-"rush_yds": 6
+"rush_att": 4,
+"rush_yds": 19
 },
 "DeVonta Smith": {
-"rec": 1,
-"rec_yds": 14,
+"rec": 2,
+"rec_yds": 29,
 "rec_td_lengths": [
 14
 ]
@@ -35,7 +37,13 @@
 9
 ]
 },
-"Trey McBride": {}
+"Trey McBride": {
+"rec": 1,
+"rec_yds": 29,
+"rec_td_lengths": [
+29
+]
+}
 },
 "kickers": {
 "Jake Elliott": {
@@ -47,7 +55,7 @@
 "Chad Ryland": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },

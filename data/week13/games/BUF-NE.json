@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q1 10:25",
+"clock": "Q1 4:24",
 "score": {
 "NE": 7,
 "BUF": 7
@@ -22,8 +22,10 @@
 "rec_yds": 8
 },
 "Rhamondre Stevenson": {
-"rush_att": 2,
-"rush_yds": 4
+"rush_att": 6,
+"rush_yds": 18,
+"rec": 2,
+"rec_yds": 9
 }
 },
 "kickers": {
@@ -36,7 +38,7 @@
 },
 "defenses": {
 "BUF": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

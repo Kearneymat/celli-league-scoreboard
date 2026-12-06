@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q1 7:40",
+"clock": "Q1 2:38",
 "score": {
-"MIN": 3,
+"MIN": 10,
 "CAR": 0
 },
 "players": {
@@ -11,8 +11,20 @@
 "rush_yds": 6
 },
 "Kirk Cousins": {
-"pass_cmp": 3,
-"pass_yds": 27
+"pass_cmp": 6,
+"pass_yds": 101,
+"rush_att": 1,
+"rush_yds": 4,
+"pass_td_lengths": [
+64
+]
+},
+"Justin Jefferson": {
+"rec": 2,
+"rec_yds": 71,
+"rec_td_lengths": [
+64
+]
 },
 "T.J. Hockenson": {
 "rec": 1,
@@ -25,7 +37,7 @@
 41
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
