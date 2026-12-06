@@ -1,18 +1,22 @@
 {
 "status": "live",
-"clock": "Q2 12:09",
+"clock": "Q2 7:36",
 "score": {
 "MIN": 17,
 "CAR": 0
 },
 "players": {
 "Chuba Hubbard": {
-"rush_att": 3,
-"rush_yds": 12
+"rush_att": 4,
+"rush_yds": 16
+},
+"Tetairoa McMillan": {
+"rec": 1,
+"rec_yds": 17
 },
 "Kirk Cousins": {
-"pass_cmp": 9,
-"pass_yds": 180,
+"pass_cmp": 11,
+"pass_yds": 208,
 "rush_att": 1,
 "rush_yds": 4,
 "pass_td_lengths": [
@@ -50,7 +54,7 @@
 "def_st_td_lengths": []
 },
 "MIN": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
