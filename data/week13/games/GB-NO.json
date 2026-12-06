@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q4 8:24",
+"clock": "Q4 4:10",
 "score": {
 "NO": 20,
 "GB": 30
 },
 "players": {
 "Jordan Love": {
-"pass_cmp": 16,
-"pass_yds": 286,
+"pass_cmp": 18,
+"pass_yds": 320,
 "int": 1,
 "pass_td_lengths": [
 9,
@@ -17,14 +17,14 @@
 ]
 },
 "Josh Jacobs": {
-"rush_att": 13,
-"rush_yds": 60,
+"rush_att": 16,
+"rush_yds": 64,
 "rec": 3,
 "rec_yds": 8
 },
 "Matthew Golden": {
-"rec": 4,
-"rec_yds": 102,
+"rec": 6,
+"rec_yds": 136,
 "rec_td_lengths": [
 9
 ]
@@ -73,7 +73,7 @@
 "defenses": {
 "GB": {
 "sacks": 3,
-"int": 0,
+"int": 1,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
