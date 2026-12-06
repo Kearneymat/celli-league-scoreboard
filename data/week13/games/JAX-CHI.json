@@ -1,15 +1,15 @@
 {
 "status": "live",
-"clock": "Q3 9:21",
+"clock": "Q3 3:42",
 "score": {
 "CHI": 17,
 "JAX": 9
 },
 "players": {
 "Trevor Lawrence": {
-"pass_cmp": 9,
-"pass_yds": 59,
-"int": 1,
+"pass_cmp": 14,
+"pass_yds": 105,
+"int": 2,
 "rush_att": 5,
 "rush_yds": 46,
 "rush_td_lengths": [
@@ -17,8 +17,8 @@
 ]
 },
 "Jakobi Meyers": {
-"rec": 5,
-"rec_yds": 40
+"rec": 6,
+"rec_yds": 55
 },
 "Caleb Williams": {
 "pass_cmp": 11,
@@ -72,7 +72,7 @@
 },
 "CHI": {
 "sacks": 0,
-"int": 1,
+"int": 2,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []

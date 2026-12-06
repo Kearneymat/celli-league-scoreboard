@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 101,
+"total": 113,
 "comm": null,
 "prev": 3801,
 "alive": true,
@@ -21,7 +21,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -48,38 +48,42 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 24,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"26 rushes",
-16
+"29 rushes",
+19
 ],
 [
-"83 rush yds",
+"86 rush yds",
 8
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -96,10 +100,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -109,7 +118,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -124,7 +133,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -143,7 +152,7 @@
 9
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -186,7 +195,7 @@
 1
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -203,12 +212,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -223,7 +232,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -231,7 +240,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 43,
+"total": 60,
 "comm": null,
 "prev": 3746,
 "alive": true,
@@ -240,9 +249,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -252,11 +265,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -276,7 +293,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -329,7 +346,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -344,7 +361,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -378,7 +395,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -435,7 +452,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 }
 ]
@@ -443,7 +460,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 63,
+"total": 68,
 "comm": null,
 "prev": 3923,
 "alive": true,
@@ -460,7 +477,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -487,19 +504,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -544,7 +565,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -579,7 +600,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -596,7 +617,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -608,11 +629,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -629,12 +650,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -649,7 +670,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -657,7 +678,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 62,
+"total": 96,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -686,10 +707,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -706,19 +744,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -747,7 +789,7 @@
 10
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -757,7 +799,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -810,7 +852,7 @@
 1
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -857,7 +899,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 }
 ]
@@ -865,7 +907,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 72,
+"total": 109,
 "comm": null,
 "prev": 3682,
 "alive": true,
@@ -884,9 +926,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -896,21 +942,42 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -969,7 +1036,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -979,7 +1046,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -1004,7 +1071,7 @@
 7
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1037,7 +1104,7 @@
 1
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -1054,12 +1121,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -1074,7 +1141,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -1082,7 +1149,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 50,
+"total": 79,
 "comm": null,
 "prev": 3757,
 "alive": true,
@@ -1099,7 +1166,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1116,29 +1183,50 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -1173,7 +1261,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1193,7 +1281,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -1250,12 +1338,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -1270,7 +1358,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -1278,7 +1366,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 65,
+"total": 75,
 "comm": null,
 "prev": 3207,
 "alive": true,
@@ -1295,7 +1383,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1312,19 +1400,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -1351,10 +1443,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1369,7 +1466,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1404,7 +1501,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1414,7 +1511,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -1431,7 +1528,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -1439,11 +1536,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -1460,12 +1557,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -1480,7 +1577,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -1488,7 +1585,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 56,
+"total": 91,
 "comm": null,
 "prev": 3527,
 "alive": true,
@@ -1500,7 +1597,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1517,10 +1614,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1530,26 +1644,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -1566,10 +1684,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1584,7 +1707,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1594,7 +1717,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -1619,14 +1742,14 @@
 7
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -1638,11 +1761,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -1669,12 +1792,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -1689,7 +1812,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -1697,7 +1820,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 28,
+"total": 86,
 "comm": null,
 "prev": 3564,
 "alive": true,
@@ -1706,9 +1829,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -1718,11 +1845,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -1739,10 +1870,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1752,7 +1900,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -1782,7 +1930,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -1809,15 +1957,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 5,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"5 catches",
+9
+],
+[
+"61 rec yds",
+11
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -1844,7 +1996,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -1856,11 +2008,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -1893,7 +2045,7 @@
 0
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 }
 ]
@@ -1901,7 +2053,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 96,
+"total": 109,
 "comm": null,
 "prev": 3576,
 "alive": true,
@@ -1930,19 +2082,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -1959,19 +2115,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 24,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"26 rushes",
-16
+"29 rushes",
+19
 ],
 [
-"83 rush yds",
+"86 rush yds",
 8
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -1996,22 +2152,26 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jakobi Meyers",
 "team": "JAX",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"5 catches",
+"6 catches",
+6
+],
+[
+"55 rec yds",
 5
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -2078,7 +2238,7 @@
 1
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -2095,12 +2255,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -2115,7 +2275,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -2123,7 +2283,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 96,
+"total": 129,
 "comm": null,
 "prev": 3676,
 "alive": true,
@@ -2140,7 +2300,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -2157,48 +2317,69 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 24,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"26 rushes",
-16
+"29 rushes",
+19
 ],
 [
-"83 rush yds",
+"86 rush yds",
 8
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -2241,7 +2422,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -2251,7 +2432,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -2282,7 +2463,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -2294,11 +2475,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -2325,12 +2506,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -2345,7 +2526,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -2353,7 +2534,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 102,
+"total": 132,
 "comm": null,
 "prev": 3582,
 "alive": true,
@@ -2375,7 +2556,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -2396,29 +2577,50 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -2438,7 +2640,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -2461,7 +2663,7 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -2476,7 +2678,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -2503,7 +2705,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -2515,11 +2717,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -2546,12 +2748,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -2566,7 +2768,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -2574,7 +2776,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 38,
+"total": 88,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -2601,36 +2803,57 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -2680,7 +2903,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -2697,15 +2920,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 5,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"5 catches",
+9
+],
+[
+"61 rec yds",
+11
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -2726,7 +2953,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -2738,11 +2965,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -2770,7 +2997,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 43,
+"total": 57,
 "comm": null,
 "prev": 3263,
 "alive": true,
@@ -2787,7 +3014,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -2814,19 +3041,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -2867,10 +3098,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -2880,7 +3116,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -2895,7 +3131,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -2941,7 +3177,7 @@
 1
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -2969,7 +3205,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 60,
+"total": 90,
 "comm": null,
 "prev": 3762,
 "alive": true,
@@ -2991,17 +3227,34 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3011,26 +3264,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3060,7 +3317,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3079,7 +3336,7 @@
 10
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3120,7 +3377,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -3132,11 +3389,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -3153,12 +3410,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -3173,7 +3430,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -3181,7 +3438,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 41,
+"total": 76,
 "comm": null,
 "prev": 3370,
 "alive": true,
@@ -3210,10 +3467,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3223,26 +3497,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3271,7 +3549,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -3281,7 +3559,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3291,7 +3569,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3301,7 +3579,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -3328,7 +3606,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -3336,11 +3614,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3368,7 +3646,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 52,
+"total": 105,
 "comm": null,
 "prev": 3465,
 "alive": true,
@@ -3397,48 +3675,69 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 24,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"26 rushes",
-16
+"29 rushes",
+19
 ],
 [
-"83 rush yds",
+"86 rush yds",
 8
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3458,7 +3757,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -3468,7 +3767,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3478,7 +3777,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3495,22 +3794,26 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 5,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"5 catches",
+9
+],
+[
+"61 rec yds",
+11
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -3522,11 +3825,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -3564,7 +3867,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 25,
+"total": 50,
 "comm": null,
 "prev": 3446,
 "alive": true,
@@ -3581,7 +3884,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3618,10 +3921,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3650,7 +3970,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -3670,7 +3990,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3738,7 +4058,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 54,
+"total": 85,
 "comm": null,
 "prev": 3282,
 "alive": true,
@@ -3763,7 +4083,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -3773,7 +4093,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3794,10 +4114,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3824,10 +4161,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -3837,7 +4179,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -3847,7 +4189,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3857,7 +4199,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -3874,7 +4216,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -3886,11 +4228,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -3905,7 +4247,7 @@
 3
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -3932,7 +4274,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -3950,7 +4292,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 109,
+"total": 151,
 "comm": null,
 "prev": 3650,
 "alive": true,
@@ -3959,12 +4301,12 @@
 "pos": "QB",
 "name": "Baker Mayfield",
 "team": "TB",
-"pts": 7,
+"pts": 9,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"224 pass yds",
+7
 ],
 [
 "16-yd TD pass",
@@ -3975,7 +4317,7 @@
 -5
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -3990,36 +4332,57 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4036,16 +4399,6 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
-"on": true
-},
-{
-"pos": "WR",
-"name": "Jakobi Meyers",
-"team": "JAX",
 "pts": 5,
 "comm": null,
 "bd": [
@@ -4054,7 +4407,26 @@
 5
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Jakobi Meyers",
+"team": "JAX",
+"pts": 11,
+"comm": null,
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"55 rec yds",
+5
+]
+],
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -4083,7 +4455,7 @@
 12
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -4116,7 +4488,7 @@
 9
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4135,7 +4507,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -4152,12 +4524,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -4172,7 +4544,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4199,7 +4571,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 }
 ]
@@ -4207,7 +4579,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 106,
+"total": 121,
 "comm": null,
 "prev": 3481,
 "alive": true,
@@ -4232,7 +4604,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -4247,7 +4619,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4264,19 +4636,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4309,7 +4685,7 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -4319,17 +4695,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4380,7 +4761,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -4388,11 +4769,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -4429,7 +4810,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 }
 ]
@@ -4437,7 +4818,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 28,
+"total": 53,
 "comm": null,
 "prev": 3089,
 "alive": true,
@@ -4466,10 +4847,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4479,7 +4877,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4494,7 +4892,7 @@
 6
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4543,7 +4941,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -4591,7 +4989,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -4618,7 +5016,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -4636,7 +5034,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 80,
+"total": 115,
 "comm": null,
 "prev": 3444,
 "alive": true,
@@ -4669,29 +5067,50 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4718,10 +5137,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4750,7 +5174,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -4765,7 +5189,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -4791,7 +5215,7 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
@@ -4799,11 +5223,11 @@
 0
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4820,12 +5244,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -4840,7 +5264,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -4848,7 +5272,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 72,
+"total": 98,
 "comm": null,
 "prev": 3315,
 "alive": true,
@@ -4865,16 +5289,20 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -4884,30 +5312,38 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -4934,10 +5370,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4967,7 +5408,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -4982,7 +5423,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -4997,7 +5438,7 @@
 7
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5038,12 +5479,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -5058,7 +5499,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -5066,7 +5507,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 39,
+"total": 59,
 "comm": null,
 "prev": 3384,
 "alive": true,
@@ -5095,10 +5536,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5108,7 +5566,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5128,7 +5586,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5153,7 +5611,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5178,7 +5636,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5225,7 +5683,7 @@
 1
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -5242,12 +5700,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -5262,7 +5720,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -5270,7 +5728,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 19,
+"total": 50,
 "comm": null,
 "prev": 3769,
 "alive": true,
@@ -5287,7 +5745,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5304,10 +5762,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5347,17 +5822,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5367,7 +5847,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -5387,7 +5867,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -5404,7 +5884,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -5412,11 +5892,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -5444,7 +5924,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 50,
+"total": 57,
 "comm": null,
 "prev": 3240,
 "alive": true,
@@ -5461,7 +5941,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5518,15 +5998,19 @@
 "pos": "WR",
 "name": "Jakobi Meyers",
 "team": "JAX",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"5 catches",
+"6 catches",
+6
+],
+[
+"55 rec yds",
 5
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -5536,7 +6020,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -5565,7 +6049,7 @@
 9
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -5592,7 +6076,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -5604,11 +6088,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -5635,7 +6119,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -5658,7 +6142,7 @@
 0
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 }
 ]
@@ -5666,7 +6150,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 57,
+"total": 66,
 "comm": null,
 "prev": 3278,
 "alive": true,
@@ -5693,7 +6177,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5710,29 +6194,38 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"bd": [
+[
+"50 rush yds",
+5
+]
+],
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -5747,7 +6240,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5777,7 +6270,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -5838,12 +6331,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -5858,7 +6351,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -5866,7 +6359,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 54,
+"total": 80,
 "comm": null,
 "prev": 3415,
 "alive": true,
@@ -5895,10 +6388,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5908,7 +6418,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5945,10 +6455,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -5967,7 +6482,7 @@
 14
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -6003,7 +6518,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -6011,11 +6526,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -6032,12 +6547,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -6052,7 +6567,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -6060,7 +6575,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 45,
+"total": 62,
 "comm": null,
 "prev": 3253,
 "alive": true,
@@ -6087,26 +6602,30 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -6163,10 +6682,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6186,14 +6710,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
@@ -6201,11 +6725,11 @@
 0
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6242,14 +6766,14 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 14,
+"pts": 16,
 "comm": null,
 "bd": [
 [
@@ -6257,8 +6781,8 @@
 10
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "1 fum rec",
@@ -6269,7 +6793,7 @@
 0
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 }
 ]
@@ -6277,7 +6801,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 56,
+"total": 108,
 "comm": null,
 "prev": 3601,
 "alive": true,
@@ -6286,9 +6810,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -6298,11 +6826,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -6319,29 +6851,50 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -6368,10 +6921,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6391,7 +6949,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -6428,7 +6986,7 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
@@ -6436,11 +6994,11 @@
 0
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6467,19 +7025,19 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -6494,7 +7052,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -6502,7 +7060,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 97,
+"total": 115,
 "comm": null,
 "prev": 3586,
 "alive": true,
@@ -6519,7 +7077,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6536,19 +7094,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 24,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"26 rushes",
-16
+"29 rushes",
+19
 ],
 [
-"83 rush yds",
+"86 rush yds",
 8
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -6565,19 +7123,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -6587,22 +7149,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jakobi Meyers",
 "team": "JAX",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"5 catches",
+"6 catches",
+6
+],
+[
+"55 rec yds",
 5
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -6617,7 +7183,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6674,7 +7240,7 @@
 1
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -6711,7 +7277,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -6729,7 +7295,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 51,
+"total": 91,
 "comm": null,
 "prev": 3148,
 "alive": false,
@@ -6756,36 +7322,57 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6805,7 +7392,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -6832,10 +7419,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -6850,7 +7442,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -6877,7 +7469,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -6889,11 +7481,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -6920,7 +7512,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -6938,7 +7530,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 39,
+"total": 55,
 "comm": null,
 "prev": 3260,
 "alive": false,
@@ -6950,7 +7542,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -6967,19 +7559,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -7038,22 +7634,26 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jakobi Meyers",
 "team": "JAX",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"5 catches",
+"6 catches",
+6
+],
+[
+"55 rec yds",
 5
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -7068,7 +7668,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -7085,7 +7685,7 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
@@ -7093,11 +7693,11 @@
 0
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7135,7 +7735,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 80,
+"total": 138,
 "comm": null,
 "prev": 3301,
 "alive": true,
@@ -7154,9 +7754,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -7166,11 +7770,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -7187,10 +7795,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7225,7 +7850,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7258,22 +7883,26 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 5,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"5 catches",
+9
+],
+[
+"61 rec yds",
+11
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -7290,7 +7919,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 10,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -7298,11 +7927,11 @@
 9
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -7349,7 +7978,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 }
 ]
@@ -7357,7 +7986,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 61,
+"total": 92,
 "comm": null,
 "prev": 3671,
 "alive": false,
@@ -7366,9 +7995,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -7378,11 +8011,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -7397,7 +8034,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7414,19 +8051,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -7443,10 +8084,15 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7471,7 +8117,7 @@
 5
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7490,7 +8136,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -7571,7 +8217,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 }
 ]
@@ -7579,7 +8225,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 53,
+"total": 95,
 "comm": null,
 "prev": 3521,
 "alive": false,
@@ -7598,9 +8244,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -7610,21 +8260,42 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7683,17 +8354,22 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7745,7 +8421,7 @@
 1
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -7762,12 +8438,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -7782,7 +8458,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -7790,7 +8466,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 75,
+"total": 121,
 "comm": null,
 "prev": 3547,
 "alive": false,
@@ -7799,12 +8475,12 @@
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 26,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"234 pass yds",
-8
+"241 pass yds",
+9
 ],
 [
 "83-yd TD pass",
@@ -7815,7 +8491,7 @@
 6
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -7832,10 +8508,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7845,26 +8538,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -7904,22 +8601,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 5,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"5 catches",
+9
+],
+[
+"61 rec yds",
+11
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -7936,7 +8637,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -7948,11 +8649,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -7962,7 +8663,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -7979,12 +8680,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -7999,7 +8700,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -8007,7 +8708,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 23,
+"total": 18,
 "comm": null,
 "prev": 2785,
 "alive": false,
@@ -8016,19 +8717,19 @@
 "pos": "QB",
 "name": "Trevor Lawrence",
 "team": "JAX",
-"pts": 1,
+"pts": -4,
 "comm": null,
 "bd": [
 [
-"1 INT",
--5
+"2 INT",
+-10
 ],
 [
 "9-yd TD run",
 6
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -8038,7 +8739,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8058,7 +8759,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -8117,7 +8818,7 @@
 12
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -8132,7 +8833,7 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -8142,7 +8843,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -8171,7 +8872,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -8199,7 +8900,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 44,
+"total": 69,
 "comm": null,
 "prev": 3124,
 "alive": false,
@@ -8230,17 +8931,34 @@
 9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -8289,7 +9007,7 @@
 12
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -8299,7 +9017,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -8309,7 +9027,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -8329,7 +9047,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -8386,7 +9104,7 @@
 0
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 }
 ]
@@ -8394,7 +9112,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 74,
+"total": 108,
 "comm": null,
 "prev": 3326,
 "alive": false,
@@ -8411,7 +9129,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -8421,36 +9139,57 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -8480,7 +9219,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8499,7 +9238,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -8522,7 +9261,7 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8532,7 +9271,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8590,7 +9329,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 62,
+"total": 86,
 "comm": null,
 "prev": 3322,
 "alive": false,
@@ -8617,36 +9356,53 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 24,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"26 rushes",
-16
+"29 rushes",
+19
 ],
 [
-"83 rush yds",
+"86 rush yds",
 8
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8696,7 +9452,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -8722,7 +9478,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 8,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -8734,11 +9490,11 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -8765,12 +9521,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -8785,7 +9541,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -8793,7 +9549,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 46,
+"total": 66,
 "comm": null,
 "prev": 2825,
 "alive": false,
@@ -8805,7 +9561,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8822,10 +9578,27 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -8845,7 +9618,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -8884,7 +9657,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -8894,7 +9667,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -8904,7 +9677,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -8923,7 +9696,7 @@
 9
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -8942,7 +9715,7 @@
 -9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -8959,12 +9732,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -8979,7 +9752,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -8997,7 +9770,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 83,
+"total": 123,
 "comm": null,
 "prev": 3464,
 "alive": false,
@@ -9028,36 +9801,57 @@
 9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -9086,7 +9880,7 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -9096,7 +9890,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -9106,17 +9900,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -9136,14 +9935,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -9153,9 +9952,13 @@
 [
 "25-yd FG",
 3
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -9182,12 +9985,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -9202,7 +10005,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -9210,7 +10013,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 40,
+"total": 66,
 "comm": null,
 "prev": 3024,
 "alive": false,
@@ -9227,16 +10030,20 @@
 10
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -9246,11 +10053,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -9267,19 +10078,23 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -9309,7 +10124,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -9319,7 +10134,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -9329,7 +10144,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -9401,7 +10216,7 @@
 0
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 }
 ]
@@ -9409,7 +10224,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 95,
+"total": 105,
 "comm": null,
 "prev": 3223,
 "alive": false,
@@ -9426,7 +10241,7 @@
 10
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -9445,7 +10260,7 @@
 9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -9455,7 +10270,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -9485,7 +10300,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -9508,7 +10323,7 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -9528,7 +10343,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -9543,22 +10358,26 @@
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 5,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"3 catches",
-5
+"5 catches",
+9
+],
+[
+"61 rec yds",
+11
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -9595,12 +10414,12 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
@@ -9615,7 +10434,7 @@
 0
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 }
 ]
@@ -9623,7 +10442,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 58,
+"total": 66,
 "comm": null,
 "prev": 2343,
 "alive": false,
@@ -9654,22 +10473,26 @@
 9
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"63 rush yds",
+6
+],
 [
 "4-yd TD catch",
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -9728,7 +10551,7 @@
 12
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -9748,7 +10571,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -9799,7 +10622,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 14,
+"pts": 16,
 "comm": null,
 "bd": [
 [
@@ -9807,8 +10630,8 @@
 10
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "1 fum rec",
@@ -9819,7 +10642,7 @@
 0
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 }
 ]
@@ -9827,7 +10650,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 96,
+"total": 142,
 "comm": null,
 "prev": 3337,
 "alive": false,
@@ -9856,44 +10679,69 @@
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"63 rush yds",
+6
+],
 [
 "4-yd TD catch",
 6
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -9903,7 +10751,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -9922,22 +10770,26 @@
 10
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jakobi Meyers",
 "team": "JAX",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"5 catches",
+"6 catches",
+6
+],
+[
+"55 rec yds",
 5
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -9960,7 +10812,7 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -9980,7 +10832,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -9999,7 +10851,7 @@
 2
 ]
 ],
-"game": "JAX 9 @ CHI 17 \u00b7 Q3 9:21",
+"game": "JAX 9 @ CHI 17 \u00b7 Q3 3:42",
 "on": true
 },
 {
@@ -10022,7 +10874,7 @@
 -9
 ]
 ],
-"game": "SF 23 @ NYG 16 \u00b7 Q3 4:04",
+"game": "SF 23 @ NYG 16 \u00b7 Q3 2:21",
 "on": true
 },
 {
@@ -10049,7 +10901,7 @@
 0
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -10067,7 +10919,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 24,
+"total": 58,
 "comm": null,
 "prev": 3009,
 "alive": false,
@@ -10084,7 +10936,7 @@
 9
 ]
 ],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -10101,29 +10953,50 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 15,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"22 rushes",
+12
+],
+[
+"50 rush yds",
+5
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -10235,7 +11108,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 112,
+"total": 154,
 "comm": null,
 "prev": 2918,
 "alive": false,
@@ -10244,9 +11117,13 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 13,
+"pts": 30,
 "comm": null,
 "bd": [
+[
+"253 pass yds",
+10
+],
 [
 "9-yd TD pass",
 6
@@ -10256,11 +11133,15 @@
 12
 ],
 [
+"15-yd TD pass",
+7
+],
+[
 "1 INT",
 -5
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -10285,17 +11166,34 @@
 6
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 0,
+"pts": 25,
 "comm": null,
-"bd": [],
-"game": "DET 7 @ ATL 2 \u00b7 Q3 5:49",
+"bd": [
+[
+"15 rushes",
+5
+],
+[
+"3-yd TD run",
+6
+],
+[
+"5 catches",
+5
+],
+[
+"91 rec yds",
+9
+]
+],
+"game": "DET 14 @ ATL 2 \u00b7 Q3 0:57",
 "on": true
 },
 {
@@ -10310,7 +11208,7 @@
 6
 ]
 ],
-"game": "LAC 6 @ TB 13 \u00b7 Q4 14:57",
+"game": "LAC 9 @ TB 13 \u00b7 Q4 10:23",
 "on": true
 },
 {
@@ -10339,7 +11237,7 @@
 14
 ]
 ],
-"game": "CIN 10 @ CLE 21 \u00b7 Q3 7:32",
+"game": "CIN 10 @ CLE 21 \u00b7 Q3 2:05",
 "on": true
 },
 {
@@ -10358,7 +11256,7 @@
 6
 ]
 ],
-"game": "GB 20 @ NO 13 \u00b7 Q3 4:01",
+"game": "GB 27 @ NO 13 \u00b7 Q4 15:00",
 "on": true
 },
 {
@@ -10381,7 +11279,7 @@
 12
 ]
 ],
-"game": "WAS 10 @ TEN 20 \u00b7 Q4 15:00",
+"game": "WAS 17 @ TEN 20 \u00b7 Q4 11:46",
 "on": true
 },
 {
@@ -10458,38 +11356,38 @@
 "live": false
 },
 {
-"t": "WAS 10 @ TEN 20",
+"t": "WAS 17 @ TEN 20",
+"s": "Q4 11:46",
+"live": true
+},
+{
+"t": "GB 27 @ NO 13",
 "s": "Q4 15:00",
 "live": true
 },
 {
-"t": "GB 20 @ NO 13",
-"s": "Q3 4:01",
-"live": true
-},
-{
 "t": "SF 23 @ NYG 16",
-"s": "Q3 4:04",
+"s": "Q3 2:21",
 "live": true
 },
 {
 "t": "JAX 9 @ CHI 17",
-"s": "Q3 9:21",
+"s": "Q3 3:42",
 "live": true
 },
 {
-"t": "LAC 6 @ TB 13",
-"s": "Q4 14:57",
+"t": "LAC 9 @ TB 13",
+"s": "Q4 10:23",
 "live": true
 },
 {
-"t": "DET 7 @ ATL 2",
-"s": "Q3 5:49",
+"t": "DET 14 @ ATL 2",
+"s": "Q3 0:57",
 "live": true
 },
 {
 "t": "CIN 10 @ CLE 21",
-"s": "Q3 7:32",
+"s": "Q3 2:05",
 "live": true
 },
 {

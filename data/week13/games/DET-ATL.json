@@ -1,29 +1,32 @@
 {
 "status": "live",
-"clock": "Q3 5:49",
+"clock": "Q3 0:57",
 "score": {
 "ATL": 2,
-"DET": 7
+"DET": 14
 },
 "players": {
 "Jared Goff": {
-"pass_cmp": 10,
-"pass_yds": 109,
-"rush_att": 2,
-"rush_yds": 8,
+"pass_cmp": 14,
+"pass_yds": 190,
+"rush_att": 3,
+"rush_yds": 10,
 "pass_td_lengths": [
 38
 ]
 },
 "Jahmyr Gibbs": {
-"rush_att": 13,
-"rush_yds": 28,
-"rec": 2,
-"rec_yds": 21
+"rush_att": 15,
+"rush_yds": 33,
+"rec": 5,
+"rec_yds": 91,
+"rush_td_lengths": [
+3
+]
 },
 "Amon-Ra St. Brown": {
-"rec": 4,
-"rec_yds": 27
+"rec": 5,
+"rec_yds": 38
 },
 "Sam LaPorta": {
 "rec": 3,
@@ -32,8 +35,8 @@
 "Jameson Williams": {},
 "Michael Penix Jr.": {},
 "Bijan Robinson": {
-"rush_att": 13,
-"rush_yds": 20,
+"rush_att": 14,
+"rush_yds": 22,
 "rec": 3,
 "rec_yds": 22
 },
@@ -52,7 +55,7 @@
 "fg_missed_dist": [
 63
 ],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
