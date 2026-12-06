@@ -94,7 +94,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -175,7 +175,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -190,7 +190,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -225,9 +225,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -335,7 +339,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -469,9 +473,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -505,7 +513,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 160,
+"total": 172,
 "comm": null,
 "prev": 3923,
 "alive": true,
@@ -545,7 +553,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -602,7 +610,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -634,7 +642,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -644,7 +652,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -665,15 +673,19 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
 "47-yd FG",
 9
+],
+[
+"52-yd FG",
+12
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -716,9 +728,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -752,7 +768,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 152,
+"total": 164,
 "comm": null,
 "prev": 3541,
 "alive": true,
@@ -774,7 +790,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -810,7 +826,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -888,7 +904,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -898,7 +914,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -908,7 +924,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -937,15 +953,19 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
 "47-yd FG",
 9
+],
+[
+"52-yd FG",
+12
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -958,9 +978,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -998,7 +1022,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 176,
+"total": 185,
 "comm": null,
 "prev": 3682,
 "alive": true,
@@ -1015,7 +1039,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -1086,7 +1110,7 @@
 6
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -1111,7 +1135,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -1162,7 +1186,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -1187,10 +1211,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -1225,9 +1254,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -1261,7 +1294,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 144,
+"total": 153,
 "comm": null,
 "prev": 3757,
 "alive": true,
@@ -1396,7 +1429,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -1415,7 +1448,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -1425,17 +1458,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -1450,7 +1488,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -1463,9 +1501,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -1561,7 +1603,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -1621,7 +1663,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -1699,9 +1741,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -1953,7 +1999,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -1966,9 +2012,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -2102,7 +2152,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -2140,7 +2190,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -2150,7 +2200,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -2178,7 +2228,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -2188,7 +2238,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -2241,7 +2291,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -2271,7 +2321,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 185,
+"total": 194,
 "comm": null,
 "prev": 3576,
 "alive": true,
@@ -2288,7 +2338,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -2330,7 +2380,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -2413,7 +2463,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -2437,17 +2487,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -2482,9 +2537,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -2693,7 +2752,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -2746,9 +2805,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -2782,7 +2845,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 211,
+"total": 223,
 "comm": null,
 "prev": 3582,
 "alive": true,
@@ -2938,7 +3001,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -2948,7 +3011,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -2985,15 +3048,19 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
 "47-yd FG",
 9
+],
+[
+"52-yd FG",
+12
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -3006,9 +3073,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -3155,7 +3226,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -3165,7 +3236,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -3193,7 +3264,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -3268,9 +3339,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -3293,7 +3368,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 }
 ]
@@ -3301,7 +3376,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 135,
+"total": 125,
 "comm": null,
 "prev": 3263,
 "alive": true,
@@ -3341,7 +3416,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -3498,15 +3573,15 @@
 "pos": "DEF",
 "name": "Bills D",
 "team": "BUF",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ]
 ],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -3519,9 +3594,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -3630,7 +3709,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -3677,7 +3756,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -3687,7 +3766,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -3744,9 +3823,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -3780,7 +3863,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 182,
+"total": 173,
 "comm": null,
 "prev": 3370,
 "alive": true,
@@ -3792,7 +3875,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -3954,17 +4037,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -3999,24 +4087,28 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bills D",
 "team": "BUF",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ]
 ],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 }
 ]
@@ -4024,7 +4116,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 194,
+"total": 215,
 "comm": null,
 "prev": 3465,
 "alive": true,
@@ -4033,10 +4125,15 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"61-yd TD pass",
+12
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -4168,7 +4265,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -4223,10 +4320,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -4239,9 +4341,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -4254,9 +4360,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -4264,7 +4374,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 127,
+"total": 126,
 "comm": null,
 "prev": 3446,
 "alive": true,
@@ -4314,7 +4424,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -4386,7 +4496,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -4414,7 +4524,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -4424,7 +4534,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -4441,25 +4551,30 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bills D",
 "team": "BUF",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ]
 ],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -4482,7 +4597,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 }
 ]
@@ -4746,9 +4861,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -4906,7 +5025,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -5112,7 +5231,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -5144,7 +5263,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -5212,7 +5331,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -5236,7 +5355,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -5251,7 +5370,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -5296,7 +5415,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -5351,7 +5470,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -5443,7 +5562,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -5458,7 +5577,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -5490,7 +5609,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -5570,9 +5689,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -5702,7 +5825,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -5769,7 +5892,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -5808,9 +5931,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -5844,7 +5971,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 171,
+"total": 180,
 "comm": null,
 "prev": 3315,
 "alive": true,
@@ -5926,7 +6053,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -5964,7 +6091,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -5974,7 +6101,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6044,10 +6171,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -6060,9 +6192,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6251,7 +6387,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6300,9 +6436,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6336,7 +6476,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 116,
+"total": 128,
 "comm": null,
 "prev": 3769,
 "alive": true,
@@ -6402,7 +6542,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -6468,7 +6608,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -6484,15 +6624,19 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
 "47-yd FG",
 9
+],
+[
+"52-yd FG",
+12
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6527,9 +6671,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6552,7 +6700,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 }
 ]
@@ -6600,7 +6748,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -6615,7 +6763,7 @@
 6
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -6625,7 +6773,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -6709,7 +6857,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -6724,7 +6872,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -6810,7 +6958,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 139,
+"total": 151,
 "comm": null,
 "prev": 3278,
 "alive": true,
@@ -6850,7 +6998,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -6932,7 +7080,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -6965,7 +7113,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -6982,15 +7130,19 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
 "47-yd FG",
 9
+],
+[
+"52-yd FG",
+12
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -7003,9 +7155,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -7056,7 +7212,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -7139,7 +7295,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -7249,9 +7405,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -7302,7 +7462,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -7352,7 +7512,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -7382,7 +7542,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -7392,7 +7552,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -7420,7 +7580,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -7470,7 +7630,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -7534,7 +7694,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 148,
+"total": 149,
 "comm": null,
 "prev": 3601,
 "alive": true,
@@ -7672,7 +7832,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -7700,7 +7860,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -7717,10 +7877,15 @@
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -7806,7 +7971,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 191,
+"total": 192,
 "comm": null,
 "prev": 3586,
 "alive": true,
@@ -7864,7 +8029,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -7969,7 +8134,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -7998,10 +8163,15 @@
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -8044,9 +8214,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -8171,7 +8345,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -8236,7 +8410,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -8309,9 +8483,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -8319,7 +8497,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 150,
+"total": 159,
 "comm": null,
 "prev": 3260,
 "alive": false,
@@ -8372,7 +8550,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -8407,7 +8585,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -8479,7 +8657,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -8512,10 +8690,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -8528,9 +8711,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -8543,9 +8730,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 }
 ]
@@ -8570,7 +8761,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -8610,7 +8801,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -8661,7 +8852,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -8693,7 +8884,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -8743,7 +8934,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -8788,9 +8979,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -8920,7 +9115,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -8948,7 +9143,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -9002,7 +9197,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -9012,7 +9207,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -9041,7 +9236,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -9054,9 +9249,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -9168,7 +9367,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -9198,7 +9397,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -9257,7 +9456,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -9272,7 +9471,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -9307,9 +9506,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -9481,7 +9684,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -9518,7 +9721,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -9579,9 +9782,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -9615,7 +9822,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 59,
+"total": 68,
 "comm": null,
 "prev": 2785,
 "alive": false,
@@ -9654,7 +9861,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -9673,7 +9880,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -9683,7 +9890,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -9693,7 +9900,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -9759,10 +9966,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -9793,9 +10005,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -9818,7 +10034,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 }
 ]
@@ -9826,7 +10042,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 119,
+"total": 131,
 "comm": null,
 "prev": 3124,
 "alive": false,
@@ -9835,10 +10051,15 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"61-yd TD pass",
+12
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -9910,7 +10131,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -9925,7 +10146,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -9985,7 +10206,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10027,9 +10248,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -10063,7 +10288,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 184,
+"total": 193,
 "comm": null,
 "prev": 3326,
 "alive": false,
@@ -10150,7 +10375,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -10243,10 +10468,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10261,7 +10491,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -10274,9 +10504,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -10299,7 +10533,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 }
 ]
@@ -10307,7 +10541,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 158,
+"total": 179,
 "comm": null,
 "prev": 3322,
 "alive": false,
@@ -10316,10 +10550,15 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"61-yd TD pass",
+12
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -10391,7 +10630,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -10406,7 +10645,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -10416,7 +10655,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10426,7 +10665,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10450,7 +10689,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -10496,10 +10735,15 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10512,9 +10756,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -10569,7 +10817,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10605,7 +10853,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -10781,9 +11029,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -10808,7 +11060,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -10892,7 +11144,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -10969,7 +11221,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -11027,9 +11279,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -11063,7 +11319,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 115,
+"total": 125,
 "comm": null,
 "prev": 3024,
 "alive": false,
@@ -11127,7 +11383,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -11220,7 +11476,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -11236,20 +11492,30 @@
 "pos": "K",
 "name": "Will Reichard",
 "team": "MIN",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
 "pos": "K",
 "name": "Tyler Bass",
 "team": "BUF",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -11262,9 +11528,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -11376,7 +11646,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -11386,7 +11656,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -11432,7 +11702,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -11506,7 +11776,7 @@
 1
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -11519,9 +11789,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -11555,7 +11829,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 118,
+"total": 130,
 "comm": null,
 "prev": 2343,
 "alive": false,
@@ -11564,10 +11838,15 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"bd": [
+[
+"61-yd TD pass",
+12
+]
+],
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -11639,7 +11918,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -11649,7 +11928,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -11664,7 +11943,7 @@
 7
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -11692,7 +11971,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BUF 0 @ NE 0 \u00b7 Q1 13:48",
+"game": "BUF 7 @ NE 7 \u00b7 Q1 10:25",
 "on": true
 },
 {
@@ -11964,7 +12243,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -12078,7 +12357,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 }
 ]
@@ -12116,7 +12395,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 },
 {
@@ -12318,7 +12597,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -12382,7 +12661,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -12464,7 +12743,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CAR 0 @ MIN 0 \u00b7 Q1 13:52",
+"game": "CAR 0 @ MIN 3 \u00b7 Q1 7:40",
 "on": true
 },
 {
@@ -12511,7 +12790,7 @@
 2
 ]
 ],
-"game": "PHI 7 @ ARI 7 \u00b7 Q1 4:52",
+"game": "PHI 7 @ ARI 7 \u00b7 Q1 1:27",
 "on": true
 },
 {
@@ -12524,9 +12803,13 @@
 [
 "3 pts allowed",
 15
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "MIA 3 @ DEN 3 \u00b7 Q1 2:58",
+"game": "MIA 3 @ DEN 6 \u00b7 End Q1",
 "on": true
 }
 ]
@@ -12575,22 +12858,22 @@
 },
 {
 "t": "PHI 7 @ ARI 7",
-"s": "Q1 4:52",
+"s": "Q1 1:27",
 "live": true
 },
 {
-"t": "MIA 3 @ DEN 3",
-"s": "Q1 2:58",
+"t": "MIA 3 @ DEN 6",
+"s": "End Q1",
 "live": true
 },
 {
-"t": "BUF 0 @ NE 0",
-"s": "Q1 13:48",
+"t": "BUF 7 @ NE 7",
+"s": "Q1 10:25",
 "live": true
 },
 {
-"t": "CAR 0 @ MIN 0",
-"s": "Q1 13:52",
+"t": "CAR 0 @ MIN 3",
+"s": "Q1 7:40",
 "live": true
 },
 {
