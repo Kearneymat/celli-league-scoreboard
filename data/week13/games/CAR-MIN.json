@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q3 4:22",
+"clock": "Q4 15:00",
 "score": {
-"MIN": 20,
+"MIN": 27,
 "CAR": 3
 },
 "players": {
@@ -13,21 +13,22 @@
 "rec_yds": 9
 },
 "Tetairoa McMillan": {
-"rec": 1,
-"rec_yds": 17
+"rec": 2,
+"rec_yds": 32
 },
 "Jalen Coker": {
 "rec": 1,
 "rec_yds": 10
 },
 "Kirk Cousins": {
-"pass_cmp": 21,
-"pass_yds": 313,
+"pass_cmp": 22,
+"pass_yds": 336,
 "int": 1,
 "rush_att": 2,
 "rush_yds": 6,
 "pass_td_lengths": [
-64
+64,
+23
 ]
 },
 "Justin Jefferson": {
@@ -57,7 +58,7 @@
 45
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
