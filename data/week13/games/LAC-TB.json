@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q4 6:50",
+"clock": "Q4 3:32",
 "score": {
 "TB": 20,
-"LAC": 9
+"LAC": 12
 },
 "players": {
 "Omarion Hampton": {
@@ -11,8 +11,8 @@
 "rush_yds": 49
 },
 "Ladd McConkey": {
-"rec": 5,
-"rec_yds": 103
+"rec": 6,
+"rec_yds": 111
 },
 "Baker Mayfield": {
 "pass_cmp": 18,
@@ -50,7 +50,8 @@
 "fg_made_dist": [
 41,
 25,
-34
+34,
+55
 ],
 "fg_missed_dist": [],
 "xp_made": 0,
@@ -75,7 +76,7 @@
 "def_st_td_lengths": []
 },
 "TB": {
-"sacks": 1,
+"sacks": 2,
 "int": 2,
 "fum_rec": 0,
 "safeties": 0,

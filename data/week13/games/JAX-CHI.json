@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q4 15:00",
+"clock": "Q4 9:13",
 "score": {
 "CHI": 17,
 "JAX": 9
@@ -9,7 +9,7 @@
 "Trevor Lawrence": {
 "pass_cmp": 14,
 "pass_yds": 105,
-"int": 2,
+"int": 3,
 "rush_att": 5,
 "rush_yds": 46,
 "rush_td_lengths": [
@@ -21,16 +21,16 @@
 "rec_yds": 55
 },
 "Caleb Williams": {
-"pass_cmp": 12,
-"pass_yds": 173,
+"pass_cmp": 14,
+"pass_yds": 182,
 "pass_td_lengths": [
 49,
 32
 ]
 },
 "D'Andre Swift": {
-"rush_att": 7,
-"rush_yds": 14
+"rush_att": 10,
+"rush_yds": 31
 },
 "Rome Odunze": {
 "rec": 4,
@@ -40,8 +40,8 @@
 ]
 },
 "Luther Burden": {
-"rec": 3,
-"rec_yds": 26
+"rec": 5,
+"rec_yds": 35
 }
 },
 "kickers": {
@@ -57,22 +57,24 @@
 "fg_made_dist": [
 47
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+48
+],
 "xp_made": 2,
 "xp_missed": 0
 }
 },
 "defenses": {
 "JAX": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "CHI": {
-"sacks": 0,
-"int": 2,
+"sacks": 1,
+"int": 3,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []

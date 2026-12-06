@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q4 11:16",
+"clock": "Q4 6:52",
 "score": {
-"ATL": 2,
+"ATL": 9,
 "DET": 17
 },
 "players": {
@@ -38,18 +38,21 @@
 },
 "Michael Penix Jr.": {},
 "Bijan Robinson": {
-"rush_att": 14,
-"rush_yds": 22,
-"rec": 3,
-"rec_yds": 22
+"rush_att": 15,
+"rush_yds": 18,
+"rec": 5,
+"rec_yds": 57
 },
 "Drake London": {
-"rec": 4,
-"rec_yds": 52
+"rec": 7,
+"rec_yds": 70,
+"rec_td_lengths": [
+4
+]
 },
 "Kyle Pitts": {
-"rec": 2,
-"rec_yds": 41
+"rec": 3,
+"rec_yds": 44
 }
 },
 "kickers": {
@@ -61,6 +64,12 @@
 63
 ],
 "xp_made": 2,
+"xp_missed": 0
+},
+"Jake Moody": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
 "xp_missed": 0
 }
 },

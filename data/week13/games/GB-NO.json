@@ -1,13 +1,13 @@
 {
 "status": "live",
-"clock": "Q4 10:55",
+"clock": "Q4 8:24",
 "score": {
 "NO": 20,
-"GB": 27
+"GB": 30
 },
 "players": {
 "Jordan Love": {
-"pass_cmp": 15,
+"pass_cmp": 16,
 "pass_yds": 286,
 "int": 1,
 "pass_td_lengths": [
@@ -17,9 +17,9 @@
 ]
 },
 "Josh Jacobs": {
-"rush_att": 12,
-"rush_yds": 55,
-"rec": 2,
+"rush_att": 13,
+"rush_yds": 60,
+"rec": 3,
 "rec_yds": 8
 },
 "Matthew Golden": {
@@ -53,7 +53,8 @@
 "Trey Smack": {
 "fg_made_dist": [
 28,
-28
+28,
+50
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
