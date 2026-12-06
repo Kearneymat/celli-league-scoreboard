@@ -1,15 +1,15 @@
 {
 "status": "live",
-"clock": "Q3 2:21",
+"clock": "Q4 11:31",
 "score": {
 "NYG": 16,
-"SF": 23
+"SF": 26
 },
 "players": {
 "Brock Purdy": {
-"pass_cmp": 16,
-"pass_yds": 175,
-"rush_att": 2,
+"pass_cmp": 19,
+"pass_yds": 216,
+"rush_att": 3,
 "rush_yds": 12,
 "pass_td_lengths": [
 1,
@@ -18,17 +18,17 @@
 ]
 },
 "Christian McCaffrey": {
-"rush_att": 8,
-"rush_yds": 63,
-"rec": 3,
-"rec_yds": 26,
+"rush_att": 10,
+"rush_yds": 72,
+"rec": 4,
+"rec_yds": 39,
 "rec_td_lengths": [
 4
 ]
 },
 "Mike Evans": {
-"rec": 2,
-"rec_yds": 28
+"rec": 3,
+"rec_yds": 42
 },
 "George Kittle": {
 "rec": 1,
@@ -49,7 +49,8 @@
 "kickers": {
 "Eddy Pineiro": {
 "fg_made_dist": [
-21
+21,
+33
 ],
 "fg_missed_dist": [],
 "xp_made": 2,
@@ -65,7 +66,7 @@
 "def_st_td_lengths": []
 },
 "NYG": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 1,
 "safeties": 0,

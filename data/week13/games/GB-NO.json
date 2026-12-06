@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q4 15:00",
+"clock": "Q4 10:55",
 "score": {
-"NO": 13,
+"NO": 20,
 "GB": 27
 },
 "players": {
 "Jordan Love": {
-"pass_cmp": 14,
-"pass_yds": 253,
+"pass_cmp": 15,
+"pass_yds": 286,
 "int": 1,
 "pass_td_lengths": [
 9,
@@ -17,23 +17,23 @@
 ]
 },
 "Josh Jacobs": {
-"rush_att": 10,
-"rush_yds": 50,
+"rush_att": 12,
+"rush_yds": 55,
 "rec": 2,
 "rec_yds": 8
+},
+"Matthew Golden": {
+"rec": 4,
+"rec_yds": 102,
+"rec_td_lengths": [
+9
+]
 },
 "Christian Watson": {
 "rec": 3,
 "rec_yds": 79,
 "rec_td_lengths": [
 57
-]
-},
-"Matthew Golden": {
-"rec": 3,
-"rec_yds": 69,
-"rec_td_lengths": [
-9
 ]
 },
 "Tucker Kraft": {
@@ -65,7 +65,7 @@
 27
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
