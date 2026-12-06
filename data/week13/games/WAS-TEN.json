@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Halftime",
 "score": {
 "TEN": 13,
-"WAS": 0
+"WAS": 3
 },
 "players": {
 "Jayden Daniels": {
@@ -17,13 +17,13 @@
 "rec_yds": 4
 },
 "Stefon Diggs": {
-"rec": 1,
-"rec_yds": 5
+"rec": 2,
+"rec_yds": 9
 },
 "Chig Okonkwo": {},
 "Cam Ward": {
 "pass_cmp": 10,
-"pass_yds": 209,
+"pass_yds": 208,
 "rush_att": 2,
 "rush_yds": 7,
 "pass_td_lengths": [
@@ -32,7 +32,7 @@
 },
 "Tony Pollard": {
 "rush_att": 17,
-"rush_yds": 45
+"rush_yds": 46
 },
 "Carnell Tate": {
 "rec": 5,
@@ -42,10 +42,19 @@
 ]
 }
 },
-"kickers": {},
+"kickers": {
+"Drew Stevens": {
+"fg_made_dist": [
+42
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
 "defenses": {
 "WAS": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
