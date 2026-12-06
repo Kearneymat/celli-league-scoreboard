@@ -1,21 +1,23 @@
 {
 "status": "live",
-"clock": "Q1 2:55",
+"clock": "Q2 13:36",
 "score": {
 "NYG": 10,
 "SF": 6
 },
 "players": {
 "Brock Purdy": {
-"pass_cmp": 5,
-"pass_yds": 42,
+"pass_cmp": 6,
+"pass_yds": 54,
+"rush_att": 1,
+"rush_yds": 10,
 "pass_td_lengths": [
 1
 ]
 },
 "Christian McCaffrey": {
-"rush_att": 2,
-"rush_yds": -1,
+"rush_att": 4,
+"rush_yds": 8,
 "rec": 1,
 "rec_yds": 2
 },
@@ -24,8 +26,8 @@
 "rec_yds": 10
 },
 "Isaiah Likely": {
-"rec": 1,
-"rec_yds": 12
+"rec": 3,
+"rec_yds": 24
 },
 "Malachi Fields": {
 "rec": 1,
@@ -42,7 +44,7 @@
 },
 "defenses": {
 "SF": {
-"sacks": 0,
+"sacks": 1,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,
