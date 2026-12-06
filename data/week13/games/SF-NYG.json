@@ -1,16 +1,16 @@
 {
 "status": "live",
-"clock": "Q4 3:33",
+"clock": "Q4 0:37",
 "score": {
 "NYG": 23,
 "SF": 33
 },
 "players": {
 "Brock Purdy": {
-"pass_cmp": 24,
-"pass_yds": 291,
-"rush_att": 3,
-"rush_yds": 12,
+"pass_cmp": 25,
+"pass_yds": 308,
+"rush_att": 5,
+"rush_yds": 10,
 "pass_td_lengths": [
 1,
 4,
@@ -19,8 +19,8 @@
 ]
 },
 "Christian McCaffrey": {
-"rush_att": 13,
-"rush_yds": 76,
+"rush_att": 15,
+"rush_yds": 95,
 "rec": 5,
 "rec_yds": 43,
 "rec_td_lengths": [
@@ -64,7 +64,7 @@
 "defenses": {
 "SF": {
 "sacks": 1,
-"int": 1,
+"int": 2,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []

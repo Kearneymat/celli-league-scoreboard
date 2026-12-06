@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q4 5:10",
+"clock": "Q4 2:16",
 "score": {
-"CHI": 20,
+"CHI": 27,
 "JAX": 9
 },
 "players": {
 "Trevor Lawrence": {
-"pass_cmp": 17,
-"pass_yds": 139,
+"pass_cmp": 18,
+"pass_yds": 149,
 "int": 3,
 "rush_att": 5,
 "rush_yds": 46,
@@ -17,26 +17,28 @@
 ]
 },
 "Jakobi Meyers": {
-"rec": 8,
-"rec_yds": 73
+"rec": 9,
+"rec_yds": 83
 },
 "Caleb Williams": {
-"pass_cmp": 15,
-"pass_yds": 185,
+"pass_cmp": 17,
+"pass_yds": 234,
 "pass_td_lengths": [
 49,
-32
+32,
+44
 ]
 },
 "D'Andre Swift": {
-"rush_att": 11,
-"rush_yds": 32
+"rush_att": 12,
+"rush_yds": 35
 },
 "Rome Odunze": {
-"rec": 4,
-"rec_yds": 85,
+"rec": 5,
+"rec_yds": 129,
 "rec_td_lengths": [
-49
+49,
+44
 ]
 },
 "Luther Burden": {
@@ -61,7 +63,7 @@
 "fg_missed_dist": [
 48
 ],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },

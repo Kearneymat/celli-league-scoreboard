@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q4 3:44",
+"clock": "Q4 2:26",
 "score": {
-"ATL": 9,
-"DET": 17
+"ATL": 12,
+"DET": 20
 },
 "players": {
 "Jared Goff": {
@@ -42,12 +42,12 @@
 "Bijan Robinson": {
 "rush_att": 15,
 "rush_yds": 18,
-"rec": 5,
-"rec_yds": 57
+"rec": 6,
+"rec_yds": 74
 },
 "Drake London": {
-"rec": 7,
-"rec_yds": 70,
+"rec": 8,
+"rec_yds": 88,
 "rec_td_lengths": [
 4
 ]
@@ -60,7 +60,8 @@
 "kickers": {
 "Jake Bates": {
 "fg_made_dist": [
-29
+29,
+32
 ],
 "fg_missed_dist": [
 63
@@ -69,7 +70,9 @@
 "xp_missed": 0
 },
 "Jake Moody": {
-"fg_made_dist": [],
+"fg_made_dist": [
+42
+],
 "fg_missed_dist": [],
 "xp_made": 1,
 "xp_missed": 0
