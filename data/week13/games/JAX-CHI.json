@@ -1,23 +1,23 @@
 {
 "status": "live",
-"clock": "Q2 14:07",
+"clock": "Q2 7:34",
 "score": {
 "CHI": 0,
-"JAX": 6
+"JAX": 9
 },
 "players": {
 "Trevor Lawrence": {
-"pass_cmp": 4,
-"pass_yds": 24,
-"rush_att": 2,
-"rush_yds": 35,
+"pass_cmp": 6,
+"pass_yds": 43,
+"rush_att": 5,
+"rush_yds": 46,
 "rush_td_lengths": [
 9
 ]
 },
 "Jakobi Meyers": {
-"rec": 3,
-"rec_yds": 19
+"rec": 4,
+"rec_yds": 33
 },
 "Caleb Williams": {
 "pass_cmp": 4,
@@ -38,7 +38,9 @@
 },
 "kickers": {
 "Cam Little": {
-"fg_made_dist": [],
+"fg_made_dist": [
+33
+],
 "fg_missed_dist": [],
 "xp_made": 0,
 "xp_missed": 1
