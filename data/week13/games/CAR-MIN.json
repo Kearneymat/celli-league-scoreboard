@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q4 12:52",
+"clock": "Q4 8:38",
 "score": {
-"MIN": 27,
+"MIN": 30,
 "CAR": 11
 },
 "players": {
@@ -13,8 +13,8 @@
 "rec_yds": 9
 },
 "Tetairoa McMillan": {
-"rec": 3,
-"rec_yds": 47,
+"rec": 4,
+"rec_yds": 90,
 "rec_td_lengths": [
 15
 ],
@@ -25,19 +25,19 @@
 "rec_yds": 10
 },
 "Kirk Cousins": {
-"pass_cmp": 22,
-"pass_yds": 336,
+"pass_cmp": 25,
+"pass_yds": 360,
 "int": 1,
-"rush_att": 2,
-"rush_yds": 6,
+"rush_att": 3,
+"rush_yds": 7,
 "pass_td_lengths": [
 64,
 23
 ]
 },
 "Justin Jefferson": {
-"rec": 9,
-"rec_yds": 186,
+"rec": 11,
+"rec_yds": 206,
 "rec_td_lengths": [
 64
 ]
@@ -59,7 +59,8 @@
 "Will Reichard": {
 "fg_made_dist": [
 41,
-45
+45,
+31
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
