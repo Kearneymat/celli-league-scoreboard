@@ -1,15 +1,15 @@
 {
-"status": "live",
-"clock": "Q4 1:12",
+"status": "final",
+"clock": "Final",
 "score": {
 "ARI": 39,
 "PHI": 38
 },
 "players": {
 "Joe Milton": {
-"pass_cmp": 14,
-"pass_yds": 152,
-"int": 1,
+"pass_cmp": 15,
+"pass_yds": 155,
+"int": 2,
 "rush_att": 5,
 "rush_yds": -4,
 "pass_td_lengths": [
@@ -89,7 +89,7 @@
 },
 "ARI": {
 "sacks": 1,
-"int": 1,
+"int": 2,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
