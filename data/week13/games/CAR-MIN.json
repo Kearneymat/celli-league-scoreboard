@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q4 5:46",
+"clock": "Q4 2:00",
 "score": {
 "MIN": 30,
 "CAR": 17
@@ -9,8 +9,8 @@
 "Chuba Hubbard": {
 "rush_att": 11,
 "rush_yds": 51,
-"rec": 3,
-"rec_yds": 20
+"rec": 4,
+"rec_yds": 41
 },
 "Tetairoa McMillan": {
 "rec": 5,
@@ -25,8 +25,8 @@
 "rec_yds": 10
 },
 "Kirk Cousins": {
-"pass_cmp": 26,
-"pass_yds": 379,
+"pass_cmp": 28,
+"pass_yds": 382,
 "int": 1,
 "rush_att": 3,
 "rush_yds": 7,
@@ -36,8 +36,8 @@
 ]
 },
 "Justin Jefferson": {
-"rec": 12,
-"rec_yds": 225,
+"rec": 13,
+"rec_yds": 219,
 "rec_td_lengths": [
 64
 ]
@@ -62,21 +62,23 @@
 45,
 31
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+46
+],
 "xp_made": 3,
 "xp_missed": 0
 }
 },
 "defenses": {
 "CAR": {
-"sacks": 1,
+"sacks": 2,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "MIN": {
-"sacks": 1,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
