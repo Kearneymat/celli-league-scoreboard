@@ -1,17 +1,17 @@
 {
 "status": "live",
-"clock": "Q2 1:16",
+"clock": "Halftime",
 "score": {
-"PIT": 0,
-"HOU": 0
+"PIT": 7,
+"HOU": 3
 },
 "players": {
 "C.J. Stroud": {
 "pass_cmp": 15,
 "pass_yds": 152,
 "int": 1,
-"rush_att": 1,
-"rush_yds": 4
+"rush_att": 2,
+"rush_yds": 3
 },
 "Woody Marks": {
 "rush_att": 5,
@@ -34,7 +34,22 @@
 "rec_yds": 18
 }
 },
-"kickers": {},
+"kickers": {
+"Ka'imi Fairbairn": {
+"fg_made_dist": [
+37
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+},
+"Chris Boswell": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
 "defenses": {
 "HOU": {
 "sacks": 0,
