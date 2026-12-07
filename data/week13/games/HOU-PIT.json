@@ -1,17 +1,20 @@
 {
 "status": "live",
-"clock": "Q3 13:37",
+"clock": "Q3 2:17",
 "score": {
 "PIT": 7,
-"HOU": 3
+"HOU": 10
 },
 "players": {
 "C.J. Stroud": {
-"pass_cmp": 16,
-"pass_yds": 175,
+"pass_cmp": 22,
+"pass_yds": 217,
 "int": 1,
 "rush_att": 2,
-"rush_yds": 3
+"rush_yds": 3,
+"pass_td_lengths": [
+2
+]
 },
 "Woody Marks": {
 "rush_att": 5,
@@ -28,10 +31,10 @@
 "rec_yds": 15
 },
 "Jaylen Warren": {
-"rush_att": 5,
-"rush_yds": 8,
-"rec": 2,
-"rec_yds": 18
+"rush_att": 10,
+"rush_yds": 35,
+"rec": 3,
+"rec_yds": 24
 }
 },
 "kickers": {
@@ -40,7 +43,7 @@
 37
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 },
 "Chris Boswell": {
