@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q1 6:45",
+"clock": "End Q1",
 "score": {
 "PIT": 0,
 "HOU": 0
 },
 "players": {
 "C.J. Stroud": {
-"pass_cmp": 2,
-"pass_yds": 33
+"pass_cmp": 4,
+"pass_yds": 36
 },
 "Woody Marks": {
 "rush_att": 2,
@@ -20,8 +20,10 @@
 },
 "Nico Collins": {},
 "Jaylen Warren": {
-"rush_att": 2,
-"rush_yds": 3
+"rush_att": 4,
+"rush_yds": 4,
+"rec": 2,
+"rec_yds": 18
 }
 },
 "kickers": {},
