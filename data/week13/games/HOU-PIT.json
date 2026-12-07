@@ -1,27 +1,31 @@
 {
 "status": "live",
-"clock": "Q2 9:16",
+"clock": "Q2 1:16",
 "score": {
 "PIT": 0,
 "HOU": 0
 },
 "players": {
 "C.J. Stroud": {
-"pass_cmp": 8,
-"pass_yds": 106,
-"int": 1
-},
-"Woody Marks": {
-"rush_att": 2,
+"pass_cmp": 15,
+"pass_yds": 152,
+"int": 1,
+"rush_att": 1,
 "rush_yds": 4
 },
+"Woody Marks": {
+"rush_att": 5,
+"rush_yds": 28,
+"rec": 1,
+"rec_yds": 8
+},
 "Marvin Harrison Jr.": {
-"rec": 3,
-"rec_yds": 39
+"rec": 4,
+"rec_yds": 48
 },
 "Nico Collins": {
-"rec": 1,
-"rec_yds": 10
+"rec": 3,
+"rec_yds": 15
 },
 "Jaylen Warren": {
 "rush_att": 5,
