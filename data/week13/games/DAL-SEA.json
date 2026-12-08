@@ -1,15 +1,15 @@
 {
 "status": "live",
-"clock": "Q4 6:55",
+"clock": "Q4 2:38",
 "score": {
-"SEA": 33,
+"SEA": 36,
 "DAL": 10
 },
 "players": {
 "Dak Prescott": {
-"pass_cmp": 15,
-"pass_yds": 182,
-"int": 1,
+"pass_cmp": 16,
+"pass_yds": 193,
+"int": 2,
 "rush_att": 4,
 "rush_yds": 21,
 "fl": 1,
@@ -74,7 +74,8 @@
 "Jason Myers": {
 "fg_made_dist": [
 19,
-36
+36,
+42
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
@@ -91,7 +92,7 @@
 },
 "SEA": {
 "sacks": 2,
-"int": 1,
+"int": 2,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
