@@ -1,28 +1,31 @@
 {
 "status": "live",
-"clock": "Q3 9:41",
+"clock": "Q4 13:25",
 "score": {
 "SEA": 30,
 "DAL": 10
 },
 "players": {
 "Dak Prescott": {
-"pass_cmp": 6,
-"pass_yds": 104,
-"rush_att": 1,
-"rush_yds": 5,
+"pass_cmp": 13,
+"pass_yds": 171,
+"int": 1,
+"rush_att": 4,
+"rush_yds": 21,
 "fl": 1,
 "pass_td_lengths": [
 67
 ]
 },
 "Javonte Williams": {
-"rush_att": 8,
-"rush_yds": 28
+"rush_att": 13,
+"rush_yds": 24,
+"rec": 1,
+"rec_yds": 3
 },
 "George Pickens": {
-"rec": 1,
-"rec_yds": 6
+"rec": 3,
+"rec_yds": 23
 },
 "Sam Darnold": {
 "pass_cmp": 10,
@@ -86,8 +89,8 @@
 "def_st_td_lengths": []
 },
 "SEA": {
-"sacks": 1,
-"int": 0,
+"sacks": 2,
+"int": 1,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
