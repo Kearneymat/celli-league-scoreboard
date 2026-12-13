@@ -1,20 +1,23 @@
 {
 "status": "live",
-"clock": "Q2 2:36",
+"clock": "Q2 0:19",
 "score": {
 "CLE": 17,
-"ATL": 0
+"ATL": 6
 },
 "players": {
 "Bijan Robinson": {
-"rush_att": 3,
-"rush_yds": 7,
+"rush_att": 4,
+"rush_yds": 15,
 "rec": 1,
 "rec_yds": 9
 },
 "Drake London": {
-"rec": 1,
-"rec_yds": 18
+"rec": 4,
+"rec_yds": 55,
+"rec_td_lengths": [
+16
+]
 },
 "Shedeur Sanders": {
 "pass_cmp": 21,

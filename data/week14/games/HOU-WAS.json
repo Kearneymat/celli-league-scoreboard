@@ -1,23 +1,23 @@
 {
 "status": "live",
-"clock": "Q2 1:03",
+"clock": "Halftime",
 "score": {
 "WAS": 6,
-"HOU": 10
+"HOU": 13
 },
 "players": {
 "C.J. Stroud": {
-"pass_cmp": 14,
-"pass_yds": 112,
+"pass_cmp": 16,
+"pass_yds": 132,
 "pass_td_lengths": [
 6
 ]
 },
 "Woody Marks": {
-"rush_att": 6,
-"rush_yds": 12,
-"rec": 1,
-"rec_yds": 1
+"rush_att": 7,
+"rush_yds": 16,
+"rec": 2,
+"rec_yds": 11
 },
 "Nico Collins": {
 "rec": 6,
@@ -35,7 +35,8 @@
 "kickers": {
 "Ka'imi Fairbairn": {
 "fg_made_dist": [
-55
+55,
+37
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
@@ -60,7 +61,7 @@
 "def_st_td_lengths": []
 },
 "WAS": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
