@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 11:14",
+"clock": "Q3 3:53",
 "score": {
-"LV": 9,
+"LV": 12,
 "LAC": 21
 },
 "players": {
 "Justin Herbert": {
-"pass_cmp": 11,
-"pass_yds": 209,
+"pass_cmp": 12,
+"pass_yds": 214,
 "int": 1,
 "rush_att": 4,
 "rush_yds": 39,
@@ -27,8 +27,8 @@
 "rec_yds": 7
 },
 "Ladd McConkey": {
-"rec": 2,
-"rec_yds": 25,
+"rec": 3,
+"rec_yds": 30,
 "rec_td_lengths": [
 19
 ]
@@ -38,18 +38,18 @@
 "rec_yds": 24
 },
 "Fernando Mendoza": {
-"pass_cmp": 11,
-"pass_yds": 113,
+"pass_cmp": 15,
+"pass_yds": 159,
 "rush_att": 2,
 "rush_yds": 19
 },
 "Ashton Jeanty": {
 "pass_cmp": 1,
 "pass_yds": 5,
-"rush_att": 14,
-"rush_yds": 51,
-"rec": 3,
-"rec_yds": 25
+"rush_att": 15,
+"rush_yds": 46,
+"rec": 4,
+"rec_yds": 29
 },
 "Brock Bowers": {
 "rec": 3,
@@ -67,7 +67,8 @@
 "fg_made_dist": [
 38,
 37,
-34
+34,
+54
 ],
 "fg_missed_dist": [],
 "xp_made": 0,
@@ -76,14 +77,14 @@
 },
 "defenses": {
 "LAC": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "LV": {
-"sacks": 0,
+"sacks": 1,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,
