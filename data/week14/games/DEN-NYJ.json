@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q2 1:25",
+"clock": "Halftime",
 "score": {
 "NYJ": 9,
 "DEN": 10
@@ -8,7 +8,7 @@
 "players": {
 "Bo Nix": {
 "pass_cmp": 10,
-"pass_yds": 122,
+"pass_yds": 121,
 "rush_att": 2,
 "rush_yds": 6,
 "pass_td_lengths": [
@@ -17,7 +17,7 @@
 },
 "Jonah Coleman": {
 "rush_att": 8,
-"rush_yds": 23,
+"rush_yds": 24,
 "rec": 1
 },
 "Jaylen Waddle": {
@@ -47,7 +47,9 @@
 36,
 55
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+48
+],
 "xp_made": 0,
 "xp_missed": 0
 }

@@ -1,20 +1,20 @@
 {
 "status": "live",
-"clock": "Q2 0:24",
+"clock": "Halftime",
 "score": {
 "PHI": 0,
 "IND": 17
 },
 "players": {
 "Jonathan Taylor": {
-"rush_att": 13,
-"rush_yds": 32,
+"rush_att": 15,
+"rush_yds": 42,
 "rec": 2,
 "rec_yds": 10
 },
 "Tyler Warren": {
 "rec": 2,
-"rec_yds": 24
+"rec_yds": 22
 },
 "Joe Milton": {
 "pass_cmp": 4,
@@ -34,7 +34,9 @@
 "fg_made_dist": [
 36
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+61
+],
 "xp_made": 2,
 "xp_missed": 0
 }
