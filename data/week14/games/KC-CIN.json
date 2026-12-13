@@ -1,27 +1,33 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 10:33",
 "score": {
 "CIN": 13,
-"KC": 6
+"KC": 13
 },
 "players": {
 "Patrick Mahomes": {
-"pass_cmp": 8,
-"pass_yds": 60,
+"pass_cmp": 12,
+"pass_yds": 125,
 "int": 1,
 "rush_att": 1,
-"rush_yds": 8
+"rush_yds": 8,
+"pass_td_lengths": [
+21
+]
 },
 "Kenneth Walker": {
-"rush_att": 11,
-"rush_yds": 48,
+"rush_att": 14,
+"rush_yds": 55,
 "rec": 3,
 "rec_yds": 16
 },
 "Travis Kelce": {
-"rec": 3,
-"rec_yds": 34
+"rec": 5,
+"rec_yds": 77,
+"rec_td_lengths": [
+21
+]
 },
 "Josh Downs": {},
 "Ja'Marr Chase": {
@@ -44,7 +50,7 @@
 32
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
@@ -57,7 +63,7 @@
 "def_st_td_lengths": []
 },
 "CIN": {
-"sacks": 0,
+"sacks": 1,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,
