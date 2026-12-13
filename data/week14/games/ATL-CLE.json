@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q1 8:32",
+"clock": "Q1 2:33",
 "score": {
 "CLE": 7,
 "ATL": 0
@@ -8,18 +8,20 @@
 "players": {
 "Bijan Robinson": {
 "rush_att": 2,
-"rush_yds": 1
+"rush_yds": 1,
+"rec": 1,
+"rec_yds": 9
 },
 "Drake London": {},
 "Shedeur Sanders": {
-"pass_cmp": 5,
-"pass_yds": 45
+"pass_cmp": 9,
+"pass_yds": 65
 },
 "Dylan Sampson": {
-"rush_att": 2,
-"rush_yds": 5,
-"rec": 2,
-"rec_yds": 17
+"rush_att": 3,
+"rush_yds": 11,
+"rec": 4,
+"rec_yds": 28
 },
 "Harold Fannin": {
 "rec": 1,
