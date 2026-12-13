@@ -134,3 +134,17 @@ PL.update({'elliot': ('Jake Elliott', 'PHI'), 'mayfield': ('Baker Mayfield', 'TB
  'mfields': ('Malachi Fields', 'NYG'), 'mumphield': ('Konata Mumpfield', 'LAR'), 'cousins': ('Kirk Cousins', 'MIN'), 'kcousins': ('Kirk Cousins', 'MIN'),
  'moody': ('Jake Moody', 'ATL'), 'K:tucker': ('Justin Tucker', 'KC'), 'WR:myers': ('Jakobi Meyers', 'JAX')})
 PL.update({'': ('(no pick)', '')})
+
+# Week 14 shorthands
+PL.update({
+ 'mendoza': ('Fernando Mendoza', 'LV'), 'ssanders': ('Shedeur Sanders', 'CLE'), 'stoud': ('C.J. Stroud', 'HOU'),
+ 'bucky': ('Bucky Irving', 'TB'), 'dobbinsjags': ('J.K. Dobbins', 'JAX'), 'kswalker': ('Kenneth Walker', 'KC'),
+ 'monangai': ('Kyle Monangai', 'CHI'), 'monagani': ('Kyle Monangai', 'CHI'), 'monagnai': ('Kyle Monangai', 'CHI'), 'monagnia': ('Kyle Monangai', 'CHI'),
+ 'monangia': ('Kyle Monangai', 'CHI'), 'mongania': ('Kyle Monangai', 'CHI'), 'monganiani': ('Kyle Monangai', 'CHI'), 'monongai': ('Kyle Monangai', 'CHI'),
+ 'sampson': ('Dylan Sampson', 'CLE'), 'tettienne': ('Travis Etienne', 'NO'), 'vaki': ('Sione Vaki', 'DET'),
+ 'kinaid': ('Dalton Kincaid', 'BUF'), 'njoku': ('David Njoku', 'LAC'),
+ 'addison': ('Jordan Addison', 'MIN'), 'odune': ('Rome Odunze', 'CHI'), 'pbryant': ('Pat Bryant', 'DEN'), 'zflowers': ('Zay Flowers', 'BAL'),
+ 'jtucker': ('Justin Tucker', 'KC'), 'litle': ('Cam Little', 'JAX'),
+ 'downs': ('Josh Downs', 'KC'), 'kallen': ('Keenan Allen', 'SF'),
+})
+DF.update({'beras': 'CHI'})
