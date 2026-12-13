@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Halftime",
 "score": {
-"SF": 14,
+"SF": 17,
 "LAR": 6
 },
 "players": {
@@ -17,8 +17,8 @@
 "rec_yds": 9
 },
 "Brock Purdy": {
-"pass_cmp": 9,
-"pass_yds": 121,
+"pass_cmp": 12,
+"pass_yds": 156,
 "rush_att": 4,
 "rush_yds": 21,
 "pass_td_lengths": [
@@ -29,12 +29,16 @@
 "Christian McCaffrey": {
 "rush_att": 8,
 "rush_yds": 41,
-"rec": 1,
-"rec_yds": 6
+"rec": 2,
+"rec_yds": 7
 },
 "Keenan Allen": {
 "rec": 2,
 "rec_yds": 25
+},
+"Mike Evans": {
+"rec": 1,
+"rec_yds": 18
 },
 "George Kittle": {
 "rec": 1,
@@ -42,8 +46,7 @@
 "rec_td_lengths": [
 13
 ]
-},
-"Mike Evans": {}
+}
 },
 "kickers": {
 "Brandon McManus": {
@@ -56,7 +59,9 @@
 "xp_missed": 0
 },
 "Eddy Pineiro": {
-"fg_made_dist": [],
+"fg_made_dist": [
+51
+],
 "fg_missed_dist": [],
 "xp_made": 2,
 "xp_missed": 0
