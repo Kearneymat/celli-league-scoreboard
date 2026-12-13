@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q4 12:56",
+"clock": "Q4 9:36",
 "score": {
-"SF": 24,
+"SF": 27,
 "LAR": 9
 },
 "players": {
@@ -19,16 +19,16 @@
 "Brock Purdy": {
 "pass_cmp": 19,
 "pass_yds": 211,
-"rush_att": 5,
-"rush_yds": 24,
+"rush_att": 6,
+"rush_yds": 27,
 "pass_td_lengths": [
 13,
 5
 ]
 },
 "Christian McCaffrey": {
-"rush_att": 12,
-"rush_yds": 57,
+"rush_att": 13,
+"rush_yds": 66,
 "rec": 3,
 "rec_yds": 37
 },
@@ -61,7 +61,8 @@
 },
 "Eddy Pineiro": {
 "fg_made_dist": [
-51
+51,
+42
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
@@ -70,7 +71,7 @@
 },
 "defenses": {
 "LAR": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
@@ -78,7 +79,7 @@
 },
 "SF": {
 "sacks": 3,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []

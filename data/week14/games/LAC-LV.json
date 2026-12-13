@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q4 5:47",
+"clock": "Q4 4:43",
 "score": {
 "LV": 12,
-"LAC": 27
+"LAC": 34
 },
 "players": {
 "Justin Herbert": {
@@ -22,10 +22,13 @@
 ]
 },
 "Omarion Hampton": {
-"rush_att": 15,
-"rush_yds": 48,
+"rush_att": 16,
+"rush_yds": 52,
 "rec": 1,
-"rec_yds": 7
+"rec_yds": 7,
+"rush_td_lengths": [
+4
+]
 },
 "Ladd McConkey": {
 "rec": 6,
@@ -47,8 +50,8 @@
 "Ashton Jeanty": {
 "pass_cmp": 1,
 "pass_yds": 5,
-"rush_att": 15,
-"rush_yds": 46,
+"rush_att": 16,
+"rush_yds": 54,
 "rec": 4,
 "rec_yds": 29
 },
@@ -61,7 +64,7 @@
 "Cameron Dicker": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 3,
+"xp_made": 4,
 "xp_missed": 0
 },
 "Matt Gay": {
