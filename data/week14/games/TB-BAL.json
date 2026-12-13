@@ -1,9 +1,9 @@
 {
-"status": "live",
-"clock": "Q4 1:39",
+"status": "final",
+"clock": "Final",
 "score": {
 "BAL": 32,
-"TB": 27
+"TB": 33
 },
 "players": {
 "Bucky Irving": {
@@ -13,8 +13,11 @@
 "rec_yds": 10
 },
 "Cade Otton": {
-"rec": 7,
-"rec_yds": 45
+"rec": 9,
+"rec_yds": 65,
+"rec_td_lengths": [
+10
+]
 },
 "Zay Flowers": {
 "rush_att": 1,

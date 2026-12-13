@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 220,
+"total": 226,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -79,8 +79,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -110,8 +109,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -202,7 +200,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -239,17 +237,22 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -261,12 +264,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -295,7 +297,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 133,
+"total": 138,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -367,7 +369,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -414,8 +416,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -434,7 +435,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -484,7 +485,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -505,7 +506,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -517,19 +518,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Ian",
 "champ": false,
-"total": 228,
+"total": 233,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -612,8 +612,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -643,8 +642,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -770,14 +768,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -789,12 +787,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -811,7 +808,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 246,
+"total": 251,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -902,8 +899,7 @@
 6
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -933,8 +929,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1002,7 +997,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -1047,8 +1042,7 @@
 -9
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -1086,7 +1080,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -1098,19 +1092,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 231,
+"total": 243,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -1165,8 +1158,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1196,8 +1188,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1247,10 +1238,15 @@
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD catch",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -1361,14 +1357,13 @@
 -9
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -1380,12 +1375,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -1402,7 +1396,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 300,
+"total": 296,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -1491,8 +1485,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1514,8 +1507,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1645,24 +1637,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -1674,26 +1671,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -1701,7 +1701,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 336,
+"total": 331,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -1790,8 +1790,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1843,8 +1842,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1975,14 +1973,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -1994,26 +1992,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -2021,7 +2022,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 277,
+"total": 289,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -2090,8 +2091,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2121,8 +2121,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2174,10 +2173,15 @@
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD catch",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -2196,8 +2200,7 @@
 8
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -2206,7 +2209,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -2277,8 +2280,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2298,7 +2300,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -2310,19 +2312,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 201,
+"total": 214,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -2351,17 +2352,21 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Justin Herbert",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD pass",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -2392,8 +2397,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2546,24 +2550,28 @@
 -9
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -2575,12 +2583,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2609,7 +2616,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 224,
+"total": 229,
 "comm": null,
 "prev": 3831,
 "alive": true,
@@ -2682,8 +2689,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2705,8 +2711,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2850,7 +2855,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -2862,12 +2867,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2896,7 +2900,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 205,
+"total": 217,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -3009,17 +3013,21 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD catch",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -3034,8 +3042,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3137,14 +3144,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -3156,12 +3163,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3178,7 +3184,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 278,
+"total": 290,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -3217,16 +3223,16 @@
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 21,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"24 completions",
+9
 ],
 [
-"266 pass yds",
-11
+"314 pass yds",
+16
 ],
 [
 "20-yd TD pass",
@@ -3237,8 +3243,7 @@
 -5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3260,8 +3265,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3291,8 +3295,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3420,8 +3423,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -3449,7 +3451,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -3461,12 +3463,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3495,7 +3496,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 190,
+"total": 200,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -3558,8 +3559,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3581,8 +3581,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3647,27 +3646,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Cade Otton",
 "team": "TB",
-"pts": 20,
+"pts": 35,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"9 catches",
+17
 ],
 [
-"45 rec yds",
+"65 rec yds",
+11
+],
+[
+"10-yd TD catch",
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -3709,7 +3711,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -3721,26 +3723,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -3748,7 +3753,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 242,
+"total": 247,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -3847,8 +3852,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4001,7 +4005,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -4013,19 +4017,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 233,
+"total": 238,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -4090,8 +4093,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4131,8 +4133,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4240,7 +4241,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -4277,7 +4278,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -4289,12 +4290,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -4311,7 +4311,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 321,
+"total": 326,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -4418,8 +4418,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4441,8 +4440,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4518,7 +4516,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -4609,7 +4607,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -4621,19 +4619,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 225,
+"total": 231,
 "comm": null,
 "prev": 3727,
 "alive": true,
@@ -4667,7 +4664,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -4690,8 +4687,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4721,8 +4717,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4803,7 +4798,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -4844,14 +4839,13 @@
 -9
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 33,
+"pts": 34,
 "comm": null,
 "bd": [
 [
@@ -4877,16 +4871,19 @@
 [
 "missed 48-yd FG",
 -3
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -4898,12 +4895,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -4932,7 +4928,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 224,
+"total": 229,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -4997,8 +4993,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5038,8 +5033,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5137,7 +5131,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -5156,8 +5150,7 @@
 -9
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -5193,7 +5186,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -5205,12 +5198,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -5227,7 +5219,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 195,
+"total": 190,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -5314,8 +5306,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5400,8 +5391,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5455,22 +5445,26 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -5482,19 +5476,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Paradis",
 "champ": false,
-"total": 186,
+"total": 191,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -5583,8 +5576,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5608,8 +5600,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5664,8 +5655,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5674,7 +5664,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -5741,7 +5731,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -5753,19 +5743,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 196,
+"total": 221,
 "comm": null,
 "prev": 3732,
 "alive": true,
@@ -5794,8 +5783,7 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -5853,8 +5841,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5868,8 +5855,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5892,8 +5878,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5953,20 +5938,23 @@
 "pos": "TE",
 "name": "Cade Otton",
 "team": "TB",
-"pts": 20,
+"pts": 35,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"9 catches",
+17
 ],
 [
-"45 rec yds",
+"65 rec yds",
+11
+],
+[
+"10-yd TD catch",
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -6003,11 +5991,11 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 2,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"15 pts allowed",
+"22 pts allowed",
 0
 ],
 [
@@ -6015,18 +6003,17 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -6038,19 +6025,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 230,
+"total": 242,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -6157,8 +6143,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6172,8 +6157,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6233,10 +6217,15 @@
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD catch",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -6246,7 +6235,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -6312,7 +6301,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -6324,19 +6313,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Dogga",
 "champ": false,
-"total": 243,
+"total": 238,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -6401,8 +6389,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6432,8 +6419,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6511,8 +6497,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6553,7 +6538,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -6584,14 +6569,13 @@
 -9
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -6603,26 +6587,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -6667,8 +6654,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6690,8 +6676,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6761,8 +6746,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6845,7 +6829,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 308,
+"total": 320,
 "comm": null,
 "prev": 3838,
 "alive": true,
@@ -6934,8 +6918,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6957,8 +6940,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7000,10 +6982,15 @@
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD catch",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -7156,7 +7143,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -7168,19 +7155,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 210,
+"total": 222,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -7249,8 +7235,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7264,8 +7249,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7342,10 +7326,15 @@
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"19-yd TD catch",
+7
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -7424,7 +7413,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -7436,12 +7425,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -7458,7 +7446,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 198,
+"total": 193,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -7500,7 +7488,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -7549,8 +7537,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7572,8 +7559,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7629,7 +7615,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -7671,14 +7657,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -7690,26 +7676,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -7717,7 +7706,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 125,
+"total": 131,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -7729,7 +7718,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -7770,8 +7759,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7822,8 +7810,7 @@
 9
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7882,17 +7869,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -7919,7 +7911,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -7931,19 +7923,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Pacman",
 "champ": false,
-"total": 213,
+"total": 218,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -8016,8 +8007,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8049,8 +8039,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8179,7 +8168,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -8191,12 +8180,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8213,7 +8201,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 244,
+"total": 260,
 "comm": null,
 "prev": 3967,
 "alive": false,
@@ -8282,8 +8270,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8297,8 +8284,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8422,7 +8408,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -8434,12 +8420,15 @@
 6
 ],
 [
+"39-yd FG",
+6
+],
+[
 "1 XP",
 1
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8467,7 +8456,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -8479,22 +8468,21 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 2,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"15 pts allowed",
+"22 pts allowed",
 0
 ],
 [
@@ -8502,19 +8490,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tansey",
 "champ": false,
-"total": 145,
+"total": 150,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -8551,8 +8538,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -8594,8 +8580,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8669,7 +8654,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -8718,7 +8703,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -8730,12 +8715,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8764,7 +8748,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 253,
+"total": 273,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -8853,8 +8837,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8876,8 +8859,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8891,8 +8873,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8952,27 +8933,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Cade Otton",
 "team": "TB",
-"pts": 20,
+"pts": 35,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"9 catches",
+17
 ],
 [
-"45 rec yds",
+"65 rec yds",
+11
+],
+[
+"10-yd TD catch",
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9038,7 +9022,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -9050,12 +9034,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9084,7 +9067,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 239,
+"total": 244,
 "comm": null,
 "prev": 3394,
 "alive": false,
@@ -9113,8 +9096,7 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -9170,8 +9152,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9203,8 +9184,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9250,8 +9230,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9349,14 +9328,13 @@
 -9
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -9368,12 +9346,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9406,7 +9383,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 230,
+"total": 241,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -9475,8 +9452,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9498,8 +9474,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9565,8 +9540,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9632,14 +9606,13 @@
 -9
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -9651,12 +9624,15 @@
 6
 ],
 [
+"39-yd FG",
+6
+],
+[
 "1 XP",
 1
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9672,7 +9648,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -9684,19 +9660,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 241,
+"total": 246,
 "comm": null,
 "prev": 3615,
 "alive": false,
@@ -9795,8 +9770,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9805,7 +9779,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -9940,7 +9914,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -9952,12 +9926,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9974,7 +9947,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 258,
+"total": 264,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -10063,8 +10036,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10086,8 +10058,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10101,8 +10072,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10160,8 +10130,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10212,24 +10181,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -10241,12 +10215,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -10275,7 +10248,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 238,
+"total": 234,
 "comm": null,
 "prev": 3804,
 "alive": false,
@@ -10332,8 +10305,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10373,8 +10345,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10487,10 +10458,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -10515,7 +10491,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -10527,26 +10503,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -10554,7 +10533,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 233,
+"total": 229,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -10635,8 +10614,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -10676,8 +10654,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10713,8 +10690,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10754,7 +10730,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -10781,21 +10757,26 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 2,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"15 pts allowed",
+"22 pts allowed",
 0
 ],
 [
@@ -10803,26 +10784,29 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -10830,7 +10814,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 150,
+"total": 155,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -10859,8 +10843,7 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -10942,8 +10925,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11049,7 +11031,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -11061,12 +11043,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11099,7 +11080,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 181,
+"total": 186,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -11176,8 +11157,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11240,8 +11220,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11307,8 +11286,7 @@
 -9
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11326,14 +11304,13 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -11345,12 +11322,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11379,7 +11355,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 177,
+"total": 188,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -11482,8 +11458,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11559,8 +11534,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11609,7 +11583,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -11621,12 +11595,15 @@
 6
 ],
 [
+"39-yd FG",
+6
+],
+[
 "1 XP",
 1
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11654,7 +11631,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -11666,19 +11643,18 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Moser",
 "champ": false,
-"total": 100,
+"total": 110,
 "comm": null,
 "prev": 3628,
 "alive": false,
@@ -11815,8 +11791,7 @@
 9
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11874,11 +11849,11 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 2,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"15 pts allowed",
+"22 pts allowed",
 0
 ],
 [
@@ -11886,18 +11861,17 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 10,
+"pts": 15,
 "comm": null,
 "bd": [
 [
@@ -11921,19 +11895,18 @@
 12
 ],
 [
-"Trailing",
-0
+"Win",
+5
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 202,
+"total": 197,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -11962,8 +11935,7 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -11972,7 +11944,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -12033,8 +12005,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12068,8 +12039,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -12159,7 +12129,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -12171,26 +12141,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -12198,7 +12171,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 175,
+"total": 176,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -12271,8 +12244,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12286,8 +12258,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12365,8 +12336,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12400,10 +12370,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -12413,7 +12388,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -12469,7 +12444,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 170,
+"total": 175,
 "comm": null,
 "prev": 3209,
 "alive": false,
@@ -12538,8 +12513,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12553,8 +12527,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12632,8 +12605,7 @@
 9
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12687,7 +12659,7 @@
 "pos": "DEF",
 "name": "Panthers D",
 "team": "CAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -12703,12 +12675,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -12737,7 +12708,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 190,
+"total": 186,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -12766,8 +12737,7 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -12799,8 +12769,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12911,8 +12880,7 @@
 -3
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12950,10 +12918,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -12978,7 +12951,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -12990,26 +12963,29 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 20,
+"pts": 10,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
+],
+[
+"Trailing",
+0
 ]
 ],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 }
 ]
@@ -13017,7 +12993,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 145,
+"total": 150,
 "comm": null,
 "prev": 2527,
 "alive": false,
@@ -13076,8 +13052,7 @@
 -5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -13118,8 +13093,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13141,8 +13115,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13156,8 +13129,7 @@
 5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13181,8 +13153,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -13244,11 +13215,11 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 2,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"15 pts allowed",
+"22 pts allowed",
 0
 ],
 [
@@ -13256,12 +13227,11 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -13290,7 +13260,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 236,
+"total": 242,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -13368,7 +13338,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -13414,8 +13384,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13486,7 +13455,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -13515,7 +13484,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -13527,12 +13496,15 @@
 6
 ],
 [
+"39-yd FG",
+6
+],
+[
 "1 XP",
 1
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -13563,7 +13535,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 204,
+"total": 214,
 "comm": null,
 "prev": 3236,
 "alive": false,
@@ -13655,8 +13627,7 @@
 6
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13810,7 +13781,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -13822,22 +13793,21 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 2,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"15 pts allowed",
+"22 pts allowed",
 0
 ],
 [
@@ -13845,19 +13815,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DEN 21 @ NYJ 15 \u00b7 Q4 1:09",
-"on": true
+"game": "DEN 24 @ NYJ 22 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 221,
+"total": 226,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -13909,7 +13878,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -13924,8 +13893,7 @@
 7
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -13955,8 +13923,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13978,8 +13945,7 @@
 9
 ]
 ],
-"game": "NO 35 @ CAR 52 \u00b7 Q4 1:14",
-"on": true
+"game": "NO 35 @ CAR 52 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -14001,8 +13967,7 @@
 -3
 ]
 ],
-"game": "TB 27 @ BAL 32 \u00b7 Q4 1:39",
-"on": true
+"game": "TB 33 @ BAL 32 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -14078,7 +14043,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 0 @ LV 0 \u00b7 Q1 10:09",
+"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
 "on": true
 },
 {
@@ -14103,7 +14068,7 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 4,
+"pts": 9,
 "comm": null,
 "bd": [
 [
@@ -14115,12 +14080,11 @@
 4
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "CHI 29 @ MIA 23 \u00b7 Q4 0:39",
-"on": true
+"game": "CHI 29 @ MIA 23 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -14154,9 +14118,9 @@
 "live": false
 },
 {
-"t": "TB 27 @ BAL 32",
-"s": "Q4 1:39",
-"live": true
+"t": "TB 33 @ BAL 32",
+"s": "Final",
+"live": false
 },
 {
 "t": "KC 20 @ CIN 30",
@@ -14174,14 +14138,14 @@
 "live": false
 },
 {
-"t": "DEN 21 @ NYJ 15",
-"s": "Q4 1:09",
-"live": true
+"t": "DEN 24 @ NYJ 22",
+"s": "Final",
+"live": false
 },
 {
 "t": "CHI 29 @ MIA 23",
-"s": "Q4 0:39",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "IND 27 @ PHI 0",
@@ -14190,8 +14154,8 @@
 },
 {
 "t": "NO 35 @ CAR 52",
-"s": "Q4 1:14",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "TEN 24 @ DET 31",
@@ -14199,8 +14163,8 @@
 "live": false
 },
 {
-"t": "LAC 0 @ LV 0",
-"s": "Q1 10:09",
+"t": "LAC 7 @ LV 0",
+"s": "Q1 4:12",
 "live": true
 },
 {

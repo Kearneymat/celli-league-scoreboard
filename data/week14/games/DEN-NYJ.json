@@ -1,17 +1,17 @@
 {
-"status": "live",
-"clock": "Q4 1:09",
+"status": "final",
+"clock": "Final",
 "score": {
-"NYJ": 15,
-"DEN": 21
+"NYJ": 22,
+"DEN": 24
 },
 "players": {
 "Bo Nix": {
-"pass_cmp": 22,
-"pass_yds": 266,
+"pass_cmp": 24,
+"pass_yds": 314,
 "int": 1,
-"rush_att": 3,
-"rush_yds": 7,
+"rush_att": 5,
+"rush_yds": 6,
 "pass_td_lengths": [
 20
 ]
@@ -40,7 +40,8 @@
 "Wil Lutz": {
 "fg_made_dist": [
 36,
-38
+38,
+39
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
@@ -57,7 +58,7 @@
 "fg_missed_dist": [
 48
 ],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
