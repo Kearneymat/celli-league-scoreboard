@@ -1,8 +1,8 @@
 {
-"status": "live",
-"clock": "Q4 2:00",
+"status": "final",
+"clock": "Final",
 "score": {
-"CIN": 23,
+"CIN": 30,
 "KC": 20
 },
 "players": {
@@ -12,6 +12,7 @@
 "int": 2,
 "rush_att": 4,
 "rush_yds": 22,
+"fl": 1,
 "pass_td_lengths": [
 21,
 38
@@ -67,9 +68,9 @@
 "def_st_td_lengths": []
 },
 "CIN": {
-"sacks": 1,
+"sacks": 2,
 "int": 2,
-"fum_rec": 0,
+"fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
 }
