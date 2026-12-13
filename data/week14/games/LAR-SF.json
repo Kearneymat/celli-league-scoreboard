@@ -1,22 +1,34 @@
 {
 "status": "live",
-"clock": "Q1 5:45",
+"clock": "Q1 0:47",
 "score": {
-"SF": 0,
+"SF": 7,
 "LAR": 3
 },
 "players": {
 "Blake Corum": {
-"rush_att": 4,
-"rush_yds": 65
+"rush_att": 5,
+"rush_yds": 68,
+"rec": 1,
+"rec_yds": 18
 },
 "Brock Purdy": {
-"pass_cmp": 4,
-"pass_yds": 76
+"pass_cmp": 5,
+"pass_yds": 89,
+"pass_td_lengths": [
+13
+]
 },
 "Christian McCaffrey": {
-"rush_att": 1,
-"rush_yds": -1
+"rush_att": 2,
+"rush_yds": 3
+},
+"George Kittle": {
+"rec": 1,
+"rec_yds": 13,
+"rec_td_lengths": [
+13
+]
 },
 "Keenan Allen": {
 "rec": 1,
@@ -31,6 +43,12 @@
 ],
 "fg_missed_dist": [],
 "xp_made": 0,
+"xp_missed": 0
+},
+"Eddy Pineiro": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
 "xp_missed": 0
 }
 },
