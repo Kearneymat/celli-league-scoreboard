@@ -1,18 +1,20 @@
 {
 "status": "live",
-"clock": "Q1 3:54",
+"clock": "Q2 12:05",
 "score": {
 "BAL": 9,
-"TB": 0
+"TB": 7
 },
 "players": {
 "Bucky Irving": {
-"rush_att": 2,
-"rush_yds": 11
+"rush_att": 7,
+"rush_yds": 29,
+"rec": 2,
+"rec_yds": 9
 },
 "Cade Otton": {
-"rec": 2,
-"rec_yds": 12
+"rec": 3,
+"rec_yds": 20
 },
 "Zay Flowers": {
 "rec": 1,
@@ -20,6 +22,12 @@
 }
 },
 "kickers": {
+"Chase McLaughlin": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+},
 "Riley Patterson": {
 "fg_made_dist": [
 23

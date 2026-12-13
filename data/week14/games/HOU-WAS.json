@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 12:50",
+"clock": "Q2 6:09",
 "score": {
 "WAS": 3,
-"HOU": 7
+"HOU": 10
 },
 "players": {
 "C.J. Stroud": {
@@ -23,6 +23,10 @@
 "rec": 4,
 "rec_yds": 64
 },
+"Stefon Diggs": {
+"rec": 1,
+"rec_yds": 24
+},
 "Chig Okonkwo": {
 "rec": 1,
 "rec_yds": 2
@@ -30,7 +34,9 @@
 },
 "kickers": {
 "Ka'imi Fairbairn": {
-"fg_made_dist": [],
+"fg_made_dist": [
+55
+],
 "fg_missed_dist": [],
 "xp_made": 1,
 "xp_missed": 0

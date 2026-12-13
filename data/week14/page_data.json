@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 50,
+"total": 82,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -31,7 +31,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -48,16 +48,6 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -66,7 +56,30 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -76,7 +89,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -96,7 +109,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -116,7 +129,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -133,15 +146,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -174,14 +191,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -189,11 +206,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -201,7 +222,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 48,
+"total": 53,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -218,7 +239,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -268,7 +289,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -288,7 +309,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -315,10 +336,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -328,7 +354,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -375,7 +401,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -383,7 +409,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 35,
+"total": 47,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -400,7 +426,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -410,7 +436,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -430,22 +456,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -465,7 +499,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -480,7 +514,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -490,7 +524,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -500,7 +534,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -510,7 +544,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -525,7 +559,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -558,7 +592,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -576,7 +610,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 42,
+"total": 54,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -593,7 +627,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -608,7 +642,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -618,7 +652,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -628,22 +662,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -658,7 +700,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -678,7 +720,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -688,7 +730,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -708,7 +750,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -727,7 +769,7 @@
 -9
 ]
 ],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -746,7 +788,7 @@
 1
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -779,7 +821,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -787,7 +829,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 30,
+"total": 66,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -826,16 +868,6 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -844,7 +876,30 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -854,7 +909,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -864,7 +919,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -889,17 +944,22 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -909,13 +969,32 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
+"pts": 13,
+"comm": null,
+"bd": [
+[
+"55-yd FG",
+12
+],
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"on": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
 "pts": 1,
 "comm": null,
 "bd": [
@@ -924,17 +1003,7 @@
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
-"on": true
-},
-{
-"pos": "K",
-"name": "Chase McLaughlin",
-"team": "TB",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -957,7 +1026,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -975,7 +1044,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 50,
+"total": 73,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -992,7 +1061,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1007,13 +1076,36 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -1022,17 +1114,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1066,7 +1148,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1076,7 +1158,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -1086,17 +1168,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -1106,7 +1193,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -1149,7 +1236,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1167,7 +1254,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 45,
+"total": 63,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -1184,7 +1271,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1194,22 +1281,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -1219,17 +1314,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1253,7 +1353,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1263,7 +1363,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1283,7 +1383,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1293,7 +1393,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -1308,7 +1408,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1341,7 +1441,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1359,7 +1459,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 87,
+"total": 123,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -1390,23 +1490,13 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -1415,7 +1505,30 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -1449,7 +1562,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1474,7 +1587,7 @@
 8
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -1491,40 +1604,49 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -1561,7 +1683,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -1569,7 +1691,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 62,
+"total": 72,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -1586,7 +1708,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1603,15 +1725,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -1621,7 +1751,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -1631,7 +1761,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -1651,7 +1781,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1661,7 +1791,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1688,17 +1818,22 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 10,
+"pts": 1,
 "comm": null,
 "bd": [
 [
@@ -1708,9 +1843,13 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1743,14 +1882,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -1758,11 +1897,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -1770,7 +1913,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 56,
+"total": 81,
 "comm": null,
 "prev": 3831,
 "alive": true,
@@ -1787,7 +1930,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1804,6 +1947,29 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -1812,17 +1978,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -1832,7 +1988,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -1862,7 +2018,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1879,10 +2035,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -1892,7 +2053,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -1921,7 +2082,7 @@
 1
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -1944,14 +2105,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -1959,11 +2120,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -1971,7 +2136,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 36,
+"total": 60,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -1988,7 +2153,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -2003,7 +2168,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2023,22 +2188,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -2058,7 +2231,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -2068,7 +2241,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -2078,7 +2251,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2088,7 +2261,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -2098,22 +2271,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -2146,7 +2323,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -2164,7 +2341,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 83,
+"total": 109,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -2181,7 +2358,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2196,23 +2373,13 @@
 8
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -2221,7 +2388,30 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -2255,7 +2445,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2265,7 +2455,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2282,10 +2472,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -2302,15 +2497,15 @@
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -2325,7 +2520,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -2348,14 +2543,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -2363,11 +2558,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -2375,7 +2574,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 72,
+"total": 83,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -2402,7 +2601,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -2422,17 +2621,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -2456,7 +2660,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2493,10 +2697,15 @@
 "pos": "TE",
 "name": "Cade Otton",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -2529,7 +2738,7 @@
 1
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -2552,7 +2761,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -2570,7 +2779,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 78,
+"total": 90,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -2587,7 +2796,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2597,7 +2806,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2614,15 +2823,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -2666,7 +2883,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2676,7 +2893,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -2705,7 +2922,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2720,7 +2937,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -2757,7 +2974,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -2765,7 +2982,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 48,
+"total": 66,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -2792,17 +3009,22 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -2819,15 +3041,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -2837,7 +3067,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2857,7 +3087,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -2867,7 +3097,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2891,7 +3121,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -2916,7 +3146,7 @@
 3
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -2939,7 +3169,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -2957,7 +3187,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 66,
+"total": 84,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -2974,7 +3204,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2984,7 +3214,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -2994,13 +3224,36 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -3009,17 +3262,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3044,7 +3287,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3054,7 +3297,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3064,7 +3307,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3084,7 +3327,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3099,7 +3342,7 @@
 6
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3114,7 +3357,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3151,7 +3394,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -3159,7 +3402,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 52,
+"total": 84,
 "comm": null,
 "prev": 3727,
 "alive": true,
@@ -3171,7 +3414,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -3188,16 +3431,6 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -3206,7 +3439,30 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -3226,7 +3482,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3236,7 +3492,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3246,7 +3502,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3256,7 +3512,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3273,35 +3529,49 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 9,
+"pts": 15,
 "comm": null,
 "bd": [
 [
 "46-yd FG",
 9
+],
+[
+"36-yd FG",
+6
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -3324,14 +3594,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -3339,11 +3609,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -3351,7 +3625,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 40,
+"total": 59,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -3368,7 +3642,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3385,10 +3659,15 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3405,15 +3684,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -3423,7 +3710,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3448,7 +3735,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3458,7 +3745,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3468,7 +3755,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3485,10 +3772,15 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -3503,7 +3795,7 @@
 6
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3526,7 +3818,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3544,7 +3836,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 23,
+"total": 35,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -3556,7 +3848,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3566,7 +3858,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3576,22 +3868,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -3601,7 +3901,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3611,7 +3911,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3621,7 +3921,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3631,7 +3931,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3641,7 +3941,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3661,7 +3961,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3714,7 +4014,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -3722,7 +4022,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 29,
+"total": 41,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -3739,7 +4039,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -3749,22 +4049,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -3784,7 +4092,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -3794,7 +4102,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3814,7 +4122,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3824,7 +4132,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3844,7 +4152,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -3854,7 +4162,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -3897,7 +4205,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -3905,7 +4213,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 58,
+"total": 80,
 "comm": null,
 "prev": 3732,
 "alive": true,
@@ -3922,7 +4230,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3942,22 +4250,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -3967,7 +4283,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -3977,7 +4293,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -3987,7 +4303,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -3997,7 +4313,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4014,20 +4330,30 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Cade Otton",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -4037,7 +4363,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -4052,7 +4378,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -4063,7 +4389,7 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
 ],
 [
@@ -4075,7 +4401,7 @@
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -4098,7 +4424,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -4106,7 +4432,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 30,
+"total": 54,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -4123,7 +4449,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4133,7 +4459,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4143,22 +4469,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -4168,7 +4502,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -4178,7 +4512,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4198,7 +4532,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4244,15 +4578,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -4285,7 +4623,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -4293,7 +4631,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 39,
+"total": 53,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -4310,7 +4648,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4327,16 +4665,6 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -4345,7 +4673,30 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -4375,7 +4726,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4385,7 +4736,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4395,17 +4746,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -4432,7 +4788,7 @@
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 10,
+"pts": 1,
 "comm": null,
 "bd": [
 [
@@ -4442,9 +4798,13 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -4467,7 +4827,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -4485,7 +4845,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 21,
+"total": 27,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -4517,17 +4877,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -4572,7 +4937,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4582,7 +4947,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -4602,7 +4967,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4627,7 +4992,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4659,7 +5024,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 56,
+"total": 93,
 "comm": null,
 "prev": 3838,
 "alive": true,
@@ -4671,7 +5036,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -4686,13 +5051,36 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -4701,17 +5089,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -4721,7 +5099,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -4755,7 +5133,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4765,7 +5143,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -4775,32 +5153,41 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -4817,7 +5204,7 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -4825,11 +5212,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -4852,7 +5243,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -4860,7 +5251,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 40,
+"total": 64,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -4882,22 +5273,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -4907,7 +5306,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -4917,7 +5316,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4937,7 +5336,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -4947,7 +5346,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -4981,7 +5380,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -4998,15 +5397,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -5029,7 +5432,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5047,7 +5450,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 29,
+"total": 52,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -5064,7 +5467,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5084,13 +5487,36 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -5099,17 +5525,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5119,7 +5535,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -5149,7 +5565,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -5166,10 +5582,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -5212,7 +5633,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5230,7 +5651,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 38,
+"total": 50,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -5259,15 +5680,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -5287,7 +5716,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5311,7 +5740,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -5331,7 +5760,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5341,7 +5770,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -5404,7 +5833,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -5412,7 +5841,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 30,
+"total": 53,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -5439,22 +5868,30 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -5471,10 +5908,15 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5484,7 +5926,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -5504,7 +5946,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5514,7 +5956,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5531,10 +5973,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -5559,7 +6006,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5582,7 +6029,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5600,7 +6047,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 65,
+"total": 77,
 "comm": null,
 "prev": 3967,
 "alive": true,
@@ -5622,22 +6069,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -5647,7 +6102,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -5657,7 +6112,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5691,7 +6146,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -5721,7 +6176,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -5736,7 +6191,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -5751,7 +6206,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -5774,7 +6229,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5785,7 +6240,7 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
 ],
 [
@@ -5797,7 +6252,7 @@
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 }
 ]
@@ -5805,7 +6260,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 62,
+"total": 70,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -5822,7 +6277,7 @@
 7
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -5849,10 +6304,15 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -5867,7 +6327,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -5892,7 +6352,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -5912,7 +6372,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -5961,7 +6421,7 @@
 1
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -5984,14 +6444,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -5999,11 +6459,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -6011,7 +6475,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 53,
+"total": 90,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -6023,7 +6487,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6038,13 +6502,36 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -6053,17 +6540,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6073,7 +6550,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -6103,7 +6580,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -6113,7 +6590,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6130,25 +6607,34 @@
 "pos": "TE",
 "name": "Cade Otton",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -6163,7 +6649,7 @@
 3
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -6186,14 +6672,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -6201,11 +6687,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -6213,7 +6703,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 83,
+"total": 94,
 "comm": null,
 "prev": 3394,
 "alive": false,
@@ -6230,7 +6720,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6245,22 +6735,30 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -6277,10 +6775,15 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6304,7 +6807,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -6314,7 +6817,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6324,7 +6827,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6334,7 +6837,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6344,7 +6847,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -6359,14 +6862,14 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 10,
+"pts": 1,
 "comm": null,
 "bd": [
 [
@@ -6376,9 +6879,13 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6401,14 +6908,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 19,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -6420,11 +6927,15 @@
 4
 ],
 [
+"1 fum rec",
+2
+],
+[
 "Trailing",
 0
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 }
 ]
@@ -6432,7 +6943,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 34,
+"total": 43,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -6454,13 +6965,36 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -6469,17 +7003,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6509,7 +7033,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6529,7 +7053,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6539,7 +7063,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -6549,14 +7073,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 10,
+"pts": 1,
 "comm": null,
 "bd": [
 [
@@ -6566,9 +7090,13 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6583,7 +7111,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -6616,7 +7144,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -6624,7 +7152,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 61,
+"total": 73,
 "comm": null,
 "prev": 3615,
 "alive": true,
@@ -6636,7 +7164,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6651,7 +7179,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6668,15 +7196,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -6720,7 +7256,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6730,7 +7266,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6754,7 +7290,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -6769,7 +7305,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6802,7 +7338,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6820,7 +7356,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 49,
+"total": 74,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -6832,7 +7368,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6847,13 +7383,36 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
 "pts": 6,
 "comm": null,
 "bd": [
@@ -6862,17 +7421,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6882,7 +7431,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -6892,7 +7441,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6902,7 +7451,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -6912,7 +7461,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -6929,10 +7478,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -6985,14 +7539,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -7000,11 +7554,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -7012,7 +7570,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 44,
+"total": 61,
 "comm": null,
 "prev": 3804,
 "alive": false,
@@ -7029,7 +7587,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7049,7 +7607,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -7066,15 +7624,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -7098,7 +7664,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7108,7 +7674,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7118,17 +7684,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -7157,7 +7728,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7180,7 +7751,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7198,7 +7769,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 29,
+"total": 47,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -7215,7 +7786,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7225,17 +7796,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7252,15 +7828,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -7270,7 +7854,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7280,7 +7864,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7290,7 +7874,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7300,7 +7884,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -7351,7 +7935,7 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
 ],
 [
@@ -7363,7 +7947,7 @@
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -7381,7 +7965,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 45,
+"total": 47,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -7398,7 +7982,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7428,7 +8012,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7438,7 +8022,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7448,7 +8032,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7458,7 +8042,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7468,7 +8052,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7478,7 +8062,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -7488,7 +8072,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7518,7 +8102,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7541,14 +8125,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 19,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -7560,11 +8144,15 @@
 4
 ],
 [
+"1 fum rec",
+2
+],
+[
 "Trailing",
 0
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 }
 ]
@@ -7572,7 +8160,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 71,
+"total": 70,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -7599,7 +8187,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7629,7 +8217,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -7639,7 +8227,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7659,7 +8247,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -7669,7 +8257,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -7690,17 +8278,22 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 10,
+"pts": 1,
 "comm": null,
 "bd": [
 [
@@ -7710,24 +8303,28 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 2,
+"pts": 3,
 "comm": null,
 "bd": [
 [
-"2 XP",
-2
+"3 XP",
+3
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -7750,14 +8347,14 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -7765,11 +8362,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -7777,7 +8378,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 39,
+"total": 45,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -7794,7 +8395,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7804,7 +8405,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7814,17 +8415,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7834,7 +8440,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7844,7 +8450,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7864,7 +8470,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -7874,7 +8480,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -7884,7 +8490,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -7919,7 +8525,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -7938,7 +8544,7 @@
 0
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -7961,7 +8567,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 }
 ]
@@ -7996,7 +8602,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8006,7 +8612,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8016,7 +8622,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8040,7 +8646,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -8064,7 +8670,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -8127,7 +8733,7 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
 ],
 [
@@ -8139,7 +8745,7 @@
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -8158,7 +8764,7 @@
 0
 ]
 ],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 }
 ]
@@ -8166,7 +8772,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 59,
+"total": 71,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -8183,7 +8789,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8203,22 +8809,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -8248,7 +8862,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8268,7 +8882,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8278,7 +8892,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -8288,7 +8902,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8335,7 +8949,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8353,7 +8967,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 51,
+"total": 67,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -8370,7 +8984,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8387,15 +9001,23 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -8405,7 +9027,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -8425,7 +9047,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8445,7 +9067,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8455,7 +9077,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8475,7 +9097,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -8502,7 +9124,7 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -8510,18 +9132,22 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 19,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -8533,11 +9159,15 @@
 4
 ],
 [
+"1 fum rec",
+2
+],
+[
 "Trailing",
 0
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 }
 ]
@@ -8545,7 +9175,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 44,
+"total": 58,
 "comm": null,
 "prev": 3209,
 "alive": false,
@@ -8572,22 +9202,30 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -8597,7 +9235,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -8617,7 +9255,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8637,7 +9275,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -8647,7 +9285,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -8667,7 +9305,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -8710,14 +9348,14 @@
 0
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 20,
+"pts": 22,
 "comm": null,
 "bd": [
 [
@@ -8725,11 +9363,15 @@
 20
 ],
 [
+"1 sacks",
+2
+],
+[
 "Leading",
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 }
 ]
@@ -8737,7 +9379,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 26,
+"total": 37,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -8754,7 +9396,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8771,10 +9413,15 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8784,7 +9431,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8794,7 +9441,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -8804,7 +9451,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8824,7 +9471,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -8834,7 +9481,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -8851,10 +9498,15 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"bd": [
+[
+"3 catches",
+5
+]
+],
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -8874,7 +9526,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8897,7 +9549,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8932,7 +9584,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -8947,7 +9599,7 @@
 9
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8957,7 +9609,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -8967,7 +9619,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -8977,7 +9629,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -8987,7 +9639,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -8997,7 +9649,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -9017,7 +9669,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -9056,7 +9708,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9077,7 +9729,7 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
 ],
 [
@@ -9089,7 +9741,7 @@
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -9112,7 +9764,7 @@
 0
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 }
 ]
@@ -9137,7 +9789,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -9152,7 +9804,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9182,7 +9834,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -9192,7 +9844,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9202,7 +9854,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -9212,7 +9864,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9227,7 +9879,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -9237,7 +9889,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9266,7 +9918,7 @@
 1
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 12:51",
+"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
 "on": true
 },
 {
@@ -9281,7 +9933,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 },
 {
@@ -9313,7 +9965,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 46,
+"total": 64,
 "comm": null,
 "prev": 3236,
 "alive": false,
@@ -9330,7 +9982,7 @@
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9350,7 +10002,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9360,17 +10012,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -9380,7 +10037,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9390,7 +10047,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9400,7 +10057,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9415,7 +10072,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9442,15 +10099,19 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 1,
+"pts": 13,
 "comm": null,
 "bd": [
+[
+"55-yd FG",
+12
+],
 [
 "1 XP",
 1
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -9483,7 +10144,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -9494,7 +10155,7 @@
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
 ],
 [
@@ -9506,7 +10167,7 @@
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 3 \u00b7 Q1 2:13",
+"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
 "on": true
 }
 ]
@@ -9514,7 +10175,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 54,
+"total": 66,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -9536,7 +10197,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9556,22 +10217,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"68 rush yds",
+6
+],
+[
+"1-yd TD run",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -9581,7 +10250,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 14 \u00b7 Q1 0:37",
+"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
 "on": true
 },
 {
@@ -9591,7 +10260,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 0 @ BAL 9 \u00b7 Q1 3:54",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
 "on": true
 },
 {
@@ -9601,7 +10270,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9616,7 +10285,7 @@
 6
 ]
 ],
-"game": "HOU 7 @ WAS 3 \u00b7 Q2 12:50",
+"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
 "on": true
 },
 {
@@ -9626,7 +10295,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 3 \u00b7 End Q1",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
 "on": true
 },
 {
@@ -9636,7 +10305,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 14:01",
+"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
 "on": true
 },
 {
@@ -9661,7 +10330,7 @@
 1
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 },
 {
@@ -9684,7 +10353,7 @@
 0
 ]
 ],
-"game": "CHI 10 @ MIA 3 \u00b7 Q1 1:37",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
 "on": true
 },
 {
@@ -9707,7 +10376,7 @@
 0
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q1 2:13",
+"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
 "on": true
 }
 ]
@@ -9720,48 +10389,48 @@
 "live": false
 },
 {
-"t": "TB 0 @ BAL 9",
-"s": "Q1 3:54",
+"t": "TB 7 @ BAL 9",
+"s": "Q2 12:05",
 "live": true
 },
 {
-"t": "KC 3 @ CIN 3",
-"s": "End Q1",
+"t": "KC 3 @ CIN 10",
+"s": "Q2 10:06",
 "live": true
 },
 {
-"t": "HOU 7 @ WAS 3",
-"s": "Q2 12:50",
+"t": "HOU 10 @ WAS 3",
+"s": "Q2 6:09",
 "live": true
 },
 {
 "t": "ATL 0 @ CLE 10",
-"s": "Q2 12:51",
+"s": "Q2 7:25",
 "live": true
 },
 {
-"t": "DEN 7 @ NYJ 3",
-"s": "Q1 2:13",
+"t": "DEN 7 @ NYJ 6",
+"s": "Q2 13:57",
 "live": true
 },
 {
-"t": "CHI 10 @ MIA 3",
-"s": "Q1 1:37",
+"t": "CHI 16 @ MIA 3",
+"s": "Q2 12:30",
 "live": true
 },
 {
 "t": "IND 3 @ PHI 0",
-"s": "Q2 14:01",
+"s": "Q2 10:15",
 "live": true
 },
 {
-"t": "NO 7 @ CAR 14",
-"s": "Q1 0:37",
+"t": "NO 7 @ CAR 21",
+"s": "Q2 13:45",
 "live": true
 },
 {
 "t": "TEN 0 @ DET 7",
-"s": "Q1 2:13",
+"s": "Q2 13:39",
 "live": true
 },
 {
