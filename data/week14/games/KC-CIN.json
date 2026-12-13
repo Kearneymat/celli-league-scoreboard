@@ -1,19 +1,20 @@
 {
 "status": "live",
-"clock": "Q3 0:25",
+"clock": "Q4 12:41",
 "score": {
 "CIN": 20,
-"KC": 13
+"KC": 20
 },
 "players": {
 "Patrick Mahomes": {
-"pass_cmp": 13,
-"pass_yds": 136,
+"pass_cmp": 14,
+"pass_yds": 174,
 "int": 1,
 "rush_att": 1,
 "rush_yds": 8,
 "pass_td_lengths": [
-21
+21,
+38
 ]
 },
 "Kenneth Walker": {
@@ -31,8 +32,8 @@
 },
 "Josh Downs": {},
 "Ja'Marr Chase": {
-"rec": 6,
-"rec_yds": 68
+"rec": 7,
+"rec_yds": 80
 },
 "Mike Gesicki": {
 "rec": 2,
@@ -50,7 +51,7 @@
 32
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },

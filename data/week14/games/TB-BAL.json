@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q3 1:46",
+"clock": "Q4 14:07",
 "score": {
-"BAL": 16,
-"TB": 20
+"BAL": 22,
+"TB": 21
 },
 "players": {
 "Bucky Irving": {
@@ -19,16 +19,19 @@
 "Zay Flowers": {
 "rush_att": 1,
 "rush_yds": 4,
-"rec": 2,
-"rec_yds": 48,
-"fl": 1
+"rec": 4,
+"rec_yds": 104,
+"fl": 1,
+"rec_td_lengths": [
+47
+]
 }
 },
 "kickers": {
 "Chase McLaughlin": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 },
 "Riley Patterson": {
@@ -42,12 +45,12 @@
 },
 "defenses": {
 "TB": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 2,
 "safeties": 0,
 "def_st_td_lengths": [
-66
+67
 ]
 },
 "BAL": {

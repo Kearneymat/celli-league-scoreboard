@@ -1,20 +1,23 @@
 {
 "status": "live",
-"clock": "Q3 5:57",
+"clock": "Q3 0:48",
 "score": {
 "CAR": 42,
-"NO": 21
+"NO": 28
 },
 "players": {
 "Travis Etienne": {
-"rush_att": 5,
-"rush_yds": 3,
+"rush_att": 7,
+"rush_yds": 9,
 "rec": 3,
 "rec_yds": 37
 },
 "Chris Olave": {
-"rec": 3,
-"rec_yds": 52
+"rec": 5,
+"rec_yds": 110,
+"rec_td_lengths": [
+33
+]
 },
 "Bryce Young": {
 "pass_cmp": 17,

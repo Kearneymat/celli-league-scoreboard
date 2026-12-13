@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 4:22",
+"clock": "Q4 15:00",
 "score": {
-"DET": 30,
+"DET": 31,
 "TEN": 10
 },
 "players": {
 "Cam Ward": {
-"pass_cmp": 19,
-"pass_yds": 119,
+"pass_cmp": 21,
+"pass_yds": 138,
 "rush_att": 4,
 "rush_yds": 24,
 "pass_td_lengths": [
@@ -16,8 +16,8 @@
 ]
 },
 "Tony Pollard": {
-"rush_att": 10,
-"rush_yds": 23,
+"rush_att": 12,
+"rush_yds": 28,
 "rec": 4,
 "rec_yds": 12
 },
@@ -29,8 +29,8 @@
 ]
 },
 "Jared Goff": {
-"pass_cmp": 18,
-"pass_yds": 226,
+"pass_cmp": 19,
+"pass_yds": 242,
 "rush_att": 2,
 "rush_yds": 2,
 "rush_td_lengths": [
@@ -48,15 +48,20 @@
 "rec_yds": 8
 },
 "Jameson Williams": {
+"rush_att": 1,
+"rush_yds": 3,
 "rec": 5,
 "rec_yds": 109,
 "rec_td_lengths": [
 8
+],
+"rush_td_lengths": [
+3
 ]
 },
 "Amon-Ra St. Brown": {
-"rec": 7,
-"rec_yds": 61,
+"rec": 8,
+"rec_yds": 77,
 "rec_td_lengths": [
 3
 ]
@@ -80,7 +85,7 @@
 58
 ],
 "fg_missed_dist": [],
-"xp_made": 3,
+"xp_made": 4,
 "xp_missed": 0
 }
 },
@@ -93,7 +98,7 @@
 "def_st_td_lengths": []
 },
 "DET": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
