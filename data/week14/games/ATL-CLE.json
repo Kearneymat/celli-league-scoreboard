@@ -1,0 +1,54 @@
+{
+"status": "live",
+"clock": "Q1 8:32",
+"score": {
+"CLE": 7,
+"ATL": 0
+},
+"players": {
+"Bijan Robinson": {
+"rush_att": 2,
+"rush_yds": 1
+},
+"Drake London": {},
+"Shedeur Sanders": {
+"pass_cmp": 5,
+"pass_yds": 45
+},
+"Dylan Sampson": {
+"rush_att": 2,
+"rush_yds": 5,
+"rec": 2,
+"rec_yds": 17
+},
+"Harold Fannin": {
+"rec": 1,
+"rec_yds": 11
+}
+},
+"kickers": {
+"Andre Szmyt": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
+"defenses": {
+"ATL": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"CLE": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

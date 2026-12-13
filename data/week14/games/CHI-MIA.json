@@ -1,0 +1,49 @@
+{
+"status": "live",
+"clock": "Q1 9:39",
+"score": {
+"MIA": 0,
+"CHI": 3
+},
+"players": {
+"Caleb Williams": {
+"pass_cmp": 2,
+"pass_yds": 24
+},
+"Kyle Monangai": {
+"rush_att": 3,
+"rush_yds": 13
+},
+"Rome Odunze": {
+"rec": 2,
+"rec_yds": 24
+}
+},
+"kickers": {
+"Cairo Santos": {
+"fg_made_dist": [
+41
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"CHI": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"MIA": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

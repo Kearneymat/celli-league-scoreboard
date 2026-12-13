@@ -1,0 +1,37 @@
+{
+"status": "live",
+"clock": "Q1 10:08",
+"score": {
+"NYJ": 0,
+"DEN": 0
+},
+"players": {
+"Bo Nix": {
+"pass_cmp": 2,
+"pass_yds": 11
+},
+"Jonah Coleman": {
+"rush_att": 4,
+"rush_yds": 8,
+"rec": 1
+}
+},
+"kickers": {},
+"defenses": {
+"DEN": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"NYJ": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

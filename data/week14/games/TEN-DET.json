@@ -1,0 +1,41 @@
+{
+"status": "live",
+"clock": "Q1 12:11",
+"score": {
+"DET": 0,
+"TEN": 0
+},
+"players": {
+"Jared Goff": {
+"pass_cmp": 2,
+"pass_yds": 19
+},
+"Sione Vaki": {
+"rush_att": 2,
+"rush_yds": 8
+},
+"Amon-Ra St. Brown": {
+"rec": 2,
+"rec_yds": 19
+},
+"Jameson Williams": {}
+},
+"kickers": {},
+"defenses": {
+"TEN": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"DET": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

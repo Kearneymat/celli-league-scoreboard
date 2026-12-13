@@ -1,0 +1,42 @@
+{
+"status": "live",
+"clock": "Q1 10:02",
+"score": {
+"PHI": 0,
+"IND": 0
+},
+"players": {
+"Jonathan Taylor": {
+"rush_att": 1,
+"rush_yds": 4
+},
+"Joe Milton": {
+"pass_cmp": 2,
+"pass_yds": 12,
+"rush_att": 1,
+"rush_yds": 3
+},
+"Saquon Barkley": {
+"rush_att": 1,
+"rush_yds": 5
+}
+},
+"kickers": {},
+"defenses": {
+"IND": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"PHI": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

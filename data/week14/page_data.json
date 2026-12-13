@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 0,
+"total": 41,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -26,8 +26,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -46,8 +46,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -56,8 +56,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -66,8 +66,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -86,8 +86,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -106,8 +106,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -123,11 +123,16 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
@@ -143,28 +148,46 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Ben",
 "champ": false,
-"total": 25,
+"total": 45,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -176,8 +199,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -226,8 +249,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -246,8 +269,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -276,8 +299,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
@@ -286,8 +309,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -317,18 +340,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Ian",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -340,8 +372,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -350,8 +382,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -370,8 +402,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -380,8 +412,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -400,8 +432,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -410,8 +442,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -420,8 +452,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -430,8 +462,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -440,8 +472,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -450,8 +482,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -467,11 +499,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -488,7 +529,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 0,
+"total": 32,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -500,18 +541,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -520,8 +566,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -530,8 +576,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "RB",
@@ -540,18 +586,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"55 rec yds",
+5
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "WR",
@@ -570,8 +621,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -580,8 +631,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -600,8 +651,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -610,18 +661,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "DEF",
@@ -637,18 +693,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 0,
+"total": 26,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -690,8 +755,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -700,8 +765,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -710,8 +775,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -720,8 +785,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -737,11 +802,16 @@
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"55 rec yds",
+5
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "TE",
@@ -750,8 +820,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -760,18 +830,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
@@ -780,18 +855,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -808,7 +892,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 15,
+"total": 41,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -820,18 +904,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -840,8 +929,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -850,8 +939,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -884,8 +973,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -894,8 +983,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -904,8 +993,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -914,8 +1003,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -924,8 +1013,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -951,11 +1040,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -972,7 +1070,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 15,
+"total": 35,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -984,8 +1082,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -994,8 +1092,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -1004,8 +1102,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -1014,8 +1112,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -1024,8 +1122,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -1048,8 +1146,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1058,8 +1156,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1078,8 +1176,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -1088,8 +1186,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -1098,8 +1196,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -1115,11 +1213,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1136,7 +1243,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 47,
+"total": 69,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -1162,8 +1269,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -1172,8 +1279,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -1182,8 +1289,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -1216,8 +1323,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1236,8 +1343,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "TE",
@@ -1256,28 +1363,38 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1297,18 +1414,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 0,
+"total": 49,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -1320,8 +1446,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "QB",
@@ -1340,8 +1466,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -1350,8 +1476,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -1360,8 +1486,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "WR",
@@ -1380,8 +1506,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1390,8 +1516,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1420,18 +1546,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "K",
@@ -1447,28 +1578,46 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Hummer",
 "champ": false,
-"total": 0,
+"total": 41,
 "comm": null,
 "prev": 3831,
 "alive": true,
@@ -1480,8 +1629,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -1500,8 +1649,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -1510,8 +1659,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -1520,8 +1669,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -1550,8 +1699,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1570,8 +1719,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -1580,8 +1729,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -1597,38 +1746,61 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Cobb",
 "champ": false,
-"total": 0,
+"total": 27,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -1637,11 +1809,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "QB",
@@ -1650,8 +1827,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -1670,8 +1847,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "RB",
@@ -1680,8 +1857,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -1700,8 +1877,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -1710,8 +1887,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -1720,8 +1897,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -1730,8 +1907,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -1740,18 +1917,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
@@ -1767,11 +1949,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1788,7 +1979,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 15,
+"total": 56,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -1800,8 +1991,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -1810,8 +2001,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "RB",
@@ -1820,8 +2011,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -1830,8 +2021,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -1864,8 +2055,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1874,8 +2065,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -1894,8 +2085,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -1911,11 +2102,16 @@
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "K",
@@ -1924,35 +2120,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 42,
+"total": 69,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -1971,11 +2185,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -1994,8 +2213,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -2004,8 +2223,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -2028,8 +2247,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2068,8 +2287,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "K",
@@ -2089,21 +2308,35 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2120,7 +2353,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 40,
+"total": 60,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -2132,8 +2365,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -2142,8 +2375,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -2162,8 +2395,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -2206,8 +2439,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2216,8 +2449,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -2245,8 +2478,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -2255,8 +2488,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2276,18 +2509,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 16,
+"total": 36,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -2309,8 +2551,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -2319,8 +2561,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -2339,8 +2581,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -2349,8 +2591,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2369,8 +2611,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -2379,8 +2621,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -2403,8 +2645,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -2423,18 +2665,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2451,7 +2702,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 25,
+"total": 45,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -2463,8 +2714,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -2473,8 +2724,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -2483,8 +2734,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -2493,8 +2744,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -2503,8 +2754,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -2523,8 +2774,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2533,8 +2784,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2543,8 +2794,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -2563,8 +2814,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -2573,8 +2824,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -2583,8 +2834,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2604,18 +2855,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 0,
+"total": 40,
 "comm": null,
 "prev": 3727,
 "alive": true,
@@ -2627,8 +2887,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "QB",
@@ -2647,8 +2907,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -2657,8 +2917,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -2677,8 +2937,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2687,8 +2947,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -2697,8 +2957,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -2707,8 +2967,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -2727,8 +2987,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
@@ -2737,8 +2997,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "K",
@@ -2747,35 +3007,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Hurls",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -2787,8 +3065,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -2807,8 +3085,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -2827,8 +3105,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -2837,8 +3115,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -2857,8 +3135,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -2867,8 +3145,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -2877,8 +3155,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -2897,8 +3175,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "K",
@@ -2907,18 +3185,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2935,7 +3222,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -2947,8 +3234,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -2957,8 +3244,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "RB",
@@ -2967,8 +3254,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "RB",
@@ -2977,8 +3264,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -2987,8 +3274,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -2997,8 +3284,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3007,8 +3294,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -3017,8 +3304,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3027,8 +3314,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -3047,8 +3334,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -3084,18 +3371,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Paradis",
 "champ": false,
-"total": 0,
+"total": 26,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -3104,11 +3400,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "QB",
@@ -3117,8 +3418,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -3127,8 +3428,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -3147,8 +3448,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "WR",
@@ -3157,8 +3458,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -3177,8 +3478,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3187,8 +3488,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -3207,8 +3508,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -3217,8 +3518,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -3244,18 +3545,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 0,
+"total": 42,
 "comm": null,
 "prev": 3732,
 "alive": true,
@@ -3267,8 +3577,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "QB",
@@ -3287,8 +3597,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -3297,8 +3607,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -3307,8 +3617,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "WR",
@@ -3317,8 +3627,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -3327,8 +3637,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -3337,8 +3647,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3357,8 +3667,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -3367,8 +3677,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "K",
@@ -3377,8 +3687,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -3387,35 +3697,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 0,
+"total": 21,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -3427,8 +3755,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -3437,8 +3765,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -3447,8 +3775,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -3457,8 +3785,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -3467,8 +3795,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "WR",
@@ -3477,8 +3805,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3497,8 +3825,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3543,11 +3871,16 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3563,18 +3896,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Dogga",
 "champ": false,
-"total": 0,
+"total": 29,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -3586,8 +3928,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -3606,8 +3948,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -3616,8 +3958,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -3646,8 +3988,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3656,8 +3998,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3666,8 +4008,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -3676,8 +4018,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -3703,21 +4045,35 @@
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3766,8 +4122,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -3776,8 +4132,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -3816,8 +4172,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3826,8 +4182,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -3846,8 +4202,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -3866,8 +4222,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3898,7 +4254,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 6,
+"total": 53,
 "comm": null,
 "prev": 3838,
 "alive": true,
@@ -3910,18 +4266,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -3930,8 +4291,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -3940,8 +4301,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -3950,8 +4311,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -3984,8 +4345,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -3994,8 +4355,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -4004,8 +4365,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -4014,18 +4375,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
@@ -4041,28 +4407,46 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 16,
+"total": 37,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -4084,8 +4468,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -4094,8 +4478,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -4104,8 +4488,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -4114,8 +4498,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -4134,8 +4518,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -4144,8 +4528,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -4178,8 +4562,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -4195,21 +4579,35 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4226,7 +4624,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -4238,8 +4636,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -4258,8 +4656,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -4268,8 +4666,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -4278,8 +4676,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -4288,8 +4686,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -4318,8 +4716,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -4338,8 +4736,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
@@ -4365,11 +4763,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4386,7 +4793,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 15,
+"total": 35,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -4418,8 +4825,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -4438,8 +4845,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -4462,8 +4869,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -4482,8 +4889,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -4492,8 +4899,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -4539,18 +4946,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Pacman",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -4572,8 +4988,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -4582,8 +4998,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -4602,8 +5018,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -4612,8 +5028,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -4632,8 +5048,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -4642,8 +5058,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -4662,8 +5078,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
@@ -4682,18 +5098,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4710,7 +5135,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 15,
+"total": 57,
 "comm": null,
 "prev": 3967,
 "alive": true,
@@ -4732,8 +5157,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -4742,8 +5167,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -4752,8 +5177,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -4762,8 +5187,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -4796,8 +5221,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -4826,8 +5251,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -4836,8 +5261,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "K",
@@ -4846,35 +5271,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 }
 ]
 },
 {
 "owner": "Tansey",
 "champ": false,
-"total": 0,
+"total": 53,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -4883,11 +5326,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"16-yd TD pass",
+7
+]
+],
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "QB",
@@ -4916,8 +5364,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -4926,8 +5374,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "WR",
@@ -4943,11 +5391,16 @@
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"55 rec yds",
+5
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "WR",
@@ -4966,8 +5419,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "TE",
@@ -5003,38 +5456,61 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 0,
+"total": 41,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -5046,8 +5522,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -5056,8 +5532,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -5066,8 +5542,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -5076,8 +5552,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -5086,8 +5562,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -5116,8 +5592,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "WR",
@@ -5126,8 +5602,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -5146,18 +5622,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
@@ -5166,35 +5647,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 15,
+"total": 72,
 "comm": null,
 "prev": 3394,
 "alive": false,
@@ -5206,18 +5705,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -5226,8 +5730,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -5246,8 +5750,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -5270,8 +5774,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -5280,8 +5784,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -5290,8 +5794,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -5300,8 +5804,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -5310,8 +5814,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -5320,45 +5824,68 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Romano",
 "champ": false,
-"total": 0,
+"total": 29,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -5380,8 +5907,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -5390,8 +5917,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -5400,8 +5927,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -5430,8 +5957,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -5450,8 +5977,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -5460,8 +5987,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -5470,18 +5997,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "K",
@@ -5490,8 +6022,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5507,18 +6039,27 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 31,
+"total": 51,
 "comm": null,
 "prev": 3615,
 "alive": true,
@@ -5530,8 +6071,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -5540,8 +6081,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -5560,8 +6101,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -5604,8 +6145,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -5614,8 +6155,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -5638,8 +6179,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -5648,8 +6189,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -5665,11 +6206,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5686,7 +6236,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 0,
+"total": 40,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -5698,8 +6248,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -5708,8 +6258,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -5718,8 +6268,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -5728,8 +6278,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -5738,8 +6288,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "WR",
@@ -5748,8 +6298,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -5758,8 +6308,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -5768,8 +6318,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -5788,8 +6338,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -5825,28 +6375,46 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Finger",
 "champ": false,
-"total": 15,
+"total": 35,
 "comm": null,
 "prev": 3804,
 "alive": false,
@@ -5858,8 +6426,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -5878,8 +6446,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -5898,8 +6466,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -5922,8 +6490,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -5932,8 +6500,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -5942,8 +6510,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -5952,8 +6520,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -5981,18 +6549,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6009,7 +6586,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 0,
+"total": 22,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -6021,8 +6598,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -6031,8 +6608,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6041,8 +6618,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -6061,8 +6638,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -6071,8 +6648,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -6081,8 +6658,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -6091,8 +6668,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -6101,8 +6678,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "TE",
@@ -6148,11 +6725,20 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6169,7 +6755,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 0,
+"total": 42,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -6181,8 +6767,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "QB",
@@ -6211,8 +6797,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6221,8 +6807,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -6231,8 +6817,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -6241,8 +6827,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -6251,8 +6837,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -6261,8 +6847,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "TE",
@@ -6271,8 +6857,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -6301,35 +6887,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 16,
+"total": 66,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -6351,8 +6955,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6381,8 +6985,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "WR",
@@ -6391,8 +6995,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -6411,8 +7015,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -6421,8 +7025,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "TE",
@@ -6445,55 +7049,83 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
 "name": "Cairo Santos",
 "team": "CHI",
-"pts": 0,
+"pts": 9,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"41-yd FG",
+9
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Shane H",
 "champ": false,
-"total": 0,
+"total": 40,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -6505,8 +7137,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -6515,8 +7147,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -6525,8 +7157,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -6535,8 +7167,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -6545,8 +7177,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -6555,8 +7187,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -6575,8 +7207,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -6585,8 +7217,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -6595,8 +7227,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -6625,35 +7257,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 }
 ]
 },
 {
 "owner": "Moser",
 "champ": false,
-"total": 0,
+"total": 42,
 "comm": null,
 "prev": 3628,
 "alive": false,
@@ -6675,8 +7325,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6685,8 +7335,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6695,8 +7345,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6719,8 +7369,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -6743,8 +7393,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -6802,28 +7452,42 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 }
 ]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 27,
+"total": 47,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -6835,8 +7499,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "QB",
@@ -6855,8 +7519,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -6865,8 +7529,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -6895,8 +7559,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -6915,8 +7579,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -6925,8 +7589,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "TE",
@@ -6935,8 +7599,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "K",
@@ -6966,11 +7630,20 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6987,7 +7660,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 0,
+"total": 42,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -6999,8 +7672,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -7019,8 +7692,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -7029,8 +7702,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -7049,8 +7722,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7069,8 +7742,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7079,8 +7752,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -7099,8 +7772,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -7126,28 +7799,46 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 }
 ]
 },
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 0,
+"total": 48,
 "comm": null,
 "prev": 3209,
 "alive": false,
@@ -7166,11 +7857,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -7179,8 +7875,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "RB",
@@ -7189,8 +7885,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -7209,8 +7905,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7229,8 +7925,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -7239,8 +7935,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "TE",
@@ -7259,8 +7955,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -7286,28 +7982,50 @@
 "pos": "DEF",
 "name": "Panthers D",
 "team": "CAR",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 INT",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 }
 ]
 },
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -7319,8 +8037,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "QB",
@@ -7339,8 +8057,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -7349,8 +8067,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -7359,8 +8077,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -7369,8 +8087,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7389,8 +8107,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -7399,8 +8117,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "TE",
@@ -7419,8 +8137,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
@@ -7439,18 +8157,27 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7467,7 +8194,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 0,
+"total": 42,
 "comm": null,
 "prev": 2527,
 "alive": false,
@@ -7479,8 +8206,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -7489,8 +8216,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "RB",
@@ -7499,8 +8226,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "RB",
@@ -7509,8 +8236,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -7519,8 +8246,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -7529,8 +8256,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -7539,8 +8266,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "WR",
@@ -7559,8 +8286,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "TE",
@@ -7593,8 +8320,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "K",
@@ -7610,28 +8337,42 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 }
 ]
 },
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 25,
+"total": 37,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -7640,11 +8381,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"6-yd TD pass",
+6
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "QB",
@@ -7653,8 +8399,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "RB",
@@ -7683,8 +8429,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "WR",
@@ -7693,8 +8439,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7703,8 +8449,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -7713,18 +8459,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"55 rec yds",
+5
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "TE",
@@ -7733,8 +8484,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -7750,11 +8501,16 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "ATL @ CLE \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "ATL 0 @ CLE 7 \u00b7 Q1 8:32",
+"on": true
 },
 {
 "pos": "K",
@@ -7763,8 +8519,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7795,7 +8551,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 0,
+"total": 43,
 "comm": null,
 "prev": 3236,
 "alive": false,
@@ -7807,8 +8563,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "QB",
@@ -7827,8 +8583,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -7837,8 +8593,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "RB",
@@ -7847,8 +8603,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "WR",
@@ -7857,8 +8613,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7867,8 +8623,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
@@ -7877,8 +8633,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "WR",
@@ -7887,8 +8643,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "TE",
@@ -7914,11 +8670,16 @@
 "pos": "K",
 "name": "Ka'imi Fairbairn",
 "team": "HOU",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "K",
@@ -7934,28 +8695,46 @@
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ NYJ \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "DEN 0 @ NYJ 0 \u00b7 Q1 10:08",
+"on": true
 }
 ]
 },
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 0,
+"total": 45,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -7977,8 +8756,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "RB",
@@ -7997,8 +8776,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "RB",
@@ -8007,8 +8786,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -8017,8 +8796,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ CAR 7 \u00b7 Q1 10:01",
+"on": true
 },
 {
 "pos": "WR",
@@ -8027,8 +8806,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB @ BAL \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TB 0 @ BAL 0 \u00b7 Q1 10:45",
+"on": true
 },
 {
 "pos": "WR",
@@ -8037,18 +8816,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "HOU @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"55 rec yds",
+5
+]
+],
+"game": "HOU 7 @ WAS 0 \u00b7 Q1 7:47",
+"on": true
 },
 {
 "pos": "TE",
@@ -8057,8 +8841,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC @ CIN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "KC 0 @ CIN 3 \u00b7 Q1 7:50",
+"on": true
 },
 {
 "pos": "TE",
@@ -8067,8 +8851,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ PHI \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ PHI 0 \u00b7 Q1 10:02",
+"on": true
 },
 {
 "pos": "K",
@@ -8087,28 +8871,42 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Bears D",
 "team": "CHI",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "CHI @ MIA \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"Leading",
+0
+]
+],
+"game": "CHI 3 @ MIA 0 \u00b7 Q1 9:39",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "TEN @ DET \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "TEN 0 @ DET 0 \u00b7 Q1 12:11",
+"on": true
 }
 ]
 }
@@ -8120,49 +8918,49 @@
 "live": false
 },
 {
-"t": "TB @ BAL",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "TB 0 @ BAL 0",
+"s": "Q1 10:45",
+"live": true
 },
 {
-"t": "KC @ CIN",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "KC 0 @ CIN 3",
+"s": "Q1 7:50",
+"live": true
 },
 {
-"t": "HOU @ WAS",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "HOU 7 @ WAS 0",
+"s": "Q1 7:47",
+"live": true
 },
 {
-"t": "ATL @ CLE",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "ATL 0 @ CLE 7",
+"s": "Q1 8:32",
+"live": true
 },
 {
-"t": "DEN @ NYJ",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "DEN 0 @ NYJ 0",
+"s": "Q1 10:08",
+"live": true
 },
 {
-"t": "CHI @ MIA",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "CHI 3 @ MIA 0",
+"s": "Q1 9:39",
+"live": true
 },
 {
-"t": "IND @ PHI",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "IND 0 @ PHI 0",
+"s": "Q1 10:02",
+"live": true
 },
 {
-"t": "NO @ CAR",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "NO 0 @ CAR 7",
+"s": "Q1 10:01",
+"live": true
 },
 {
-"t": "TEN @ DET",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "TEN 0 @ DET 0",
+"s": "Q1 12:11",
+"live": true
 },
 {
 "t": "LAC @ LV",
