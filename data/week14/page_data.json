@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 82,
+"total": 99,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -23,15 +23,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -56,7 +60,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -79,17 +83,26 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -109,7 +122,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -129,7 +142,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -158,7 +171,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -191,7 +204,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -214,7 +227,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -222,7 +235,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 53,
+"total": 70,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -231,15 +244,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -286,10 +303,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -309,7 +335,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -344,7 +370,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -354,7 +380,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -401,7 +427,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -409,7 +435,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 47,
+"total": 54,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -418,15 +444,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -436,7 +466,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -456,7 +486,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -479,7 +509,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -499,7 +529,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -514,7 +544,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -524,7 +554,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -534,7 +564,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -544,22 +574,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -592,7 +622,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -610,7 +640,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 54,
+"total": 80,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -619,15 +649,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -642,7 +676,7 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -652,7 +686,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -662,7 +696,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -685,22 +719,26 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
+"6 catches",
 6
+],
+[
+"82 rec yds",
+8
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -717,10 +755,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -730,7 +777,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -750,7 +797,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -769,14 +816,14 @@
 -9
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -784,11 +831,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -821,7 +868,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -829,7 +876,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 66,
+"total": 85,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -876,7 +923,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -899,7 +946,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -909,17 +956,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -936,15 +992,19 @@
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
+"6 catches",
 6
+],
+[
+"82 rec yds",
+8
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -959,7 +1019,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -969,7 +1029,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -988,7 +1048,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -1003,7 +1063,7 @@
 1
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -1026,7 +1086,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1044,7 +1104,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 73,
+"total": 90,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -1053,15 +1113,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1076,7 +1140,7 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -1099,7 +1163,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1114,7 +1178,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1145,10 +1209,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1158,7 +1231,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -1168,7 +1241,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1183,7 +1256,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -1193,7 +1266,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -1236,7 +1309,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1254,7 +1327,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 63,
+"total": 81,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -1263,15 +1336,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1281,7 +1358,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1304,7 +1381,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1314,7 +1391,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1329,7 +1406,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1350,10 +1427,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1363,7 +1449,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1383,7 +1469,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1393,22 +1479,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1441,7 +1527,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1459,7 +1545,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 123,
+"total": 140,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -1482,15 +1568,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1505,7 +1595,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1528,7 +1618,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1559,10 +1649,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1587,7 +1686,7 @@
 8
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -1612,7 +1711,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -1631,7 +1730,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -1646,7 +1745,7 @@
 3
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1683,7 +1782,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -1691,7 +1790,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 72,
+"total": 83,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -1708,7 +1807,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1741,7 +1840,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1751,7 +1850,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -1761,7 +1860,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -1778,10 +1877,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1791,7 +1899,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1826,7 +1934,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -1849,7 +1957,7 @@
 -9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1882,7 +1990,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1905,7 +2013,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -1913,7 +2021,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 81,
+"total": 88,
 "comm": null,
 "prev": 3831,
 "alive": true,
@@ -1922,15 +2030,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1963,7 +2075,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -1978,7 +2090,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -1988,7 +2100,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -2018,7 +2130,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2043,7 +2155,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -2053,7 +2165,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2070,7 +2182,7 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -2078,11 +2190,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -2105,7 +2217,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2128,7 +2240,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -2136,7 +2248,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 60,
+"total": 77,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -2153,22 +2265,26 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2188,7 +2304,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -2211,7 +2327,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2231,7 +2347,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2241,17 +2357,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2261,7 +2386,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -2271,7 +2396,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2290,7 +2415,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -2323,7 +2448,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2341,7 +2466,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 109,
+"total": 126,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -2350,15 +2475,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2373,7 +2502,7 @@
 8
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -2388,7 +2517,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2411,7 +2540,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2442,10 +2571,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2455,7 +2593,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2480,7 +2618,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -2505,7 +2643,7 @@
 3
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2520,7 +2658,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -2543,7 +2681,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2566,7 +2704,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -2574,7 +2712,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 83,
+"total": 84,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -2601,7 +2739,7 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -2621,7 +2759,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -2636,7 +2774,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2660,7 +2798,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2705,7 +2843,7 @@
 5
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -2726,7 +2864,7 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -2734,11 +2872,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -2761,7 +2899,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -2779,7 +2917,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 90,
+"total": 107,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -2788,15 +2926,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2806,7 +2948,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2839,7 +2981,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2880,10 +3022,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2893,7 +3044,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -2922,7 +3073,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -2937,7 +3088,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -2974,7 +3125,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -2982,7 +3133,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 66,
+"total": 86,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -3001,15 +3152,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3024,7 +3179,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3057,17 +3212,26 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3087,7 +3251,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -3097,7 +3261,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3121,7 +3285,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -3138,15 +3302,19 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 3,
+"pts": 6,
 "comm": null,
 "bd": [
 [
 "28-yd FG",
 3
+],
+[
+"24-yd FG",
+3
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -3169,7 +3337,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3187,7 +3355,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 84,
+"total": 92,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -3196,15 +3364,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3214,7 +3386,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3224,7 +3396,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -3247,7 +3419,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3262,7 +3434,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3287,7 +3459,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3297,7 +3469,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3307,7 +3479,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -3327,37 +3499,41 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "K",
 "name": "Spencer Shrader",
 "team": "IND",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
 "36-yd FG",
 6
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3394,7 +3570,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -3402,7 +3578,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 84,
+"total": 113,
 "comm": null,
 "prev": 3727,
 "alive": true,
@@ -3411,10 +3587,15 @@
 "pos": "QB",
 "name": "Shedeur Sanders",
 "team": "CLE",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"bd": [
+[
+"21 completions",
+6
+]
+],
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -3439,7 +3620,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3462,7 +3643,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3482,7 +3663,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3492,7 +3673,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -3502,17 +3683,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3537,7 +3727,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -3552,14 +3742,14 @@
 1
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
@@ -3569,9 +3759,13 @@
 [
 "36-yd FG",
 6
+],
+[
+"55-yd FG",
+12
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -3594,7 +3788,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3617,7 +3811,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -3625,7 +3819,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 59,
+"total": 66,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -3634,15 +3828,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3667,7 +3865,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3700,7 +3898,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3710,7 +3908,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -3735,7 +3933,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3745,7 +3943,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3755,7 +3953,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -3780,22 +3978,26 @@
 1
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
 "pos": "K",
 "name": "Spencer Shrader",
 "team": "IND",
-"pts": 6,
+"pts": 7,
 "comm": null,
 "bd": [
 [
 "36-yd FG",
 6
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -3818,7 +4020,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3836,7 +4038,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 35,
+"total": 46,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -3848,7 +4050,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3858,7 +4060,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -3868,7 +4070,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -3891,7 +4093,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3901,17 +4103,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3921,7 +4132,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -3931,7 +4142,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -3941,7 +4152,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -3961,7 +4172,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -4014,7 +4225,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -4022,7 +4233,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 41,
+"total": 36,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -4039,17 +4250,22 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -4072,7 +4288,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4092,7 +4308,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -4102,7 +4318,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -4122,7 +4338,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4132,7 +4348,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4152,7 +4368,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -4162,7 +4378,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4205,7 +4421,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -4213,7 +4429,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 80,
+"total": 75,
 "comm": null,
 "prev": 3732,
 "alive": true,
@@ -4230,7 +4446,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4250,7 +4466,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -4273,7 +4489,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4283,7 +4499,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -4293,7 +4509,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -4303,7 +4519,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4313,7 +4529,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4338,7 +4554,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -4353,7 +4569,7 @@
 5
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -4363,7 +4579,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -4378,30 +4594,30 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ],
 [
-"Leading",
+"Trailing",
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -4424,7 +4640,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -4432,7 +4648,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 54,
+"total": 71,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -4441,15 +4657,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4459,7 +4679,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4469,7 +4689,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -4492,7 +4712,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4502,17 +4722,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4532,7 +4761,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4590,7 +4819,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -4623,7 +4852,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -4631,7 +4860,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 53,
+"total": 70,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -4640,15 +4869,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4673,7 +4906,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4696,7 +4929,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4723,10 +4956,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4736,7 +4978,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4746,7 +4988,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4761,7 +5003,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -4804,7 +5046,7 @@
 -9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4827,7 +5069,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4845,7 +5087,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 27,
+"total": 28,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -4877,7 +5119,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -4892,7 +5134,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4937,7 +5179,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4947,7 +5189,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -4967,7 +5209,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -4984,15 +5226,15 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5024,7 +5266,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 93,
+"total": 88,
 "comm": null,
 "prev": 3838,
 "alive": true,
@@ -5033,10 +5275,15 @@
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5051,7 +5298,7 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -5074,7 +5321,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5089,7 +5336,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -5099,7 +5346,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -5133,7 +5380,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5143,7 +5390,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5153,7 +5400,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5168,7 +5415,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -5187,7 +5434,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -5220,7 +5467,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -5243,7 +5490,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -5251,7 +5498,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 64,
+"total": 75,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -5273,7 +5520,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5296,7 +5543,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5306,7 +5553,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -5316,7 +5563,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5333,10 +5580,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5346,7 +5602,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5380,7 +5636,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -5409,7 +5665,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -5432,7 +5688,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -5450,7 +5706,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 52,
+"total": 58,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -5459,15 +5715,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5487,7 +5747,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5510,7 +5770,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5525,7 +5785,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -5535,7 +5795,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5565,7 +5825,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -5590,7 +5850,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -5633,7 +5893,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -5696,7 +5956,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5716,7 +5976,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5740,7 +6000,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5760,7 +6020,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5770,7 +6030,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -5833,7 +6093,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -5841,7 +6101,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 53,
+"total": 71,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -5860,15 +6120,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5891,7 +6155,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5916,7 +6180,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -5926,7 +6190,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -5943,10 +6207,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5956,7 +6229,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -5981,7 +6254,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -5998,15 +6271,15 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6029,7 +6302,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6047,7 +6320,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 77,
+"total": 72,
 "comm": null,
 "prev": 3967,
 "alive": true,
@@ -6069,7 +6342,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6092,7 +6365,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6102,7 +6375,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -6112,7 +6385,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6146,7 +6419,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6176,7 +6449,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -6191,7 +6464,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -6206,7 +6479,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -6229,30 +6502,30 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ],
 [
-"Leading",
+"Trailing",
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 }
 ]
@@ -6260,7 +6533,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 70,
+"total": 85,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -6277,7 +6550,7 @@
 7
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6312,22 +6585,26 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Dylan Sampson",
 "team": "CLE",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"5 catches",
+"6 catches",
+6
+],
+[
+"56 rec yds",
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -6344,15 +6621,19 @@
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
+"6 catches",
 6
+],
+[
+"82 rec yds",
+8
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -6372,7 +6653,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -6409,7 +6690,7 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -6417,11 +6698,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -6444,7 +6725,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6467,7 +6748,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -6475,7 +6756,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 90,
+"total": 110,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -6487,22 +6768,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6525,7 +6810,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6540,7 +6825,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6550,7 +6835,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6580,17 +6865,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6615,7 +6909,7 @@
 5
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -6634,22 +6928,26 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 3,
+"pts": 6,
 "comm": null,
 "bd": [
 [
 "28-yd FG",
 3
+],
+[
+"24-yd FG",
+3
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -6672,7 +6970,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6695,7 +6993,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -6703,7 +7001,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 94,
+"total": 101,
 "comm": null,
 "prev": 3394,
 "alive": false,
@@ -6720,7 +7018,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6735,7 +7033,7 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -6758,7 +7056,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6783,7 +7081,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6807,7 +7105,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -6817,17 +7115,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6837,7 +7144,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6847,22 +7154,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6885,7 +7192,7 @@
 -9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -6908,19 +7215,19 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -6935,7 +7242,7 @@
 0
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 }
 ]
@@ -6943,7 +7250,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 43,
+"total": 54,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -6965,7 +7272,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -6988,7 +7295,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7003,7 +7310,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7030,10 +7337,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7053,7 +7369,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7063,7 +7379,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -7073,7 +7389,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7096,7 +7412,7 @@
 -9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7111,7 +7427,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -7144,7 +7460,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -7152,7 +7468,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 73,
+"total": 91,
 "comm": null,
 "prev": 3615,
 "alive": true,
@@ -7164,22 +7480,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7212,7 +7532,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7253,10 +7573,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7266,7 +7595,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7290,22 +7619,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7338,7 +7667,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7356,7 +7685,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 74,
+"total": 91,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -7368,22 +7697,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7406,7 +7739,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7421,7 +7754,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7431,7 +7764,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -7441,17 +7774,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7461,7 +7803,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7486,7 +7828,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -7539,7 +7881,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7562,7 +7904,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -7570,7 +7912,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 61,
+"total": 78,
 "comm": null,
 "prev": 3804,
 "alive": false,
@@ -7579,15 +7921,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7607,7 +7953,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -7640,7 +7986,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7664,7 +8010,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7674,17 +8020,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7699,7 +8054,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -7728,7 +8083,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7751,7 +8106,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7769,7 +8124,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 47,
+"total": 59,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -7778,15 +8133,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7796,7 +8155,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7811,7 +8170,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -7844,7 +8203,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7854,7 +8213,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7864,17 +8223,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -7884,7 +8252,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -7931,23 +8299,23 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ],
 [
-"Leading",
+"Trailing",
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -7965,7 +8333,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 47,
+"total": 42,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -7982,7 +8350,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8012,7 +8380,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8022,7 +8390,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8032,7 +8400,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8042,7 +8410,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8052,7 +8420,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8062,7 +8430,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -8072,7 +8440,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8102,7 +8470,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8125,19 +8493,19 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -8152,7 +8520,7 @@
 0
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 }
 ]
@@ -8160,7 +8528,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 70,
+"total": 76,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -8179,15 +8547,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8217,7 +8589,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -8227,7 +8599,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8247,7 +8619,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -8257,7 +8629,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8286,7 +8658,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -8309,7 +8681,7 @@
 -9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8324,7 +8696,7 @@
 3
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8347,7 +8719,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8370,7 +8742,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -8378,7 +8750,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 45,
+"total": 59,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -8387,25 +8759,34 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8415,7 +8796,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8430,7 +8811,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8440,17 +8821,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8470,7 +8860,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8480,7 +8870,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -8490,7 +8880,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8525,26 +8915,30 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 15,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
+"6 pts allowed",
 15
+],
+[
+"1 sacks",
+2
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -8567,7 +8961,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 }
 ]
@@ -8575,7 +8969,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 33,
+"total": 36,
 "comm": null,
 "prev": 3628,
 "alive": false,
@@ -8594,15 +8988,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8612,7 +9010,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8622,7 +9020,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8646,7 +9044,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -8670,7 +9068,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8729,30 +9127,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
-"comm": null,
-"bd": [
-[
-"6 pts allowed",
-15
-],
-[
-"1 sacks",
-2
-],
-[
-"Leading",
-0
-]
-],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
-"on": true
-},
-{
-"pos": "DEF",
-"name": "Buccaneers D",
-"team": "TB",
-"pts": 10,
+"pts": 12,
 "comm": null,
 "bd": [
 [
@@ -8760,11 +9135,38 @@
 10
 ],
 [
+"1 sacks",
+2
+],
+[
 "Trailing",
 0
 ]
 ],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 12,
+"comm": null,
+"bd": [
+[
+"9 pts allowed",
+10
+],
+[
+"1 fum rec",
+2
+],
+[
+"Trailing",
+0
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 }
 ]
@@ -8772,7 +9174,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 71,
+"total": 82,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -8789,7 +9191,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8809,7 +9211,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8832,7 +9234,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8862,7 +9264,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8879,10 +9281,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8892,7 +9303,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -8902,7 +9313,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -8949,7 +9360,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -8967,7 +9378,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 67,
+"total": 79,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -8976,15 +9387,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9017,7 +9432,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9027,7 +9442,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -9044,10 +9459,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9067,7 +9491,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9077,7 +9501,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9097,7 +9521,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -9140,19 +9564,19 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Eagles D",
 "team": "PHI",
-"pts": 21,
+"pts": 16,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "2 sacks",
@@ -9167,7 +9591,7 @@
 0
 ]
 ],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 }
 ]
@@ -9175,7 +9599,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 58,
+"total": 64,
 "comm": null,
 "prev": 3209,
 "alive": false,
@@ -9202,7 +9626,7 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -9225,7 +9649,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9235,7 +9659,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -9252,10 +9676,19 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9275,7 +9708,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -9285,7 +9718,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9305,7 +9738,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -9332,12 +9765,12 @@
 "pos": "DEF",
 "name": "Panthers D",
 "team": "CAR",
-"pts": 12,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "1 INT",
@@ -9348,7 +9781,7 @@
 0
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9371,7 +9804,7 @@
 0
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 }
 ]
@@ -9379,7 +9812,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 37,
+"total": 34,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -9396,7 +9829,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9421,7 +9854,7 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9431,7 +9864,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9441,7 +9874,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -9451,7 +9884,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9471,17 +9904,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Zay Flowers",
 "team": "BAL",
-"pts": 0,
+"pts": -3,
 "comm": null,
-"bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"bd": [
+[
+"1 lost fumble",
+-3
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -9506,7 +9944,7 @@
 5
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -9526,7 +9964,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9549,7 +9987,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9567,7 +10005,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 65,
+"total": 66,
 "comm": null,
 "prev": 2527,
 "alive": false,
@@ -9576,15 +10014,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9599,7 +10041,7 @@
 9
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9609,7 +10051,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -9619,7 +10061,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -9629,7 +10071,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9639,7 +10081,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9649,7 +10091,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -9669,7 +10111,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -9708,7 +10150,7 @@
 9
 ]
 ],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -9725,23 +10167,23 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ],
 [
-"Leading",
+"Trailing",
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -9764,7 +10206,7 @@
 0
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 }
 ]
@@ -9772,7 +10214,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 51,
+"total": 77,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -9789,22 +10231,26 @@
 6
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9834,7 +10280,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -9844,7 +10290,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -9854,32 +10300,45 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
+"6 catches",
 6
+],
+[
+"82 rec yds",
+8
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -9889,7 +10348,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -9906,7 +10365,7 @@
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -9914,11 +10373,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "ATL 0 @ CLE 10 \u00b7 Q2 7:25",
+"game": "ATL 0 @ CLE 17 \u00b7 Q2 2:36",
 "on": true
 },
 {
@@ -9933,7 +10392,7 @@
 1
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 },
 {
@@ -9965,7 +10424,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 64,
+"total": 76,
 "comm": null,
 "prev": 3236,
 "alive": false,
@@ -9974,15 +10433,19 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"3-yd TD pass",
+6
+],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -10002,7 +10465,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -10012,7 +10475,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -10027,17 +10490,26 @@
 6
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 0,
+"pts": 11,
 "comm": null,
-"bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"3-yd TD catch",
+6
+]
+],
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -10047,7 +10519,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -10057,7 +10529,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -10072,7 +10544,7 @@
 5
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -10111,7 +10583,7 @@
 1
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -10144,30 +10616,30 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"9 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ],
 [
-"Leading",
+"Trailing",
 0
 ]
 ],
-"game": "DEN 7 @ NYJ 6 \u00b7 Q2 13:57",
+"game": "DEN 7 @ NYJ 9 \u00b7 Q2 8:30",
 "on": true
 }
 ]
@@ -10175,7 +10647,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 66,
+"total": 67,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -10194,10 +10666,15 @@
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 0,
+"pts": -5,
 "comm": null,
-"bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"bd": [
+[
+"1 INT",
+-5
+]
+],
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -10217,7 +10694,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -10240,7 +10717,7 @@
 6
 ]
 ],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -10250,17 +10727,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 7 @ CAR 21 \u00b7 Q2 13:45",
+"game": "NO 14 @ CAR 21 \u00b7 Q2 10:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Zay Flowers",
 "team": "BAL",
-"pts": 0,
+"pts": -3,
 "comm": null,
-"bd": [],
-"game": "TB 7 @ BAL 9 \u00b7 Q2 12:05",
+"bd": [
+[
+"1 lost fumble",
+-3
+]
+],
+"game": "TB 7 @ BAL 9 \u00b7 Q2 8:19",
 "on": true
 },
 {
@@ -10270,22 +10752,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 6,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
+"6 catches",
 6
+],
+[
+"82 rec yds",
+8
 ]
 ],
-"game": "HOU 10 @ WAS 3 \u00b7 Q2 6:09",
+"game": "HOU 10 @ WAS 6 \u00b7 Q2 1:03",
 "on": true
 },
 {
@@ -10295,7 +10781,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 3 @ CIN 10 \u00b7 Q2 10:06",
+"game": "KC 3 @ CIN 10 \u00b7 Q2 6:36",
 "on": true
 },
 {
@@ -10305,7 +10791,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 3 @ PHI 0 \u00b7 Q2 10:15",
+"game": "IND 10 @ PHI 0 \u00b7 Q2 5:27",
 "on": true
 },
 {
@@ -10322,15 +10808,15 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 },
 {
@@ -10353,7 +10839,7 @@
 0
 ]
 ],
-"game": "CHI 16 @ MIA 3 \u00b7 Q2 12:30",
+"game": "CHI 16 @ MIA 3 \u00b7 Q2 7:27",
 "on": true
 },
 {
@@ -10376,7 +10862,7 @@
 0
 ]
 ],
-"game": "TEN 0 @ DET 7 \u00b7 Q2 13:39",
+"game": "TEN 0 @ DET 14 \u00b7 Q2 10:09",
 "on": true
 }
 ]
@@ -10390,47 +10876,47 @@
 },
 {
 "t": "TB 7 @ BAL 9",
-"s": "Q2 12:05",
+"s": "Q2 8:19",
 "live": true
 },
 {
 "t": "KC 3 @ CIN 10",
-"s": "Q2 10:06",
+"s": "Q2 6:36",
 "live": true
 },
 {
-"t": "HOU 10 @ WAS 3",
-"s": "Q2 6:09",
+"t": "HOU 10 @ WAS 6",
+"s": "Q2 1:03",
 "live": true
 },
 {
-"t": "ATL 0 @ CLE 10",
-"s": "Q2 7:25",
+"t": "ATL 0 @ CLE 17",
+"s": "Q2 2:36",
 "live": true
 },
 {
-"t": "DEN 7 @ NYJ 6",
-"s": "Q2 13:57",
+"t": "DEN 7 @ NYJ 9",
+"s": "Q2 8:30",
 "live": true
 },
 {
 "t": "CHI 16 @ MIA 3",
-"s": "Q2 12:30",
+"s": "Q2 7:27",
 "live": true
 },
 {
-"t": "IND 3 @ PHI 0",
-"s": "Q2 10:15",
+"t": "IND 10 @ PHI 0",
+"s": "Q2 5:27",
 "live": true
 },
 {
-"t": "NO 7 @ CAR 21",
-"s": "Q2 13:45",
+"t": "NO 14 @ CAR 21",
+"s": "Q2 10:09",
 "live": true
 },
 {
-"t": "TEN 0 @ DET 7",
-"s": "Q2 13:39",
+"t": "TEN 0 @ DET 14",
+"s": "Q2 10:09",
 "live": true
 },
 {
