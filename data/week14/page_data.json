@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 176,
+"total": 184,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -23,12 +23,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -43,7 +47,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -60,39 +64,39 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -103,30 +107,30 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -159,7 +163,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -188,7 +192,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -229,7 +233,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -262,19 +266,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -285,7 +289,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -293,7 +297,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 112,
+"total": 127,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -302,12 +306,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -322,7 +330,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -369,23 +377,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -410,7 +418,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -453,14 +461,14 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -468,11 +476,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -519,7 +527,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -527,7 +535,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 160,
+"total": 183,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -536,12 +544,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -556,7 +568,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -575,7 +587,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -592,26 +604,31 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -622,7 +639,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -642,14 +659,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
-"pts": 27,
+"pts": 31,
 "comm": null,
 "bd": [
 [
@@ -657,19 +674,19 @@
 6
 ],
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"109 rec yds",
-10
+"132 rec yds",
+13
 ],
 [
 "8-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -692,7 +709,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -707,7 +724,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -726,7 +743,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -745,7 +762,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -778,7 +795,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -796,7 +813,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 188,
+"total": 218,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -805,12 +822,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -825,23 +846,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -852,26 +873,26 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -881,23 +902,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -908,7 +929,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -927,7 +948,7 @@
 8
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -944,23 +965,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -970,7 +991,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -987,30 +1008,30 @@
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "K",
 "name": "Riley Patterson",
 "team": "BAL",
-"pts": -4,
+"pts": -3,
 "comm": null,
 "bd": [
 [
@@ -1018,15 +1039,15 @@
 3
 ],
 [
-"2 XP",
-2
+"3 XP",
+3
 ],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -1049,7 +1070,7 @@
 3
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -1082,7 +1103,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -1090,7 +1111,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 198,
+"total": 210,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -1129,39 +1150,39 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -1172,7 +1193,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -1195,30 +1216,30 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1247,7 +1268,7 @@
 8
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -1270,30 +1291,30 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -1324,7 +1345,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -1339,7 +1360,7 @@
 3
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -1362,7 +1383,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -1380,7 +1401,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 216,
+"total": 245,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -1389,12 +1410,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -1409,23 +1434,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -1436,23 +1461,23 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -1463,30 +1488,30 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -1517,23 +1542,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1543,7 +1568,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -1566,7 +1591,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1589,30 +1614,30 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -1655,7 +1680,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -1673,7 +1698,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 215,
+"total": 251,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -1682,12 +1707,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -1702,7 +1731,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1721,23 +1750,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -1748,45 +1777,53 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 5,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"15 rushes",
+"16 rushes",
+6
+],
+[
+"52 rush yds",
 5
+],
+[
+"4-yd TD run",
+6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -1807,23 +1844,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1846,7 +1883,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1871,30 +1908,30 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -1913,7 +1950,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -1946,7 +1983,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -1964,7 +2001,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 223,
+"total": 250,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -1987,12 +2024,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -2007,46 +2048,46 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -2057,7 +2098,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -2088,23 +2129,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2133,7 +2174,7 @@
 8
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -2166,7 +2207,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -2197,22 +2238,26 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 6,
+"pts": 15,
 "comm": null,
 "bd": [
+[
+"42-yd FG",
+9
+],
 [
 "6 XP",
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -2249,7 +2294,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -2257,7 +2302,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 165,
+"total": 162,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -2266,12 +2311,12 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -2286,7 +2331,7 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -2303,16 +2348,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -2323,26 +2368,26 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -2352,7 +2397,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -2369,23 +2414,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2408,7 +2453,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2451,7 +2496,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -2478,7 +2523,7 @@
 -9
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -2511,19 +2556,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -2534,7 +2579,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -2542,7 +2587,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 182,
+"total": 190,
 "comm": null,
 "prev": 3831,
 "alive": true,
@@ -2551,12 +2596,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -2571,7 +2620,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2588,16 +2637,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -2608,37 +2657,14 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-],
-[
-"60 rush yds",
-6
-],
-[
-"1-yd TD run",
-6
-]
-],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kenneth Walker",
-"team": "KC",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -2646,11 +2672,34 @@
 6
 ],
 [
-"60 rush yds",
+"70 rush yds",
+7
+],
+[
+"1-yd TD run",
 6
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 14,
+"comm": null,
+"bd": [
+[
+"19 rushes",
+9
+],
+[
+"59 rush yds",
+5
+]
+],
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -2693,7 +2742,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2726,7 +2775,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -2741,7 +2790,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2774,7 +2823,7 @@
 3
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -2797,19 +2846,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -2820,7 +2869,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -2828,7 +2877,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 156,
+"total": 183,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -2837,16 +2886,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -2857,19 +2906,23 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -2884,7 +2937,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -2901,26 +2954,31 @@
 "pos": "RB",
 "name": "Bijan Robinson",
 "team": "ATL",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"bd": [
+[
+"1-yd TD catch",
+6
+]
+],
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -2931,7 +2989,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -2956,7 +3014,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -2966,30 +3024,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3008,7 +3066,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -3023,7 +3081,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3054,7 +3112,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -3087,7 +3145,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -3105,7 +3163,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 206,
+"total": 228,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -3114,12 +3172,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -3134,16 +3196,20 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 3,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"201 pass yds",
+5
+],
 [
 "20-yd TD pass",
 8
@@ -3153,46 +3219,46 @@
 -5
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -3203,7 +3269,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -3234,23 +3300,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3273,7 +3339,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3306,7 +3372,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -3323,15 +3389,19 @@
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 6,
+"pts": 15,
 "comm": null,
 "bd": [
+[
+"42-yd FG",
+9
+],
 [
 "6 XP",
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -3354,7 +3424,7 @@
 2
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -3377,19 +3447,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -3400,7 +3470,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -3408,7 +3478,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 135,
+"total": 147,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -3427,16 +3497,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -3447,7 +3517,7 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -3464,33 +3534,38 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -3527,7 +3602,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3576,7 +3651,7 @@
 7
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -3613,7 +3688,7 @@
 3
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -3636,7 +3711,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -3654,7 +3729,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 186,
+"total": 203,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -3663,12 +3738,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -3683,7 +3762,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3702,7 +3781,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3719,16 +3798,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -3739,7 +3818,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -3780,23 +3859,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3815,7 +3894,7 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -3841,7 +3920,7 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -3849,11 +3928,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -3876,7 +3955,7 @@
 2
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -3913,7 +3992,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -3921,7 +4000,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 181,
+"total": 196,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -3940,12 +4019,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -3960,30 +4043,30 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -4000,16 +4083,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -4020,30 +4103,30 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4063,7 +4146,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -4086,7 +4169,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4107,23 +4190,23 @@
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -4140,7 +4223,7 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 7,
+"pts": -2,
 "comm": null,
 "bd": [
 [
@@ -4154,9 +4237,13 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -4179,7 +4266,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -4197,7 +4284,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 245,
+"total": 272,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -4206,12 +4293,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -4226,7 +4317,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4245,14 +4336,60 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
+"comm": null,
+"bd": [
+[
+"19 rushes",
+9
+],
+[
+"59 rush yds",
+5
+]
+],
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 43,
+"comm": null,
+"bd": [
+[
+"26 rushes",
+16
+],
+[
+"157 rush yds",
+15
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -4260,61 +4397,15 @@
 6
 ],
 [
-"60 rush yds",
-6
-]
-],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
-"pts": 41,
-"comm": null,
-"bd": [
-[
-"25 rushes",
-15
-],
-[
-"146 rush yds",
-14
-],
-[
-"1-yd TD run",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 17,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-],
-[
-"60 rush yds",
-6
-],
-[
-"1-yd TD run",
-6
-]
-],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -4331,7 +4422,7 @@
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
-"pts": 27,
+"pts": 31,
 "comm": null,
 "bd": [
 [
@@ -4339,19 +4430,19 @@
 6
 ],
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"109 rec yds",
-10
+"132 rec yds",
+13
 ],
 [
 "8-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4374,7 +4465,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4384,7 +4475,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -4401,30 +4492,30 @@
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "K",
 "name": "Spencer Shrader",
 "team": "IND",
-"pts": 12,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -4440,11 +4531,15 @@
 0
 ],
 [
+"missed 55-yd FG",
+-1
+],
+[
 "3 XP",
 3
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -4463,7 +4558,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4500,7 +4595,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -4508,7 +4603,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 203,
+"total": 199,
 "comm": null,
 "prev": 3727,
 "alive": true,
@@ -4533,7 +4628,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -4550,39 +4645,39 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -4593,7 +4688,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -4626,7 +4721,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4636,7 +4731,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -4646,30 +4741,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4702,7 +4797,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -4717,7 +4812,7 @@
 3
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -4752,7 +4847,7 @@
 -3
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -4775,19 +4870,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -4798,7 +4893,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -4806,7 +4901,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 179,
+"total": 204,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -4815,12 +4910,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -4835,7 +4934,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4852,23 +4951,23 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -4885,16 +4984,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -4905,7 +5004,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -4915,7 +5014,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -4932,7 +5031,7 @@
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
-"pts": 27,
+"pts": 31,
 "comm": null,
 "bd": [
 [
@@ -4940,19 +5039,19 @@
 6
 ],
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"109 rec yds",
-10
+"132 rec yds",
+13
 ],
 [
 "8-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -4975,30 +5074,30 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -5023,14 +5122,14 @@
 3
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
 "pos": "K",
 "name": "Spencer Shrader",
 "team": "IND",
-"pts": 12,
+"pts": 11,
 "comm": null,
 "bd": [
 [
@@ -5046,11 +5145,15 @@
 0
 ],
 [
+"missed 55-yd FG",
+-1
+],
+[
 "3 XP",
 3
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -5073,7 +5176,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -5091,7 +5194,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 119,
+"total": 131,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -5112,7 +5215,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5127,33 +5230,38 @@
 -5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bijan Robinson",
 "team": "ATL",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"bd": [
+[
+"1-yd TD catch",
+6
+]
+],
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -5164,49 +5272,49 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5216,7 +5324,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -5239,7 +5347,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5254,7 +5362,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -5283,7 +5391,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -5336,7 +5444,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -5344,7 +5452,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 137,
+"total": 165,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -5353,16 +5461,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -5373,16 +5481,20 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 12,
+"pts": 21,
 "comm": null,
 "bd": [
+[
+"243 pass yds",
+9
+],
 [
 "21-yd TD pass",
 8
@@ -5396,23 +5508,23 @@
 -5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -5423,7 +5535,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -5440,10 +5552,15 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -5453,7 +5570,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -5486,7 +5603,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5501,7 +5618,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -5518,30 +5635,30 @@
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -5549,11 +5666,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5596,7 +5713,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -5604,7 +5721,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 159,
+"total": 169,
 "comm": null,
 "prev": 3732,
 "alive": true,
@@ -5613,12 +5730,12 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -5633,7 +5750,7 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -5650,35 +5767,35 @@
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -5689,17 +5806,22 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -5709,7 +5831,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -5724,7 +5846,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -5747,7 +5869,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5780,7 +5902,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -5799,7 +5921,7 @@
 7
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -5809,7 +5931,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -5832,7 +5954,7 @@
 2
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -5855,7 +5977,7 @@
 0
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -5878,7 +6000,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -5886,7 +6008,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 160,
+"total": 183,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -5895,12 +6017,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -5915,7 +6041,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -5934,42 +6060,42 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -5980,40 +6106,45 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6046,7 +6177,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6116,7 +6247,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -6149,7 +6280,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -6157,7 +6288,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 165,
+"total": 183,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -6166,12 +6297,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -6186,7 +6321,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6203,39 +6338,39 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -6246,7 +6381,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -6273,23 +6408,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6312,7 +6447,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6327,7 +6462,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -6350,7 +6485,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -6397,7 +6532,7 @@
 -9
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -6420,7 +6555,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -6438,7 +6573,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 86,
+"total": 97,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -6467,33 +6602,38 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -6530,7 +6670,7 @@
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
-"pts": 27,
+"pts": 31,
 "comm": null,
 "bd": [
 [
@@ -6538,19 +6678,19 @@
 6
 ],
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"109 rec yds",
-10
+"132 rec yds",
+13
 ],
 [
 "8-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6565,7 +6705,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -6590,7 +6730,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6619,7 +6759,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6651,7 +6791,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 265,
+"total": 279,
 "comm": null,
 "prev": 3838,
 "alive": true,
@@ -6660,9 +6800,13 @@
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 12,
+"pts": 21,
 "comm": null,
 "bd": [
+[
+"243 pass yds",
+9
+],
 [
 "21-yd TD pass",
 8
@@ -6676,23 +6820,23 @@
 -5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -6703,23 +6847,23 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -6730,30 +6874,30 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -6776,7 +6920,7 @@
 6
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -6823,7 +6967,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -6842,30 +6986,30 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -6888,7 +7032,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -6919,7 +7063,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -6936,12 +7080,12 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -6952,7 +7096,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -6975,7 +7119,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -6983,7 +7127,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 136,
+"total": 157,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -7014,23 +7158,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -7041,23 +7185,13 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Tony Pollard",
-"team": "TEN",
 "pts": 5,
 "comm": null,
 "bd": [
@@ -7066,7 +7200,30 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 17,
+"comm": null,
+"bd": [
+[
+"16 rushes",
+6
+],
+[
+"52 rush yds",
+5
+],
+[
+"4-yd TD run",
+6
+]
+],
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7083,23 +7240,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7109,7 +7266,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -7152,7 +7309,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -7193,7 +7350,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -7216,7 +7373,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -7234,7 +7391,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 138,
+"total": 156,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -7243,12 +7400,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -7263,7 +7424,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7280,7 +7441,53 @@
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
+"comm": null,
+"bd": [
+[
+"19 rushes",
+9
+],
+[
+"59 rush yds",
+5
+]
+],
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 43,
+"comm": null,
+"bd": [
+[
+"26 rushes",
+16
+],
+[
+"157 rush yds",
+15
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -7288,61 +7495,15 @@
 6
 ],
 [
-"60 rush yds",
-6
-]
-],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Chuba Hubbard",
-"team": "CAR",
-"pts": 41,
-"comm": null,
-"bd": [
-[
-"25 rushes",
-15
-],
-[
-"146 rush yds",
-14
-],
-[
-"1-yd TD run",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 17,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-],
-[
-"60 rush yds",
-6
-],
-[
-"1-yd TD run",
-6
-]
-],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -7361,7 +7522,7 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -7391,7 +7552,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -7424,7 +7585,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -7467,7 +7628,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -7485,7 +7646,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 90,
+"total": 103,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -7514,16 +7675,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -7534,7 +7695,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -7554,7 +7715,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7575,15 +7736,19 @@
 "pos": "WR",
 "name": "Jalen Coker",
 "team": "CAR",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"63 rec yds",
-6
+"8 catches",
+8
+],
+[
+"90 rec yds",
+9
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -7616,7 +7781,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7635,7 +7800,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -7698,7 +7863,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -7706,7 +7871,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 164,
+"total": 182,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -7725,12 +7890,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -7745,23 +7914,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -7772,7 +7941,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -7789,23 +7958,23 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -7815,7 +7984,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -7832,23 +8001,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7871,7 +8040,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7904,7 +8073,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -7933,7 +8102,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -7956,7 +8125,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -7974,7 +8143,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 161,
+"total": 186,
 "comm": null,
 "prev": 3967,
 "alive": false,
@@ -8005,23 +8174,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -8032,23 +8201,13 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
-"comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Tony Pollard",
-"team": "TEN",
 "pts": 5,
 "comm": null,
 "bd": [
@@ -8057,7 +8216,30 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 17,
+"comm": null,
+"bd": [
+[
+"16 rushes",
+6
+],
+[
+"52 rush yds",
+5
+],
+[
+"4-yd TD run",
+6
+]
+],
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -8104,7 +8286,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -8131,23 +8313,23 @@
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -8170,7 +8352,7 @@
 1
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -8193,7 +8375,7 @@
 2
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -8216,7 +8398,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -8239,7 +8421,7 @@
 0
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 }
 ]
@@ -8247,7 +8429,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 127,
+"total": 129,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -8256,12 +8438,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 44,
+"pts": 54,
 "comm": null,
 "bd": [
 [
-"266 pass yds",
-11
+"22 completions",
+7
+],
+[
+"293 pass yds",
+14
 ],
 [
 "16-yd TD pass",
@@ -8280,7 +8466,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -8307,23 +8493,23 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -8342,7 +8528,7 @@
 5
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -8371,7 +8557,7 @@
 8
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -8391,7 +8577,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -8444,7 +8630,7 @@
 3
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -8467,19 +8653,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -8490,7 +8676,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -8498,7 +8684,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 197,
+"total": 196,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -8519,19 +8705,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -8546,23 +8736,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -8573,30 +8763,30 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -8611,7 +8801,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -8641,30 +8831,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -8693,7 +8883,7 @@
 7
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -8724,14 +8914,14 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": 7,
+"pts": -2,
 "comm": null,
 "bd": [
 [
@@ -8745,9 +8935,13 @@
 [
 "1 XP",
 1
+],
+[
+"1 missed XP",
+-9
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -8770,19 +8964,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -8793,7 +8987,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -8801,7 +8995,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 195,
+"total": 207,
 "comm": null,
 "prev": 3394,
 "alive": false,
@@ -8810,12 +9004,12 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -8830,23 +9024,23 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -8857,23 +9051,23 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -8884,7 +9078,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -8901,23 +9095,23 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -8950,7 +9144,7 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -8965,30 +9159,30 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9003,7 +9197,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9018,7 +9212,7 @@
 5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -9037,7 +9231,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9064,7 +9258,7 @@
 -9
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -9087,7 +9281,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -9114,7 +9308,7 @@
 0
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 }
 ]
@@ -9122,7 +9316,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 166,
+"total": 178,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -9153,23 +9347,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -9180,30 +9374,30 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -9230,23 +9424,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9271,30 +9465,30 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -9309,7 +9503,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9336,7 +9530,7 @@
 -9
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -9359,7 +9553,7 @@
 1
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -9392,7 +9586,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -9400,7 +9594,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 180,
+"total": 196,
 "comm": null,
 "prev": 3615,
 "alive": false,
@@ -9421,19 +9615,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -9448,7 +9646,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9465,16 +9663,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -9485,7 +9683,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -9526,23 +9724,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9565,7 +9763,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9598,7 +9796,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -9617,7 +9815,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9650,7 +9848,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -9668,7 +9866,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 187,
+"total": 200,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -9689,19 +9887,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -9716,23 +9918,23 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -9743,40 +9945,45 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -9799,30 +10006,30 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -9837,7 +10044,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -9870,7 +10077,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -9923,19 +10130,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -9946,7 +10153,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -9954,7 +10161,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 168,
+"total": 190,
 "comm": null,
 "prev": 3804,
 "alive": false,
@@ -9963,12 +10170,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -9983,7 +10194,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10000,10 +10211,15 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -10020,16 +10236,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -10040,7 +10256,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -10077,7 +10293,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10096,30 +10312,30 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10142,7 +10358,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -10168,7 +10384,7 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -10176,11 +10392,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10203,7 +10419,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -10221,7 +10437,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 146,
+"total": 164,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -10230,12 +10446,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -10250,7 +10470,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10269,30 +10489,30 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -10309,16 +10529,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -10329,7 +10549,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -10352,7 +10572,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10367,30 +10587,30 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10400,7 +10620,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -10463,7 +10683,7 @@
 0
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -10481,7 +10701,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 109,
+"total": 137,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -10490,12 +10710,12 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -10510,7 +10730,7 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -10537,22 +10757,7 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 5,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-]
-],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kenneth Walker",
-"team": "KC",
-"pts": 12,
+"pts": 17,
 "comm": null,
 "bd": [
 [
@@ -10560,11 +10765,34 @@
 6
 ],
 [
-"60 rush yds",
+"52 rush yds",
+5
+],
+[
+"4-yd TD run",
 6
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 14,
+"comm": null,
+"bd": [
+[
+"19 rushes",
+9
+],
+[
+"59 rush yds",
+5
+]
+],
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -10579,7 +10807,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -10589,7 +10817,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -10599,53 +10827,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Drake London",
 "team": "ATL",
-"pts": 21,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"6 catches",
-6
+"8 catches",
+8
 ],
 [
-"87 rec yds",
-8
+"126 rec yds",
+12
 ],
 [
 "16-yd TD catch",
 7
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -10672,7 +10900,7 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -10680,11 +10908,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10707,7 +10935,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -10734,7 +10962,7 @@
 0
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 }
 ]
@@ -10742,7 +10970,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 131,
+"total": 147,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -10761,12 +10989,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -10781,7 +11013,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10808,10 +11040,15 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -10834,7 +11071,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -10854,7 +11091,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -10873,7 +11110,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -10910,7 +11147,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -10937,22 +11174,26 @@
 -9
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 6,
+"pts": 15,
 "comm": null,
 "bd": [
+[
+"42-yd FG",
+9
+],
 [
 "6 XP",
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -10975,19 +11216,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -10998,7 +11239,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -11006,7 +11247,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 131,
+"total": 165,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -11015,12 +11256,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -11035,16 +11280,20 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 12,
+"pts": 21,
 "comm": null,
 "bd": [
+[
+"243 pass yds",
+9
+],
 [
 "21-yd TD pass",
 8
@@ -11058,14 +11307,33 @@
 -5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
+"comm": null,
+"bd": [
+[
+"19 rushes",
+9
+],
+[
+"59 rush yds",
+5
+]
+],
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kyle Monangai",
+"team": "CHI",
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -11073,72 +11341,61 @@
 6
 ],
 [
-"60 rush yds",
-6
-]
-],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kyle Monangai",
-"team": "CHI",
-"pts": 17,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-],
-[
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 5,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"15 rushes",
+"16 rushes",
+6
+],
+[
+"52 rush yds",
 5
+],
+[
+"4-yd TD run",
+6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11163,7 +11420,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -11173,7 +11430,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -11188,7 +11445,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11231,30 +11488,26 @@
 1
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 11,
+"pts": 6,
 "comm": null,
 "bd": [
 [
-"13 pts allowed",
-5
+"19 pts allowed",
+0
 ],
 [
 "3 sacks",
 6
-],
-[
-"Leading",
-0
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -11277,7 +11530,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 }
 ]
@@ -11285,7 +11538,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 58,
+"total": 88,
 "comm": null,
 "prev": 3628,
 "alive": false,
@@ -11304,12 +11557,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -11324,7 +11581,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11334,22 +11591,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 5,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"15 rushes",
+"16 rushes",
+6
+],
+[
+"52 rush yds",
 5
+],
+[
+"4-yd TD run",
+6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11373,7 +11638,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -11394,15 +11659,19 @@
 "pos": "WR",
 "name": "Jalen Coker",
 "team": "CAR",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"63 rec yds",
-6
+"8 catches",
+8
+],
+[
+"90 rec yds",
+9
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -11477,19 +11746,19 @@
 0
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 18,
+"pts": 13,
 "comm": null,
 "bd": [
 [
-"23 pts allowed",
-0
+"30 pts allowed",
+-5
 ],
 [
 "1 sacks",
@@ -11508,7 +11777,7 @@
 0
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 }
 ]
@@ -11516,7 +11785,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 128,
+"total": 145,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -11525,12 +11794,12 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -11545,7 +11814,7 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -11562,31 +11831,39 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 5,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"15 rushes",
+"16 rushes",
+6
+],
+[
+"52 rush yds",
 5
+],
+[
+"4-yd TD run",
+6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -11597,7 +11874,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -11632,7 +11909,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -11649,23 +11926,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11675,7 +11952,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -11690,7 +11967,7 @@
 5
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11737,7 +12014,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -11755,7 +12032,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 139,
+"total": 150,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -11764,12 +12041,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -11784,7 +12065,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11801,16 +12082,16 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -11821,17 +12102,22 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -11848,23 +12134,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11897,7 +12183,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -11912,7 +12198,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -11941,7 +12227,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -11968,12 +12254,12 @@
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -11984,7 +12270,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -12011,7 +12297,7 @@
 0
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 }
 ]
@@ -12019,7 +12305,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 127,
+"total": 142,
 "comm": null,
 "prev": 3209,
 "alive": false,
@@ -12038,16 +12324,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -12058,23 +12344,23 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -12085,17 +12371,22 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -12112,23 +12403,23 @@
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -12157,22 +12448,26 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jalen Coker",
 "team": "CAR",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"63 rec yds",
-6
+"8 catches",
+8
+],
+[
+"90 rec yds",
+9
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -12201,7 +12496,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -12248,19 +12543,19 @@
 0
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Browns D",
 "team": "CLE",
-"pts": 17,
+"pts": 7,
 "comm": null,
 "bd": [
 [
-"6 pts allowed",
-15
+"13 pts allowed",
+5
 ],
 [
 "1 sacks",
@@ -12271,7 +12566,7 @@
 0
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 }
 ]
@@ -12279,7 +12574,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 121,
+"total": 139,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -12288,12 +12583,12 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -12308,7 +12603,7 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -12325,45 +12620,7 @@
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-],
-[
-"60 rush yds",
-6
-],
-[
-"1-yd TD run",
-6
-]
-],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Tony Pollard",
-"team": "TEN",
-"pts": 5,
-"comm": null,
-"bd": [
-[
-"15 rushes",
-5
-]
-],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Kenneth Walker",
-"team": "KC",
-"pts": 12,
+"pts": 19,
 "comm": null,
 "bd": [
 [
@@ -12371,11 +12628,57 @@
 6
 ],
 [
-"60 rush yds",
+"70 rush yds",
+7
+],
+[
+"1-yd TD run",
 6
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 17,
+"comm": null,
+"bd": [
+[
+"16 rushes",
+6
+],
+[
+"52 rush yds",
+5
+],
+[
+"4-yd TD run",
+6
+]
+],
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 14,
+"comm": null,
+"bd": [
+[
+"19 rushes",
+9
+],
+[
+"59 rush yds",
+5
+]
+],
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -12398,7 +12701,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -12418,7 +12721,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -12441,7 +12744,7 @@
 -3
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -12474,7 +12777,7 @@
 6
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -12491,7 +12794,7 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -12499,11 +12802,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -12526,7 +12829,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -12544,7 +12847,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 115,
+"total": 126,
 "comm": null,
 "prev": 2527,
 "alive": false,
@@ -12553,12 +12856,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -12573,19 +12880,19 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 21,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"202 pass yds",
-5
+"215 pass yds",
+6
 ],
 [
 "30-yd TD pass",
@@ -12600,36 +12907,41 @@
 -5
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Bijan Robinson",
 "team": "ATL",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"bd": [
+[
+"1-yd TD catch",
+6
+]
+],
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -12639,7 +12951,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -12658,7 +12970,7 @@
 7
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -12668,7 +12980,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -12693,7 +13005,7 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -12740,7 +13052,7 @@
 2
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -12773,19 +13085,19 @@
 0
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
-"pts": 18,
+"pts": 8,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"17 pts allowed",
+0
 ],
 [
 "4 sacks",
@@ -12796,7 +13108,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 }
 ]
@@ -12804,7 +13116,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 197,
+"total": 222,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -12813,16 +13125,16 @@
 "pos": "QB",
 "name": "C.J. Stroud",
 "team": "HOU",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"28 completions",
-13
+"30 completions",
+15
 ],
 [
-"207 pass yds",
-5
+"237 pass yds",
+8
 ],
 [
 "6-yd TD pass",
@@ -12833,19 +13145,23 @@
 -5
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -12860,7 +13176,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -12890,7 +13206,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -12913,7 +13229,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -12928,30 +13244,30 @@
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -12970,30 +13286,30 @@
 8
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -13026,7 +13342,7 @@
 3
 ]
 ],
-"game": "ATL 6 @ CLE 27 \u00b7 Q4 4:25",
+"game": "ATL 13 @ CLE 27 \u00b7 Q4 1:57",
 "on": true
 },
 {
@@ -13049,7 +13365,7 @@
 1
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 },
 {
@@ -13081,7 +13397,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 164,
+"total": 186,
 "comm": null,
 "prev": 3236,
 "alive": false,
@@ -13090,12 +13406,16 @@
 "pos": "QB",
 "name": "Jared Goff",
 "team": "DET",
-"pts": 27,
+"pts": 39,
 "comm": null,
 "bd": [
 [
-"242 pass yds",
-9
+"23 completions",
+8
+],
+[
+"282 pass yds",
+13
 ],
 [
 "3-yd TD pass",
@@ -13110,7 +13430,7 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -13127,19 +13447,19 @@
 "pos": "RB",
 "name": "Kenneth Walker",
 "team": "KC",
-"pts": 12,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"16 rushes",
-6
+"19 rushes",
+9
 ],
 [
-"60 rush yds",
-6
+"59 rush yds",
+5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -13149,53 +13469,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Kyle Monangai",
 "team": "CHI",
-"pts": 17,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"15 rushes",
-5
+"16 rushes",
+6
 ],
 [
-"60 rush yds",
-6
+"70 rush yds",
+7
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Amon-Ra St. Brown",
 "team": "DET",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
-"8 catches",
-8
+"9 catches",
+9
 ],
 [
-"77 rec yds",
-7
+"88 rec yds",
+8
 ],
 [
 "3-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -13214,7 +13534,7 @@
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -13237,14 +13557,14 @@
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Jameson Williams",
 "team": "DET",
-"pts": 27,
+"pts": 31,
 "comm": null,
 "bd": [
 [
@@ -13252,19 +13572,19 @@
 6
 ],
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"109 rec yds",
-10
+"132 rec yds",
+13
 ],
 [
 "8-yd TD catch",
 6
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -13315,7 +13635,7 @@
 1
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
@@ -13348,7 +13668,7 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
@@ -13371,7 +13691,7 @@
 0
 ]
 ],
-"game": "DEN 13 @ NYJ 15 \u00b7 Q4 13:25",
+"game": "DEN 13 @ NYJ 15 \u00b7 Q4 7:55",
 "on": true
 }
 ]
@@ -13379,7 +13699,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 195,
+"total": 207,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -13398,9 +13718,13 @@
 "pos": "QB",
 "name": "Patrick Mahomes",
 "team": "KC",
-"pts": 12,
+"pts": 21,
 "comm": null,
 "bd": [
+[
+"243 pass yds",
+9
+],
 [
 "21-yd TD pass",
 8
@@ -13414,7 +13738,7 @@
 -5
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -13431,26 +13755,31 @@
 "pos": "RB",
 "name": "Bucky Irving",
 "team": "TB",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"bd": [
+[
+"15 rushes",
+5
+]
+],
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 41,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"25 rushes",
-15
+"26 rushes",
+16
 ],
 [
-"146 rush yds",
-14
+"157 rush yds",
+15
 ],
 [
 "1-yd TD run",
@@ -13461,7 +13790,7 @@
 6
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -13484,7 +13813,7 @@
 9
 ]
 ],
-"game": "NO 35 @ CAR 42 \u00b7 Q4 12:22",
+"game": "NO 35 @ CAR 45 \u00b7 Q4 8:09",
 "on": true
 },
 {
@@ -13507,7 +13836,7 @@
 -3
 ]
 ],
-"game": "TB 21 @ BAL 23 \u00b7 Q4 11:19",
+"game": "TB 21 @ BAL 30 \u00b7 Q4 8:46",
 "on": true
 },
 {
@@ -13517,7 +13846,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -13536,30 +13865,30 @@
 8
 ]
 ],
-"game": "HOU 19 @ WAS 13 \u00b7 Q4 4:15",
+"game": "HOU 19 @ WAS 19 \u00b7 Q4 1:56",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Travis Kelce",
 "team": "KC",
-"pts": 34,
+"pts": 40,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"88 rec yds",
-15
+"100 rec yds",
+19
 ],
 [
 "21-yd TD catch",
 8
 ]
 ],
-"game": "KC 20 @ CIN 23 \u00b7 Q4 9:58",
+"game": "KC 20 @ CIN 23 \u00b7 Q4 4:08",
 "on": true
 },
 {
@@ -13578,7 +13907,7 @@
 5
 ]
 ],
-"game": "IND 27 @ PHI 0 \u00b7 Q4 3:50",
+"game": "IND 27 @ PHI 0 \u00b7 Q4 0:23",
 "on": true
 },
 {
@@ -13607,7 +13936,7 @@
 4
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 },
 {
@@ -13630,19 +13959,19 @@
 0
 ]
 ],
-"game": "CHI 26 @ MIA 20 \u00b7 Q4 12:11",
+"game": "CHI 26 @ MIA 20 \u00b7 Q4 6:55",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
-"pts": 18,
+"pts": 8,
 "comm": null,
 "bd": [
 [
-"10 pts allowed",
-10
+"17 pts allowed",
+0
 ],
 [
 "4 sacks",
@@ -13653,7 +13982,7 @@
 0
 ]
 ],
-"game": "TEN 10 @ DET 31 \u00b7 Q4 9:36",
+"game": "TEN 17 @ DET 31 \u00b7 Q4 4:41",
 "on": true
 }
 ]
@@ -13666,48 +13995,48 @@
 "live": false
 },
 {
-"t": "TB 21 @ BAL 23",
-"s": "Q4 11:19",
+"t": "TB 21 @ BAL 30",
+"s": "Q4 8:46",
 "live": true
 },
 {
 "t": "KC 20 @ CIN 23",
-"s": "Q4 9:58",
+"s": "Q4 4:08",
 "live": true
 },
 {
-"t": "HOU 19 @ WAS 13",
-"s": "Q4 4:15",
+"t": "HOU 19 @ WAS 19",
+"s": "Q4 1:56",
 "live": true
 },
 {
-"t": "ATL 6 @ CLE 27",
-"s": "Q4 4:25",
+"t": "ATL 13 @ CLE 27",
+"s": "Q4 1:57",
 "live": true
 },
 {
 "t": "DEN 13 @ NYJ 15",
-"s": "Q4 13:25",
+"s": "Q4 7:55",
 "live": true
 },
 {
 "t": "CHI 26 @ MIA 20",
-"s": "Q4 12:11",
+"s": "Q4 6:55",
 "live": true
 },
 {
 "t": "IND 27 @ PHI 0",
-"s": "Q4 3:50",
+"s": "Q4 0:23",
 "live": true
 },
 {
-"t": "NO 35 @ CAR 42",
-"s": "Q4 12:22",
+"t": "NO 35 @ CAR 45",
+"s": "Q4 8:09",
 "live": true
 },
 {
-"t": "TEN 10 @ DET 31",
-"s": "Q4 9:36",
+"t": "TEN 17 @ DET 31",
+"s": "Q4 4:41",
 "live": true
 },
 {

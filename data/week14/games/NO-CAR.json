@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q4 12:22",
+"clock": "Q4 8:09",
 "score": {
-"CAR": 42,
+"CAR": 45,
 "NO": 35
 },
 "players": {
@@ -23,8 +23,8 @@
 ]
 },
 "Bryce Young": {
-"pass_cmp": 17,
-"pass_yds": 266,
+"pass_cmp": 22,
+"pass_yds": 293,
 "rush_att": 1,
 "rush_yds": -1,
 "pass_td_lengths": [
@@ -35,8 +35,8 @@
 ]
 },
 "Chuba Hubbard": {
-"rush_att": 25,
-"rush_yds": 146,
+"rush_att": 26,
+"rush_yds": 157,
 "rec": 2,
 "rec_yds": 21,
 "rush_td_lengths": [
@@ -45,8 +45,8 @@
 ]
 },
 "Jalen Coker": {
-"rec": 4,
-"rec_yds": 63
+"rec": 8,
+"rec_yds": 90
 },
 "Tetairoa McMillan": {
 "rec": 4,
@@ -58,7 +58,9 @@
 },
 "kickers": {
 "Ryan Fitzgerald": {
-"fg_made_dist": [],
+"fg_made_dist": [
+42
+],
 "fg_missed_dist": [],
 "xp_made": 6,
 "xp_missed": 0
