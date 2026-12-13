@@ -1,23 +1,24 @@
 {
 "status": "live",
-"clock": "Q3 14:26",
+"clock": "Q3 12:29",
 "score": {
 "MIA": 13,
-"CHI": 19
+"CHI": 26
 },
 "players": {
 "Caleb Williams": {
-"pass_cmp": 9,
-"pass_yds": 114,
+"pass_cmp": 10,
+"pass_yds": 172,
 "rush_att": 1,
 "rush_yds": 12,
 "pass_td_lengths": [
-30
+30,
+58
 ]
 },
 "Kyle Monangai": {
-"rush_att": 11,
-"rush_yds": 43,
+"rush_att": 12,
+"rush_yds": 47,
 "rec": 1,
 "rec_yds": 10,
 "rush_td_lengths": [
@@ -36,7 +37,7 @@
 43
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 1
 }
 },

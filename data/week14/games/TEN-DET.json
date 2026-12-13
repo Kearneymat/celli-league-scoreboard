@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 14:23",
+"clock": "Q3 9:37",
 "score": {
-"DET": 17,
+"DET": 24,
 "TEN": 10
 },
 "players": {
 "Cam Ward": {
-"pass_cmp": 16,
-"pass_yds": 101,
+"pass_cmp": 17,
+"pass_yds": 106,
 "rush_att": 4,
 "rush_yds": 24,
 "pass_td_lengths": [
@@ -18,8 +18,8 @@
 "Tony Pollard": {
 "rush_att": 10,
 "rush_yds": 23,
-"rec": 3,
-"rec_yds": 7
+"rec": 4,
+"rec_yds": 12
 },
 "Carnell Tate": {
 "rec": 4,
@@ -29,26 +29,30 @@
 ]
 },
 "Jared Goff": {
-"pass_cmp": 11,
-"pass_yds": 140,
+"pass_cmp": 14,
+"pass_yds": 174,
 "rush_att": 2,
 "rush_yds": 2,
 "rush_td_lengths": [
 1
 ],
 "pass_td_lengths": [
-3
+3,
+8
 ]
 },
 "Sione Vaki": {
-"rush_att": 6,
-"rush_yds": 34,
-"rec": 1,
-"rec_yds": -1
+"rush_att": 7,
+"rush_yds": 36,
+"rec": 2,
+"rec_yds": 8
 },
 "Jameson Williams": {
-"rec": 2,
-"rec_yds": 62
+"rec": 3,
+"rec_yds": 70,
+"rec_td_lengths": [
+8
+]
 },
 "Amon-Ra St. Brown": {
 "rec": 6,
@@ -58,8 +62,8 @@
 ]
 },
 "Sam LaPorta": {
-"rec": 1,
-"rec_yds": 4
+"rec": 2,
+"rec_yds": 21
 }
 },
 "kickers": {
@@ -76,7 +80,7 @@
 58
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },

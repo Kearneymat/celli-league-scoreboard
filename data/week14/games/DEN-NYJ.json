@@ -1,14 +1,15 @@
 {
 "status": "live",
-"clock": "Q3 13:45",
+"clock": "Q3 9:35",
 "score": {
 "NYJ": 9,
 "DEN": 10
 },
 "players": {
 "Bo Nix": {
-"pass_cmp": 10,
-"pass_yds": 121,
+"pass_cmp": 11,
+"pass_yds": 131,
+"int": 1,
 "rush_att": 2,
 "rush_yds": 6,
 "pass_td_lengths": [
@@ -16,8 +17,8 @@
 ]
 },
 "Jonah Coleman": {
-"rush_att": 8,
-"rush_yds": 24,
+"rush_att": 9,
+"rush_yds": 28,
 "rec": 1
 },
 "Jaylen Waddle": {
@@ -64,7 +65,7 @@
 },
 "NYJ": {
 "sacks": 2,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
