@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q2 12:48",
+"clock": "Q2 6:20",
 "score": {
 "SEA": 10,
 "NYG": 7
@@ -34,7 +34,9 @@
 "kickers": {
 "Dominik Zvada": {
 "fg_made_dist": [],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+47
+],
 "xp_made": 1,
 "xp_missed": 0
 },
@@ -56,7 +58,7 @@
 "def_st_td_lengths": []
 },
 "SEA": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
