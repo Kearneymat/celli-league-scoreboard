@@ -1,14 +1,16 @@
 {
 "status": "live",
-"clock": "Q1 4:36",
+"clock": "Q1 1:37",
 "score": {
 "MIA": 3,
-"CHI": 9
+"CHI": 10
 },
 "players": {
 "Caleb Williams": {
-"pass_cmp": 5,
-"pass_yds": 91,
+"pass_cmp": 6,
+"pass_yds": 94,
+"rush_att": 1,
+"rush_yds": 12,
 "pass_td_lengths": [
 30
 ]
@@ -28,13 +30,13 @@
 41
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
 "defenses": {
 "CHI": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
