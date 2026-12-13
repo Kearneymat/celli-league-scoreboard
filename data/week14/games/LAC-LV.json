@@ -1,24 +1,27 @@
 {
 "status": "live",
-"clock": "Q2 9:48",
+"clock": "Q2 7:10",
 "score": {
 "LV": 6,
-"LAC": 14
+"LAC": 21
 },
 "players": {
 "Justin Herbert": {
 "pass_cmp": 8,
 "pass_yds": 151,
-"rush_att": 2,
-"rush_yds": 34,
+"rush_att": 3,
+"rush_yds": 35,
 "pass_td_lengths": [
 19,
 70
+],
+"rush_td_lengths": [
+1
 ]
 },
 "Omarion Hampton": {
-"rush_att": 6,
-"rush_yds": 26
+"rush_att": 8,
+"rush_yds": 30
 },
 "Ladd McConkey": {
 "rec": 2,
@@ -32,8 +35,8 @@
 "rec_yds": 24
 },
 "Fernando Mendoza": {
-"pass_cmp": 3,
-"pass_yds": 36,
+"pass_cmp": 4,
+"pass_yds": 37,
 "rush_att": 1,
 "rush_yds": 9
 },
@@ -52,7 +55,7 @@
 "Cameron Dicker": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 },
 "Matt Gay": {
