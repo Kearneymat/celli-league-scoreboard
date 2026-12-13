@@ -19,7 +19,7 @@ For EACH game you are told to update:
  "kickers":{"<name>":{"fg_made_dist":[..],"fg_missed_dist":[..],"miss_label":{"45":"40-49 yd"},"xp_made":n,"xp_missed":n}},
  "defenses":{"AWAY":{"sacks":n,"int":n,"fum_rec":n,"safeties":n,"def_st_td_lengths":[..]},"HOME":{...}}}
    - pass_td_lengths for the QB = yardage of each TD pass he threw (from scoring plays). rec_td_lengths/rush_td_lengths likewise.
-   - two_pt: credit the player who scored (runner/receiver) for a successful 2-pt conversion.
+   - two_pt: credit the player who scored (runner/receiver) for a successful 2-pt conversion, AND the passer on a 2-pt pass (league rule from Week 14).
    - fl: fumbles LOST only. Team lost_fumbles is in team_stats; attribute to the player if CBS/play-by-play shows who; if a needed player may have lost one but you can't tell, say so in your reply.
    - Missed FG with unknown exact distance: use the bucket midpoint (20-29 -> 25, 30-39 -> 35, 40-49 -> 45, 50+ -> 55) and set miss_label.
    - Return/defensive TDs by a team's defense or special teams go in that team's def_st_td_lengths.

@@ -62,6 +62,11 @@ for key, g in json.load(open(f)).items():
         r = P(m.group(1), tm) if m else None
         if r is not None: r['two_pt'] = r.get('two_pt', 0) + 1
         elif not m: print('2PT unparsed', key, txt)
+        # league rule (Joe, Wk14): the passer on a 2-pt conversion pass also gets 2
+        q = re.search(r'\(([^()]*?) Pass to .*? for Two-Point', txt)
+        if q:
+            r2 = P(q.group(1), tm)
+            if r2 is not None: r2['two_pt'] = r2.get('two_pt', 0) + 1
     if g.get('dst'): print('DEF/ST TD', key, g['dst'])
     json.dump(out, open(f'{R}/data/week{N}/games/{key}.json', 'w'), indent=0)
     print(key, g['status'], g['clock'], g['score'], len(out['players']), 'players')
