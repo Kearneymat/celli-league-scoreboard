@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 1:35",
+"clock": "Q4 13:25",
 "score": {
 "NYJ": 15,
-"DEN": 10
+"DEN": 13
 },
 "players": {
 "Bo Nix": {
-"pass_cmp": 12,
-"pass_yds": 137,
+"pass_cmp": 14,
+"pass_yds": 174,
 "int": 1,
 "rush_att": 3,
 "rush_yds": 7,
@@ -17,26 +17,27 @@
 ]
 },
 "Jonah Coleman": {
-"rush_att": 10,
+"rush_att": 11,
 "rush_yds": 31,
 "rec": 1
+},
+"Pat Bryant": {
+"rec": 2,
+"rec_yds": 53,
+"rec_td_lengths": [
+20
+]
 },
 "Jaylen Waddle": {
 "rec": 3,
 "rec_yds": 36
-},
-"Pat Bryant": {
-"rec": 1,
-"rec_yds": 20,
-"rec_td_lengths": [
-20
-]
 }
 },
 "kickers": {
 "Wil Lutz": {
 "fg_made_dist": [
-36
+36,
+38
 ],
 "fg_missed_dist": [],
 "xp_made": 1,

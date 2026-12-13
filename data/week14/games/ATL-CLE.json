@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q4 12:10",
+"clock": "Q4 4:25",
 "score": {
-"CLE": 24,
+"CLE": 27,
 "ATL": 6
 },
 "players": {
@@ -20,8 +20,8 @@
 ]
 },
 "Shedeur Sanders": {
-"pass_cmp": 29,
-"pass_yds": 224,
+"pass_cmp": 30,
+"pass_yds": 235,
 "rush_att": 4,
 "rush_yds": 23,
 "pass_td_lengths": [
@@ -29,14 +29,14 @@
 ]
 },
 "Dylan Sampson": {
-"rush_att": 9,
+"rush_att": 10,
 "rush_yds": 45,
 "rec": 6,
 "rec_yds": 56
 },
 "Harold Fannin": {
-"rec": 5,
-"rec_yds": 34,
+"rec": 6,
+"rec_yds": 45,
 "rec_td_lengths": [
 4
 ]
@@ -45,7 +45,8 @@
 "kickers": {
 "Andre Szmyt": {
 "fg_made_dist": [
-32
+32,
+50
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
