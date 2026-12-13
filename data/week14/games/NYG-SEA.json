@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 9:49",
 "score": {
-"SEA": 17,
+"SEA": 24,
 "NYG": 10
 },
 "players": {
@@ -14,17 +14,20 @@
 ]
 },
 "Zach Charbonnet": {
-"rush_att": 12,
-"rush_yds": 45,
-"rec": 1,
-"rec_yds": 6,
+"rush_att": 15,
+"rush_yds": 57,
+"rec": 2,
+"rec_yds": 24,
 "rec_td_lengths": [
 6
 ]
 },
 "Jaxon Smith-Njigba": {
-"rec": 1,
-"rec_yds": 17
+"rec": 4,
+"rec_yds": 49,
+"rec_td_lengths": [
+11
+]
 },
 "AJ Barner": {
 "rec": 1,
@@ -47,7 +50,7 @@
 30
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
