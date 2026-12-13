@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 234,
+"total": 248,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -61,7 +61,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -202,10 +202,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -250,7 +259,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -302,7 +311,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 156,
+"total": 176,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -369,7 +378,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -379,7 +388,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -442,10 +451,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -492,7 +510,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -502,9 +520,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -548,7 +570,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 259,
+"total": 265,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -784,7 +806,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -794,9 +816,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -829,7 +855,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -841,7 +867,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -1038,7 +1064,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -1181,7 +1207,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1292,7 +1318,7 @@
 7
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -1435,7 +1461,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -1447,7 +1473,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -1455,7 +1481,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 308,
+"total": 314,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -1580,7 +1606,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -1698,7 +1724,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -1708,9 +1734,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -1725,7 +1755,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -1770,7 +1800,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -1778,7 +1808,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 335,
+"total": 341,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -2047,7 +2077,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -2057,9 +2087,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -2104,7 +2138,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -2112,7 +2146,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 295,
+"total": 309,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -2225,7 +2259,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2276,7 +2310,7 @@
 7
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -2301,10 +2335,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -2477,7 +2520,7 @@
 6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -2544,7 +2587,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -2680,7 +2723,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -2905,7 +2948,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3034,7 +3077,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 249,
+"total": 255,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -3107,7 +3150,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -3166,7 +3209,7 @@
 7
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -3280,7 +3323,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -3290,9 +3333,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -3325,7 +3372,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -3337,7 +3384,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -3661,7 +3708,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 192,
+"total": 206,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -3808,10 +3855,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -3914,7 +3970,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -4035,7 +4091,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4059,7 +4115,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4109,7 +4165,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4202,7 +4258,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 270,
+"total": 276,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -4281,7 +4337,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -4417,7 +4473,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -4427,9 +4483,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -4492,7 +4552,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -4504,7 +4564,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -4512,7 +4572,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 326,
+"total": 340,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -4714,10 +4774,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -4831,7 +4900,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 231,
+"total": 245,
 "comm": null,
 "prev": 3727,
 "alive": true,
@@ -4865,7 +4934,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -4996,10 +5065,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -5129,7 +5207,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 249,
+"total": 263,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -5208,7 +5286,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5334,10 +5412,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -5418,7 +5505,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -5430,7 +5517,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -5694,7 +5781,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -5724,7 +5811,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 211,
+"total": 225,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -5827,7 +5914,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -5903,10 +5990,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -5967,7 +6063,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -5979,7 +6075,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6291,7 +6387,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 256,
+"total": 270,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -6480,17 +6576,26 @@
 7
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -6550,7 +6655,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -6562,7 +6667,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6592,7 +6697,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 248,
+"total": 254,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -6701,7 +6806,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6711,7 +6816,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -6808,7 +6913,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -6818,9 +6923,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -6895,7 +7004,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -6903,7 +7012,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 139,
+"total": 140,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -6976,7 +7085,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7072,7 +7181,7 @@
 "pos": "K",
 "name": "Jason Myers",
 "team": "SEA",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -7080,11 +7189,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7127,7 +7236,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -7139,7 +7248,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -7308,7 +7417,7 @@
 7
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -7606,7 +7715,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -7652,7 +7761,7 @@
 7
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -7757,7 +7866,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -7769,7 +7878,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -7777,7 +7886,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 197,
+"total": 217,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -7819,7 +7928,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -7943,10 +8052,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -7985,7 +8103,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -7995,9 +8113,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -8042,7 +8164,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -8050,7 +8172,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 146,
+"total": 160,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -8062,7 +8184,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -8219,10 +8341,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -8237,7 +8368,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -8374,7 +8505,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -8561,7 +8692,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -8573,7 +8704,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -8895,7 +9026,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 172,
+"total": 186,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -9006,7 +9137,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9050,10 +9181,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -9156,7 +9296,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 273,
+"total": 287,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -9300,7 +9440,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9338,10 +9478,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -9574,7 +9723,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9901,7 +10050,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -9911,7 +10060,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10060,7 +10209,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -10072,7 +10221,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10175,7 +10324,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10215,7 +10364,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -10239,7 +10388,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10376,7 +10525,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -10388,7 +10537,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -10396,7 +10545,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 285,
+"total": 291,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -10632,7 +10781,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -10642,9 +10791,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -10659,7 +10812,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -10791,7 +10944,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -10943,7 +11096,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -11006,7 +11159,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -11014,7 +11167,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 236,
+"total": 250,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -11109,7 +11262,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -11213,10 +11366,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -11256,7 +11418,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -11301,7 +11463,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -11309,7 +11471,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 166,
+"total": 169,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -11507,9 +11669,13 @@
 "pos": "K",
 "name": "Dominik Zvada",
 "team": "NYG",
-"pts": -2,
+"pts": 1,
 "comm": null,
 "bd": [
+[
+"25-yd FG",
+3
+],
 [
 "missed 47-yd FG",
 -3
@@ -11519,7 +11685,7 @@
 1
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -11665,7 +11831,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -11878,7 +12044,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 195,
+"total": 196,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -12042,7 +12208,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -12089,14 +12255,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Myers",
 "team": "SEA",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
@@ -12104,11 +12270,11 @@
 6
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -12476,7 +12642,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -12561,7 +12727,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -12704,7 +12870,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -12712,7 +12878,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 203,
+"total": 209,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -12813,7 +12979,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -12929,14 +13095,14 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -12946,9 +13112,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -13471,7 +13641,7 @@
 7
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -13508,7 +13678,7 @@
 3
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -13571,7 +13741,7 @@
 0
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 }
 ]
@@ -13860,7 +14030,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 262,
+"total": 276,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -13933,7 +14103,7 @@
 6
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -13943,7 +14113,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -14057,10 +14227,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 14,
 "comm": null,
-"bd": [],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"55 rec yds",
+9
+]
+],
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -14133,7 +14312,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -14145,7 +14324,7 @@
 0
 ]
 ],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 }
 ]
@@ -14361,7 +14540,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 7 @ SEA 16 \u00b7 Q2 0:57",
+"game": "NYG 10 @ SEA 17 \u00b7 Halftime",
 "on": true
 },
 {
@@ -14453,7 +14632,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 243,
+"total": 249,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -14506,11 +14685,11 @@
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"51 rush yds",
 5
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -14672,7 +14851,7 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 12,
+"pts": 18,
 "comm": null,
 "bd": [
 [
@@ -14682,9 +14861,13 @@
 [
 "37-yd FG",
 6
+],
+[
+"34-yd FG",
+6
 ]
 ],
-"game": "LAC 21 @ LV 6 \u00b7 Halftime",
+"game": "LAC 21 @ LV 9 \u00b7 Q3 11:14",
 "on": true
 },
 {
@@ -14804,13 +14987,13 @@
 "live": false
 },
 {
-"t": "LAC 21 @ LV 6",
-"s": "Halftime",
+"t": "LAC 21 @ LV 9",
+"s": "Q3 11:14",
 "live": true
 },
 {
-"t": "NYG 7 @ SEA 16",
-"s": "Q2 0:57",
+"t": "NYG 10 @ SEA 17",
+"s": "Halftime",
 "live": true
 },
 {

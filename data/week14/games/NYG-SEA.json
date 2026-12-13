@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 0:57",
+"clock": "Halftime",
 "score": {
-"SEA": 16,
-"NYG": 7
+"SEA": 17,
+"NYG": 10
 },
 "players": {
 "Isaiah Likely": {
@@ -33,7 +33,9 @@
 },
 "kickers": {
 "Dominik Zvada": {
-"fg_made_dist": [],
+"fg_made_dist": [
+25
+],
 "fg_missed_dist": [
 47
 ],
@@ -45,7 +47,7 @@
 30
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
