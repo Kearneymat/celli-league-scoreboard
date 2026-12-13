@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q4 4:08",
+"clock": "Q4 2:00",
 "score": {
 "CIN": 23,
 "KC": 20
@@ -9,7 +9,7 @@
 "Patrick Mahomes": {
 "pass_cmp": 19,
 "pass_yds": 243,
-"int": 1,
+"int": 2,
 "rush_att": 4,
 "rush_yds": 22,
 "pass_td_lengths": [
@@ -38,13 +38,13 @@
 "rec": 7,
 "rec_yds": 80
 },
+"Tee Higgins": {
+"rec": 3,
+"rec_yds": 46
+},
 "Mike Gesicki": {
 "rec": 2,
 "rec_yds": 39
-},
-"Tee Higgins": {
-"rec": 2,
-"rec_yds": 34
 }
 },
 "kickers": {
@@ -68,7 +68,7 @@
 },
 "CIN": {
 "sacks": 1,
-"int": 1,
+"int": 2,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []

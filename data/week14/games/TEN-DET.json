@@ -1,39 +1,43 @@
 {
 "status": "live",
-"clock": "Q4 4:41",
+"clock": "Q4 1:49",
 "score": {
 "DET": 31,
-"TEN": 17
+"TEN": 24
 },
 "players": {
 "Cam Ward": {
-"pass_cmp": 25,
-"pass_yds": 182,
+"pass_cmp": 29,
+"pass_yds": 256,
 "rush_att": 5,
 "rush_yds": 33,
 "pass_td_lengths": [
-3
+3,
+4
 ]
 },
 "Tony Pollard": {
-"rush_att": 16,
-"rush_yds": 52,
-"rec": 4,
-"rec_yds": 12,
+"rush_att": 18,
+"rush_yds": 62,
+"rec": 5,
+"rec_yds": 16,
 "rush_td_lengths": [
+4
+],
+"rec_td_lengths": [
 4
 ]
 },
 "Carnell Tate": {
-"rec": 5,
-"rec_yds": 54,
+"rec": 6,
+"rec_yds": 112,
 "rec_td_lengths": [
 3
 ]
 },
 "Jared Goff": {
-"pass_cmp": 23,
-"pass_yds": 282,
+"pass_cmp": 24,
+"pass_yds": 286,
 "rush_att": 3,
 "rush_yds": 4,
 "rush_td_lengths": [
@@ -63,8 +67,8 @@
 ]
 },
 "Amon-Ra St. Brown": {
-"rec": 9,
-"rec_yds": 88,
+"rec": 10,
+"rec_yds": 92,
 "rec_td_lengths": [
 3
 ]
@@ -80,7 +84,7 @@
 31
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 },
 "Jake Bates": {
