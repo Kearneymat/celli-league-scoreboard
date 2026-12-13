@@ -1,25 +1,27 @@
 {
 "status": "live",
-"clock": "Q2 2:58",
+"clock": "Q2 0:14",
 "score": {
-"CIN": 10,
+"CIN": 13,
 "KC": 3
 },
 "players": {
 "Patrick Mahomes": {
-"pass_cmp": 5,
-"pass_yds": 27,
-"int": 1
+"pass_cmp": 8,
+"pass_yds": 60,
+"int": 1,
+"rush_att": 1,
+"rush_yds": 8
 },
 "Kenneth Walker": {
-"rush_att": 9,
-"rush_yds": 41,
-"rec": 2,
-"rec_yds": -3
+"rush_att": 11,
+"rush_yds": 48,
+"rec": 3,
+"rec_yds": 16
 },
 "Travis Kelce": {
-"rec": 2,
-"rec_yds": 27
+"rec": 3,
+"rec_yds": 34
 },
 "Josh Downs": {},
 "Ja'Marr Chase": {
