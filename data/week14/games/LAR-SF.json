@@ -1,0 +1,41 @@
+{
+"status": "live",
+"clock": "Q1 9:55",
+"score": {
+"SF": 0,
+"LAR": 0
+},
+"players": {
+"Blake Corum": {
+"rush_att": 4,
+"rush_yds": 65
+},
+"Brock Purdy": {
+"pass_cmp": 1,
+"pass_yds": 7
+},
+"Christian McCaffrey": {
+"rush_att": 1,
+"rush_yds": -1
+},
+"Mike Evans": {}
+},
+"kickers": {},
+"defenses": {
+"LAR": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"SF": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

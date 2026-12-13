@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 226,
+"total": 233,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -53,11 +53,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -200,7 +205,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -237,15 +242,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -297,7 +302,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 138,
+"total": 150,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -356,11 +361,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -369,7 +379,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -425,8 +435,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -435,7 +445,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -482,10 +492,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -529,7 +544,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 233,
+"total": 261,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -765,10 +780,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -797,11 +817,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
@@ -956,8 +989,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "WR",
@@ -997,7 +1030,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -1103,7 +1136,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 243,
+"total": 271,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -1132,11 +1165,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -1246,7 +1284,7 @@
 7
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -1385,18 +1423,31 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 296,
+"total": 304,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -1513,11 +1564,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -1634,25 +1690,30 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -1681,19 +1742,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -1701,7 +1762,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 331,
+"total": 332,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -1970,10 +2031,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -2002,19 +2068,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -2022,7 +2088,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 289,
+"total": 295,
 "comm": null,
 "prev": 3744,
 "alive": true,
@@ -2127,11 +2193,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -2181,7 +2252,7 @@
 7
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -2209,7 +2280,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -2323,7 +2394,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 214,
+"total": 227,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -2358,15 +2429,19 @@
 "pos": "QB",
 "name": "Justin Herbert",
 "team": "LAC",
-"pts": 7,
+"pts": 19,
 "comm": null,
 "bd": [
 [
 "19-yd TD pass",
 7
+],
+[
+"70-yd TD pass",
+12
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -2433,8 +2508,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -2487,8 +2562,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -2497,8 +2572,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -2556,15 +2631,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -2658,8 +2733,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -2738,8 +2813,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "WR",
@@ -2780,8 +2855,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "TE",
@@ -2826,8 +2901,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "K",
@@ -2900,7 +2975,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 217,
+"total": 251,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -2965,11 +3040,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -3027,7 +3107,7 @@
 7
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -3141,10 +3221,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -3173,11 +3258,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
@@ -3372,8 +3470,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -3496,7 +3594,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 200,
+"total": 195,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -3646,7 +3744,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -3733,19 +3831,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -3753,7 +3851,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 247,
+"total": 253,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -3821,8 +3919,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -3858,11 +3956,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -3885,8 +3988,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -3935,8 +4038,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "TE",
@@ -4028,7 +4131,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 238,
+"total": 272,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -4099,11 +4202,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -4238,10 +4346,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -4300,11 +4413,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
@@ -4516,7 +4642,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -4664,7 +4790,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -4798,7 +4924,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -4928,7 +5054,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 229,
+"total": 257,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -4999,11 +5125,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -5131,7 +5262,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -5208,18 +5339,31 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
 {
 "owner": "Kearney",
 "champ": false,
-"total": 190,
+"total": 185,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -5400,8 +5544,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -5428,8 +5572,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "K",
@@ -5445,19 +5589,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -5487,7 +5631,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 191,
+"total": 219,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -5582,11 +5726,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -5664,7 +5813,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -5721,11 +5870,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6036,7 +6198,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 242,
+"total": 264,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -6225,7 +6387,7 @@
 7
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -6235,7 +6397,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -6291,11 +6453,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6324,7 +6499,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 238,
+"total": 245,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -6425,11 +6600,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -6438,8 +6618,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -6535,10 +6715,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -6597,19 +6782,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -6617,7 +6802,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 105,
+"total": 134,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -6682,11 +6867,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -6755,8 +6945,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -6776,11 +6966,16 @@
 "pos": "K",
 "name": "Jason Myers",
 "team": "SEA",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "K",
@@ -6818,11 +7013,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
@@ -6990,7 +7198,7 @@
 7
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7166,7 +7374,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 222,
+"total": 244,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -7288,8 +7496,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -7334,7 +7542,7 @@
 7
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7435,18 +7643,31 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
 {
 "owner": "Bronson",
 "champ": false,
-"total": 193,
+"total": 194,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -7488,7 +7709,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7615,7 +7836,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7654,10 +7875,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7686,19 +7912,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -7706,7 +7932,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 131,
+"total": 132,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -7718,7 +7944,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7728,8 +7954,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -7869,22 +8095,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -7934,7 +8160,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 218,
+"total": 246,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -8013,11 +8239,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -8143,8 +8374,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "K",
@@ -8190,11 +8421,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
@@ -8213,8 +8457,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "QB",
@@ -8369,8 +8613,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -8379,8 +8623,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -8501,7 +8745,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 150,
+"total": 156,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -8554,11 +8798,16 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"65 rush yds",
+6
+]
+],
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -8607,8 +8856,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -8654,7 +8903,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -8674,8 +8923,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "K",
@@ -8892,8 +9141,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -8933,7 +9182,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -9067,7 +9316,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 244,
+"total": 250,
 "comm": null,
 "prev": 3394,
 "alive": false,
@@ -9158,11 +9407,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -9383,7 +9637,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 241,
+"total": 269,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -9480,11 +9734,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -9493,8 +9752,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -9638,11 +9897,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "DEF",
@@ -9671,7 +9943,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 246,
+"total": 274,
 "comm": null,
 "prev": 3615,
 "alive": false,
@@ -9736,11 +10008,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -9779,7 +10056,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -9803,8 +10080,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -9936,18 +10213,31 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 264,
+"total": 271,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -10171,32 +10461,37 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -10248,7 +10543,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 234,
+"total": 236,
 "comm": null,
 "prev": 3804,
 "alive": false,
@@ -10290,8 +10585,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -10311,11 +10606,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -10458,15 +10758,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -10513,19 +10813,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -10533,7 +10833,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 229,
+"total": 231,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -10620,11 +10920,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -10730,7 +11035,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -10740,8 +11045,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "K",
@@ -10757,15 +11062,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -10794,19 +11099,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -10852,8 +11157,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -10862,8 +11167,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -11006,8 +11311,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "K",
@@ -11080,7 +11385,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 186,
+"total": 198,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -11129,21 +11434,31 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"65 rush yds",
+6
+]
+],
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -11355,7 +11670,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 188,
+"total": 189,
 "comm": null,
 "prev": 3576,
 "alive": false,
@@ -11519,8 +11834,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -11566,18 +11881,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "K",
 "name": "Jason Myers",
 "team": "SEA",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "K",
@@ -11800,8 +12120,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -11906,7 +12226,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 197,
+"total": 198,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -11944,7 +12264,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -12011,11 +12331,16 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"65 rush yds",
+6
+]
+],
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "WR",
@@ -12024,8 +12349,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -12151,19 +12476,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -12171,7 +12496,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 176,
+"total": 189,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -12264,11 +12589,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "WR",
@@ -12345,8 +12675,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -12370,25 +12700,30 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -12708,7 +13043,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 186,
+"total": 182,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -12746,8 +13081,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -12848,8 +13183,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "WR",
@@ -12889,8 +13224,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "TE",
@@ -12918,15 +13253,15 @@
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
-"pts": 1,
+"pts": 2,
 "comm": null,
 "bd": [
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -12973,19 +13308,19 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": 10,
+"pts": 5,
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
-10
+"14 pts allowed",
+5
 ],
 [
 "Trailing",
 0
 ]
 ],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 }
 ]
@@ -13138,8 +13473,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "WR",
@@ -13162,8 +13497,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "TE",
@@ -13208,8 +13543,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "DEF",
@@ -13260,7 +13595,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 242,
+"total": 270,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -13325,11 +13660,16 @@
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"5-yd TD catch",
+6
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "RB",
@@ -13338,7 +13678,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -13455,7 +13795,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -13524,11 +13864,24 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 }
 ]
 },
@@ -13577,8 +13930,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR @ SF \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "LAR 0 @ SF 0 \u00b7 Q1 9:55",
+"on": true
 },
 {
 "pos": "RB",
@@ -13734,8 +14087,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG @ SEA \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "NYG 0 @ SEA 7 \u00b7 Q1 8:12",
+"on": true
 },
 {
 "pos": "K",
@@ -13826,7 +14179,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 226,
+"total": 232,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -13878,7 +14231,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -14040,10 +14393,15 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "LAC 7 @ LV 0 \u00b7 Q1 4:12",
+"bd": [
+[
+"38-yd FG",
+6
+]
+],
+"game": "LAC 14 @ LV 3 \u00b7 Q1 2:17",
 "on": true
 },
 {
@@ -14163,19 +14521,19 @@
 "live": false
 },
 {
-"t": "LAC 7 @ LV 0",
-"s": "Q1 4:12",
+"t": "LAC 14 @ LV 3",
+"s": "Q1 2:17",
 "live": true
 },
 {
-"t": "NYG @ SEA",
-"s": "Sun 4:25 ET",
-"live": false
+"t": "NYG 0 @ SEA 7",
+"s": "Q1 8:12",
+"live": true
 },
 {
-"t": "LAR @ SF",
-"s": "Sun 4:25 ET",
-"live": false
+"t": "LAR 0 @ SF 0",
+"s": "Q1 9:55",
+"live": true
 },
 {
 "t": "BUF @ GB",
