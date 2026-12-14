@@ -1,0 +1,50 @@
+{
+"status": "live",
+"clock": "Q1 12:51",
+"score": {
+"GB": 3,
+"BUF": 0
+},
+"players": {
+"James Cook": {
+"rush_att": 1,
+"rush_yds": 3
+},
+"Jordan Love": {
+"pass_cmp": 1,
+"pass_yds": 18
+},
+"Tucker Kraft": {
+"rec": 1,
+"rec_yds": 18
+},
+"Christian Watson": {}
+},
+"kickers": {
+"Trey Smack": {
+"fg_made_dist": [
+33
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"BUF": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"GB": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 1,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}
