@@ -1,15 +1,15 @@
 {
-"status": "live",
-"clock": "Q4 4:01",
+"status": "final",
+"clock": "Final",
 "score": {
 "GB": 37,
-"BUF": 34
+"BUF": 40
 },
 "src": "Sportradar",
 "players": {
 "Josh Allen": {
-"pass_cmp": 26,
-"pass_yds": 232,
+"pass_cmp": 28,
+"pass_yds": 256,
 "pass_td_lengths": [
 13,
 5,
@@ -17,12 +17,15 @@
 10
 ],
 "int": 1,
-"rush_att": 5,
-"rush_yds": 35
+"rush_att": 9,
+"rush_yds": 49,
+"rush_td_lengths": [
+1
+]
 },
 "James Cook": {
-"rush_att": 13,
-"rush_yds": 92,
+"rush_att": 14,
+"rush_yds": 96,
 "rush_td_lengths": [
 34
 ],
@@ -37,8 +40,8 @@
 "rec_yds": 38
 },
 "Jordan Love": {
-"pass_cmp": 24,
-"pass_yds": 259,
+"pass_cmp": 25,
+"pass_yds": 282,
 "pass_td_lengths": [
 38,
 9,
@@ -87,7 +90,7 @@
 },
 "defenses": {
 "GB": {
-"sacks": 0,
+"sacks": 1,
 "int": 1,
 "fum_rec": 1,
 "safeties": 0,
