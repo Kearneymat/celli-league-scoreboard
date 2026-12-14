@@ -1,27 +1,28 @@
 {
 "status": "live",
-"clock": "Q4 8:57",
+"clock": "Q4 4:01",
 "score": {
 "GB": 37,
-"BUF": 27
+"BUF": 34
 },
 "src": "Sportradar",
 "players": {
 "Josh Allen": {
-"pass_cmp": 24,
-"pass_yds": 207,
+"pass_cmp": 26,
+"pass_yds": 232,
 "pass_td_lengths": [
 13,
 5,
-9
+9,
+10
 ],
 "int": 1,
-"rush_att": 3,
-"rush_yds": 12
+"rush_att": 5,
+"rush_yds": 35
 },
 "James Cook": {
-"rush_att": 12,
-"rush_yds": 90,
+"rush_att": 13,
+"rush_yds": 92,
 "rush_td_lengths": [
 34
 ],
@@ -32,12 +33,12 @@
 ]
 },
 "Dalton Kincaid": {
-"rec": 3,
-"rec_yds": 24
+"rec": 4,
+"rec_yds": 38
 },
 "Jordan Love": {
-"pass_cmp": 23,
-"pass_yds": 252,
+"pass_cmp": 24,
+"pass_yds": 259,
 "pass_td_lengths": [
 38,
 9,
