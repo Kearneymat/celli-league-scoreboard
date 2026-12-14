@@ -1,15 +1,15 @@
 {
 "status": "live",
-"clock": "Q3 1:13",
+"clock": "Q4 8:57",
 "score": {
-"GB": 30,
+"GB": 37,
 "BUF": 27
 },
 "src": "Sportradar",
 "players": {
 "Josh Allen": {
-"pass_cmp": 21,
-"pass_yds": 194,
+"pass_cmp": 24,
+"pass_yds": 207,
 "pass_td_lengths": [
 13,
 5,
@@ -25,8 +25,8 @@
 "rush_td_lengths": [
 34
 ],
-"rec": 1,
-"rec_yds": 13,
+"rec": 3,
+"rec_yds": 21,
 "rec_td_lengths": [
 13
 ]
@@ -36,11 +36,12 @@
 "rec_yds": 24
 },
 "Jordan Love": {
-"pass_cmp": 18,
-"pass_yds": 191,
+"pass_cmp": 23,
+"pass_yds": 252,
 "pass_td_lengths": [
 38,
-9
+9,
+30
 ],
 "rush_att": 2,
 "rush_yds": 0,
@@ -49,10 +50,11 @@
 ]
 },
 "Matthew Golden": {
-"rec": 3,
-"rec_yds": 64,
+"rec": 4,
+"rec_yds": 94,
 "rec_td_lengths": [
-38
+38,
+30
 ]
 },
 "Tucker Kraft": {
@@ -60,8 +62,8 @@
 "rec_yds": 47
 },
 "Christian Watson": {
-"rec": 3,
-"rec_yds": 22,
+"rec": 6,
+"rec_yds": 48,
 "rec_td_lengths": [
 9
 ]
@@ -78,7 +80,7 @@
 "miss_label": {
 "55": "50+ yd"
 },
-"xp_made": 3,
+"xp_made": 4,
 "xp_missed": 1
 }
 },

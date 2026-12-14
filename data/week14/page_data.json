@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 291,
+"total": 324,
 "comm": null,
 "prev": 4111,
 "alive": true,
@@ -13,9 +13,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -25,11 +33,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -162,15 +174,19 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"6 catches",
+6
+],
 [
 "9-yd TD catch",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -334,7 +350,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 282,
+"total": 321,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -373,9 +389,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -385,11 +409,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -412,7 +440,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -485,19 +513,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -657,7 +689,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 331,
+"total": 343,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -738,7 +770,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -789,19 +821,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -1292,7 +1328,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 347,
+"total": 382,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -1301,12 +1337,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -1325,16 +1365,24 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -1344,11 +1392,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -1997,7 +2049,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 351,
+"total": 363,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -2202,19 +2254,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -3840,7 +3896,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -3948,7 +4004,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -4040,7 +4096,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 253,
+"total": 292,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -4049,9 +4105,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -4061,11 +4125,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -4114,7 +4182,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -4203,19 +4271,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -4661,7 +4733,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 352,
+"total": 391,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -4670,9 +4742,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -4682,11 +4762,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -4819,19 +4903,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -5014,7 +5102,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 355,
+"total": 367,
 "comm": null,
 "prev": 3622,
 "alive": true,
@@ -5149,19 +5237,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -5463,7 +5555,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -5673,7 +5765,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 330,
+"total": 369,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -5712,9 +5804,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -5724,11 +5824,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -5818,19 +5922,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -6022,7 +6130,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 200,
+"total": 201,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -6262,7 +6370,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
@@ -6274,15 +6382,15 @@
 -1
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -6338,7 +6446,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 271,
+"total": 283,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -6478,19 +6586,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -6650,7 +6762,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 257,
+"total": 296,
 "comm": null,
 "prev": 3732,
 "alive": true,
@@ -6685,9 +6797,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -6697,11 +6817,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -6815,19 +6939,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -6954,7 +7082,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 314,
+"total": 326,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -7103,19 +7231,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -7282,7 +7414,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 338,
+"total": 346,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -7321,12 +7453,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -7345,7 +7481,7 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -7544,7 +7680,7 @@
 5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -7660,7 +7796,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 241,
+"total": 294,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -7669,12 +7805,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -7693,16 +7833,24 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -7712,11 +7860,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -7781,34 +7933,42 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"6 catches",
+6
+],
 [
 "9-yd TD catch",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -8308,7 +8468,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 336,
+"total": 363,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -8317,9 +8477,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -8329,11 +8497,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -8644,7 +8816,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 233,
+"total": 245,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -8785,19 +8957,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -8952,7 +9128,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 219,
+"total": 231,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -9047,7 +9223,7 @@
 7
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -9095,19 +9271,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -9229,7 +9409,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 330,
+"total": 350,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -9238,12 +9418,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -9262,7 +9446,7 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -9382,19 +9566,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -9453,7 +9641,7 @@
 5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -9575,7 +9763,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 316,
+"total": 328,
 "comm": null,
 "prev": 3967,
 "alive": false,
@@ -9724,19 +9912,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -9912,7 +10104,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 276,
+"total": 309,
 "comm": null,
 "prev": 3431,
 "alive": false,
@@ -9955,9 +10147,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -9967,11 +10167,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -10080,15 +10284,19 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"6 catches",
+6
+],
 [
 "9-yd TD catch",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -10130,7 +10338,7 @@
 5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -10230,7 +10438,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 343,
+"total": 349,
 "comm": null,
 "prev": 3469,
 "alive": false,
@@ -10361,15 +10569,19 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"6 catches",
+6
+],
 [
 "9-yd TD catch",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -10910,7 +11122,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 377,
+"total": 397,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -10919,12 +11131,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -10943,7 +11159,7 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -11102,19 +11318,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -11612,7 +11832,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 322,
+"total": 334,
 "comm": null,
 "prev": 3941,
 "alive": false,
@@ -11801,19 +12021,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -12268,7 +12492,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 256,
+"total": 257,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -12510,7 +12734,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
@@ -12522,15 +12746,15 @@
 -1
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -12902,7 +13126,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 241,
+"total": 255,
 "comm": null,
 "prev": 3368,
 "alive": false,
@@ -12911,12 +13135,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -12935,7 +13163,7 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -13044,15 +13272,19 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 6,
+"pts": 12,
 "comm": null,
 "bd": [
+[
+"6 catches",
+6
+],
 [
 "9-yd TD catch",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -13545,7 +13777,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 129,
+"total": 138,
 "comm": null,
 "prev": 3628,
 "alive": false,
@@ -13554,12 +13786,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -13578,7 +13814,7 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -13736,7 +13972,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
@@ -13748,15 +13984,15 @@
 -1
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -13834,7 +14070,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 254,
+"total": 267,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -14001,19 +14237,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -14084,7 +14324,7 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
@@ -14096,15 +14336,15 @@
 -1
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ],
 [
 "1 missed XP",
 -9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -14160,7 +14400,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 275,
+"total": 314,
 "comm": null,
 "prev": 3725,
 "alive": false,
@@ -14199,9 +14439,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -14211,11 +14459,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -14310,19 +14562,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -14494,7 +14750,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 216,
+"total": 255,
 "comm": null,
 "prev": 3209,
 "alive": false,
@@ -14503,9 +14759,17 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 21,
+"pts": 48,
 "comm": null,
 "bd": [
+[
+"23 completions",
+8
+],
+[
+"252 pass yds",
+10
+],
 [
 "38-yd TD pass",
 9
@@ -14515,11 +14779,15 @@
 6
 ],
 [
+"30-yd TD pass",
+9
+],
+[
 "1-yd TD run",
 6
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -14628,19 +14896,23 @@
 "pos": "WR",
 "name": "Matthew Golden",
 "team": "GB",
-"pts": 15,
+"pts": 27,
 "comm": null,
 "bd": [
 [
-"64 rec yds",
-6
+"94 rec yds",
+9
 ],
 [
 "38-yd TD catch",
 9
+],
+[
+"30-yd TD catch",
+9
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -14691,7 +14963,7 @@
 5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -15926,7 +16198,7 @@
 5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -16027,7 +16299,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 284,
+"total": 292,
 "comm": null,
 "prev": 3256,
 "alive": false,
@@ -16036,12 +16308,16 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 20,
+"pts": 28,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"24 completions",
+9
+],
+[
+"207 pass yds",
+5
 ],
 [
 "13-yd TD pass",
@@ -16060,7 +16336,7 @@
 -5
 ]
 ],
-"game": "BUF 27 @ GB 30 \u00b7 Q3 1:13",
+"game": "BUF 27 @ GB 37 \u00b7 Q4 8:57",
 "on": true
 },
 {
@@ -16428,8 +16704,8 @@
 "live": false
 },
 {
-"t": "BUF 27 @ GB 30",
-"s": "Q3 1:13",
+"t": "BUF 27 @ GB 37",
+"s": "Q4 8:57",
 "live": true
 },
 {
