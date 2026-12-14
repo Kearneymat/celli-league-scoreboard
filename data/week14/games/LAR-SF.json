@@ -1,6 +1,6 @@
 {
-"status": "live",
-"clock": "Q4 0:58",
+"status": "final",
+"clock": "Final",
 "score": {
 "SF": 27,
 "LAR": 12
@@ -19,8 +19,8 @@
 "Brock Purdy": {
 "pass_cmp": 20,
 "pass_yds": 217,
-"rush_att": 7,
-"rush_yds": 29,
+"rush_att": 8,
+"rush_yds": 28,
 "pass_td_lengths": [
 13,
 5
@@ -82,7 +82,7 @@
 },
 "SF": {
 "sacks": 4,
-"int": 1,
+"int": 2,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
