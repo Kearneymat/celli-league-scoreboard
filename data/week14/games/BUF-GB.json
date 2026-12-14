@@ -1,26 +1,32 @@
 {
 "status": "live",
-"clock": "Q2 15:00",
+"clock": "Q2 12:21",
 "score": {
-"GB": 3,
+"GB": 10,
 "BUF": 7
 },
 "players": {
 "Josh Allen": {
-"pass_cmp": 4,
-"pass_yds": 42,
+"pass_cmp": 6,
+"pass_yds": 53,
+"rush_att": 1,
+"rush_yds": 1,
 "pass_td_lengths": [
 13
 ]
 },
 "James Cook": {
-"rush_att": 4,
-"rush_yds": 15,
+"rush_att": 5,
+"rush_yds": 30,
 "rec": 1,
 "rec_yds": 13,
 "rec_td_lengths": [
 13
 ]
+},
+"Dalton Kincaid": {
+"rec": 1,
+"rec_yds": 6
 },
 "Jordan Love": {
 "pass_cmp": 7,
@@ -41,7 +47,7 @@
 33
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },
