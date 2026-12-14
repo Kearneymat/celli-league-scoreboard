@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q4 4:43",
+"clock": "Q4 2:37",
 "score": {
-"LV": 12,
-"LAC": 34
+"LV": 18,
+"LAC": 41
 },
 "players": {
 "Justin Herbert": {
@@ -64,7 +64,7 @@
 "Cameron Dicker": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 4,
+"xp_made": 5,
 "xp_missed": 0
 },
 "Matt Gay": {
@@ -83,11 +83,13 @@
 },
 "defenses": {
 "LAC": {
-"sacks": 5,
+"sacks": 6,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
-"def_st_td_lengths": []
+"def_st_td_lengths": [
+38
+]
 },
 "LV": {
 "sacks": 3,

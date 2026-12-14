@@ -1,34 +1,34 @@
 {
 "status": "live",
-"clock": "Q4 9:36",
+"clock": "Q4 2:22",
 "score": {
 "SF": 27,
 "LAR": 9
 },
 "players": {
 "Blake Corum": {
-"rush_att": 10,
-"rush_yds": 90,
+"rush_att": 11,
+"rush_yds": 93,
 "rec": 1,
 "rec_yds": 18
 },
 "Konata Mumpfield": {
-"rec": 1,
-"rec_yds": 9
+"rec": 3,
+"rec_yds": 23
 },
 "Brock Purdy": {
 "pass_cmp": 19,
 "pass_yds": 211,
-"rush_att": 6,
-"rush_yds": 27,
+"rush_att": 7,
+"rush_yds": 29,
 "pass_td_lengths": [
 13,
 5
 ]
 },
 "Christian McCaffrey": {
-"rush_att": 13,
-"rush_yds": 66,
+"rush_att": 14,
+"rush_yds": 70,
 "rec": 3,
 "rec_yds": 37
 },
@@ -64,7 +64,9 @@
 51,
 42
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+45
+],
 "xp_made": 3,
 "xp_missed": 0
 }
@@ -78,7 +80,7 @@
 "def_st_td_lengths": []
 },
 "SF": {
-"sacks": 3,
+"sacks": 4,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,

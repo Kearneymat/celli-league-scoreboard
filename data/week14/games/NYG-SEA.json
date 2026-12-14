@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q4 14:51",
+"clock": "Q4 12:45",
 "score": {
-"SEA": 31,
+"SEA": 38,
 "NYG": 10
 },
 "players": {
 "Isaiah Likely": {
-"rec": 4,
-"rec_yds": 42,
+"rec": 6,
+"rec_yds": 60,
 "rec_td_lengths": [
 19
 ]
@@ -23,11 +23,12 @@
 ]
 },
 "Jaxon Smith-Njigba": {
-"rec": 6,
-"rec_yds": 82,
+"rec": 7,
+"rec_yds": 171,
 "rec_td_lengths": [
 11,
-18
+18,
+89
 ]
 },
 "AJ Barner": {
@@ -51,7 +52,7 @@
 30
 ],
 "fg_missed_dist": [],
-"xp_made": 4,
+"xp_made": 5,
 "xp_missed": 0
 }
 },
@@ -65,7 +66,7 @@
 },
 "SEA": {
 "sacks": 5,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
