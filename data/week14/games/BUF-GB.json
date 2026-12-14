@@ -1,19 +1,20 @@
 {
 "status": "live",
-"clock": "Q2 1:35",
+"clock": "Halftime",
 "score": {
 "GB": 23,
-"BUF": 7
+"BUF": 13
 },
 "players": {
 "Josh Allen": {
-"pass_cmp": 8,
-"pass_yds": 68,
+"pass_cmp": 16,
+"pass_yds": 125,
 "int": 1,
 "rush_att": 2,
 "rush_yds": 10,
 "pass_td_lengths": [
-13
+13,
+5
 ]
 },
 "James Cook": {
@@ -32,8 +33,7 @@
 "Jordan Love": {
 "pass_cmp": 12,
 "pass_yds": 153,
-"rush_att": 1,
-"rush_yds": 1,
+"rush_att": 2,
 "rush_td_lengths": [
 1
 ],
