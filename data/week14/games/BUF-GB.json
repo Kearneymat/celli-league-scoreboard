@@ -1,14 +1,15 @@
 {
 "status": "live",
-"clock": "Q2 7:13",
+"clock": "Q2 4:29",
 "score": {
-"GB": 10,
+"GB": 17,
 "BUF": 7
 },
 "players": {
 "Josh Allen": {
-"pass_cmp": 6,
-"pass_yds": 53,
+"pass_cmp": 8,
+"pass_yds": 68,
+"int": 1,
 "rush_att": 1,
 "rush_yds": 1,
 "pass_td_lengths": [
@@ -16,8 +17,8 @@
 ]
 },
 "James Cook": {
-"rush_att": 5,
-"rush_yds": 30,
+"rush_att": 6,
+"rush_yds": 32,
 "rec": 1,
 "rec_yds": 13,
 "rec_td_lengths": [
@@ -25,12 +26,17 @@
 ]
 },
 "Dalton Kincaid": {
-"rec": 1,
-"rec_yds": 6
+"rec": 2,
+"rec_yds": 20
 },
 "Jordan Love": {
 "pass_cmp": 10,
-"pass_yds": 103
+"pass_yds": 103,
+"rush_att": 1,
+"rush_yds": 1,
+"rush_td_lengths": [
+1
+]
 },
 "Tucker Kraft": {
 "rec": 4,
@@ -51,7 +57,7 @@
 33
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
@@ -65,7 +71,7 @@
 },
 "GB": {
 "sacks": 0,
-"int": 0,
+"int": 1,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
