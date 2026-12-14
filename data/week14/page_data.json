@@ -69,7 +69,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -222,8 +222,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -267,8 +266,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -319,7 +317,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 216,
+"total": 221,
 "comm": null,
 "prev": 3951,
 "alive": true,
@@ -394,7 +392,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -417,8 +415,7 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -470,10 +467,15 @@
 "pos": "WR",
 "name": "Konata Mumpfield",
 "team": "LAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -492,8 +494,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -563,8 +564,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -607,7 +607,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 282,
+"total": 286,
 "comm": null,
 "prev": 4162,
 "alive": true,
@@ -867,8 +867,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -896,7 +895,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -904,19 +903,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -924,7 +923,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 251,
+"total": 256,
 "comm": null,
 "prev": 3836,
 "alive": true,
@@ -1069,10 +1068,15 @@
 "pos": "WR",
 "name": "Konata Mumpfield",
 "team": "LAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -1113,8 +1117,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1219,7 +1222,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 297,
+"total": 301,
 "comm": null,
 "prev": 3981,
 "alive": true,
@@ -1264,7 +1267,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -1383,8 +1386,7 @@
 7
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1522,7 +1524,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -1530,19 +1532,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -1550,7 +1552,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 330,
+"total": 325,
 "comm": null,
 "prev": 4000,
 "alive": true,
@@ -1683,7 +1685,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -1825,8 +1827,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -1840,8 +1841,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -1869,7 +1869,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -1885,19 +1885,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 341,
+"total": 336,
 "comm": null,
 "prev": 3478,
 "alive": true,
@@ -2190,8 +2189,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2219,7 +2217,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -2235,12 +2233,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
@@ -2368,7 +2365,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -2427,8 +2424,7 @@
 7
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2464,8 +2460,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -2578,7 +2573,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 318,
+"total": 322,
 "comm": null,
 "prev": 3499,
 "alive": true,
@@ -2613,7 +2608,7 @@
 "pos": "QB",
 "name": "Justin Herbert",
 "team": "LAC",
-"pts": 45,
+"pts": 44,
 "comm": null,
 "bd": [
 [
@@ -2637,16 +2632,15 @@
 -5
 ],
 [
-"60 rush yds",
-6
+"57 rush yds",
+5
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2733,7 +2727,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -2784,10 +2778,15 @@
 "pos": "WR",
 "name": "Konata Mumpfield",
 "team": "LAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -2806,7 +2805,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -2873,8 +2872,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2925,7 +2923,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 313,
+"total": 324,
 "comm": null,
 "prev": 3831,
 "alive": true,
@@ -2964,11 +2962,15 @@
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -2980,7 +2982,7 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -3060,7 +3062,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -3123,7 +3125,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -3166,7 +3168,7 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 15,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -3180,9 +3182,13 @@
 [
 "49-yd FG",
 9
+],
+[
+"33-yd FG",
+6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -3256,7 +3262,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 298,
+"total": 302,
 "comm": null,
 "prev": 3927,
 "alive": true,
@@ -3337,7 +3343,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -3404,8 +3410,7 @@
 7
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3542,8 +3547,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3571,7 +3575,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -3579,19 +3583,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -3791,7 +3795,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -3915,7 +3919,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 197,
+"total": 192,
 "comm": null,
 "prev": 3774,
 "alive": true,
@@ -4074,8 +4078,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -4161,7 +4164,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -4177,19 +4180,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 324,
+"total": 329,
 "comm": null,
 "prev": 3645,
 "alive": true,
@@ -4254,15 +4256,19 @@
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
-"pts": 7,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"70 rush yds",
-7
+"16 rushes",
+6
+],
+[
+"69 rush yds",
+6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -4315,7 +4321,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -4360,7 +4366,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -4410,7 +4416,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -4503,7 +4509,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 307,
+"total": 311,
 "comm": null,
 "prev": 3975,
 "alive": true,
@@ -4590,7 +4596,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -4750,8 +4756,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -4809,7 +4814,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -4817,19 +4822,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -5051,8 +5056,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5204,8 +5208,7 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5347,8 +5350,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5477,7 +5479,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 285,
+"total": 289,
 "comm": null,
 "prev": 3669,
 "alive": true,
@@ -5564,7 +5566,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -5702,8 +5704,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -5779,7 +5780,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -5787,19 +5788,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -5807,7 +5808,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 200,
+"total": 201,
 "comm": null,
 "prev": 3508,
 "alive": true,
@@ -5997,7 +5998,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -6022,7 +6023,7 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 15,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -6036,9 +6037,13 @@
 [
 "49-yd FG",
 9
+],
+[
+"33-yd FG",
+6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -6055,7 +6060,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -6071,12 +6076,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6105,7 +6109,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 247,
+"total": 251,
 "comm": null,
 "prev": 3943,
 "alive": true,
@@ -6216,7 +6220,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -6304,8 +6308,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6361,7 +6364,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -6369,19 +6372,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -6693,7 +6696,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 290,
+"total": 294,
 "comm": null,
 "prev": 3292,
 "alive": true,
@@ -6890,8 +6893,7 @@
 7
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6909,8 +6911,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6965,7 +6966,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -6973,19 +6974,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -7015,7 +7016,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 318,
+"total": 313,
 "comm": null,
 "prev": 3687,
 "alive": true,
@@ -7132,7 +7133,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -7163,7 +7164,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -7284,8 +7285,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -7343,7 +7343,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -7359,19 +7359,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Adam",
 "champ": false,
-"total": 170,
+"total": 174,
 "comm": null,
 "prev": 3628,
 "alive": true,
@@ -7452,7 +7451,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -7531,7 +7530,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -7564,7 +7563,7 @@
 5
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -7603,7 +7602,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -7611,19 +7610,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -7800,8 +7799,7 @@
 7
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7976,7 +7974,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 306,
+"total": 310,
 "comm": null,
 "prev": 3832,
 "alive": true,
@@ -8119,7 +8117,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -8173,8 +8171,7 @@
 7
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8274,7 +8271,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -8282,19 +8279,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -8302,7 +8299,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 223,
+"total": 218,
 "comm": null,
 "prev": 3738,
 "alive": false,
@@ -8349,8 +8346,7 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -8485,8 +8481,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -8548,8 +8543,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8577,7 +8571,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -8593,19 +8587,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Putin",
 "champ": false,
-"total": 174,
+"total": 179,
 "comm": null,
 "prev": 3425,
 "alive": false,
@@ -8622,18 +8615,21 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -8645,7 +8641,7 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -8795,8 +8791,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8810,8 +8805,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8860,7 +8854,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 275,
+"total": 285,
 "comm": null,
 "prev": 3505,
 "alive": false,
@@ -8955,7 +8949,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -9079,7 +9073,7 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 15,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -9093,9 +9087,13 @@
 [
 "49-yd FG",
 9
+],
+[
+"33-yd FG",
+6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -9142,7 +9140,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -9150,19 +9148,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -9170,7 +9168,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 291,
+"total": 301,
 "comm": null,
 "prev": 3967,
 "alive": false,
@@ -9179,11 +9177,15 @@
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -9195,7 +9197,7 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -9348,10 +9350,15 @@
 "pos": "WR",
 "name": "Konata Mumpfield",
 "team": "LAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -9370,7 +9377,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -9553,7 +9560,7 @@
 9
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -9624,7 +9631,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -9680,8 +9687,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9717,7 +9723,7 @@
 3
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -9956,7 +9962,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -10006,8 +10012,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -10247,7 +10252,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -10469,7 +10474,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 333,
+"total": 337,
 "comm": null,
 "prev": 3516,
 "alive": false,
@@ -10582,7 +10587,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -10613,7 +10618,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -10758,7 +10763,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -10766,19 +10771,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -10808,7 +10813,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 355,
+"total": 359,
 "comm": null,
 "prev": 3615,
 "alive": false,
@@ -10889,7 +10894,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -10942,8 +10947,7 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10987,7 +10991,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -11120,7 +11124,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -11128,19 +11132,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -11381,7 +11385,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -11412,8 +11416,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11427,8 +11430,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11518,11 +11520,15 @@
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -11534,7 +11540,7 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -11571,7 +11577,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -11723,8 +11729,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11770,7 +11775,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -11786,19 +11791,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "TJP",
 "champ": false,
-"total": 262,
+"total": 257,
 "comm": null,
 "prev": 3784,
 "alive": false,
@@ -11901,7 +11905,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -12017,8 +12021,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12036,7 +12039,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -12061,8 +12064,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -12090,7 +12092,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -12106,19 +12108,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Jori",
 "champ": false,
-"total": 182,
+"total": 192,
 "comm": null,
 "prev": 2889,
 "alive": false,
@@ -12153,11 +12154,15 @@
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -12169,22 +12174,26 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
-"pts": 7,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"70 rush yds",
-7
+"16 rushes",
+6
+],
+[
+"69 rush yds",
+6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -12341,7 +12350,7 @@
 1
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -12472,7 +12481,7 @@
 9
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -12495,7 +12504,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -12893,7 +12902,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -12940,7 +12949,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -12959,7 +12968,7 @@
 5
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -13183,7 +13192,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -13289,7 +13298,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 245,
+"total": 240,
 "comm": null,
 "prev": 3037,
 "alive": false,
@@ -13332,8 +13341,7 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -13407,7 +13415,7 @@
 9
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -13438,7 +13446,7 @@
 12
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -13565,7 +13573,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -13581,12 +13589,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
@@ -13702,7 +13709,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -13789,7 +13796,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -13822,8 +13829,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -13853,8 +13859,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -14173,7 +14178,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 221,
+"total": 223,
 "comm": null,
 "prev": 3475,
 "alive": false,
@@ -14208,11 +14213,15 @@
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -14224,7 +14233,7 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -14326,7 +14335,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -14364,15 +14373,15 @@
 "pos": "TE",
 "name": "Isaiah Likely",
 "team": "NYG",
-"pts": 29,
+"pts": 31,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"60 rec yds",
+"66 rec yds",
 11
 ],
 [
@@ -14380,7 +14389,7 @@
 7
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -14417,8 +14426,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -14464,7 +14472,7 @@
 "pos": "DEF",
 "name": "Raiders D",
 "team": "LV",
-"pts": -7,
+"pts": -12,
 "comm": null,
 "bd": [
 [
@@ -14480,12 +14488,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 }
 ]
 },
@@ -14637,7 +14644,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -14670,7 +14677,7 @@
 7
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -14733,7 +14740,7 @@
 3
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -14785,7 +14792,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 315,
+"total": 319,
 "comm": null,
 "prev": 3588,
 "alive": false,
@@ -14866,7 +14873,7 @@
 6
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -14889,8 +14896,7 @@
 6
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -15015,8 +15021,7 @@
 9
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -15084,7 +15089,7 @@
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
-"pts": 22,
+"pts": 26,
 "comm": null,
 "bd": [
 [
@@ -15092,19 +15097,19 @@
 10
 ],
 [
-"5 sacks",
-10
+"6 sacks",
+12
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 }
 ]
@@ -15112,7 +15117,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 233,
+"total": 238,
 "comm": null,
 "prev": 3236,
 "alive": false,
@@ -15151,11 +15156,15 @@
 "pos": "QB",
 "name": "Brock Purdy",
 "team": "SF",
-"pts": 19,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"211 pass yds",
+"20 completions",
+5
+],
+[
+"217 pass yds",
 6
 ],
 [
@@ -15167,7 +15176,7 @@
 6
 ]
 ],
-"game": "LAR 9 @ SF 27 \u00b7 Q4 2:22",
+"game": "LAR 12 @ SF 27 \u00b7 Q4 0:58",
 "on": true
 },
 {
@@ -15324,7 +15333,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYG 10 @ SEA 38 \u00b7 Q4 12:45",
+"game": "NYG 10 @ SEA 38 \u00b7 Q4 8:16",
 "on": true
 },
 {
@@ -15477,8 +15486,7 @@
 5
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -15663,8 +15671,7 @@
 -3
 ]
 ],
-"game": "LAC 41 @ LV 18 \u00b7 Q4 2:37",
-"on": true
+"game": "LAC 41 @ LV 18 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -15784,17 +15791,17 @@
 },
 {
 "t": "LAC 41 @ LV 18",
-"s": "Q4 2:37",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "NYG 10 @ SEA 38",
-"s": "Q4 12:45",
+"s": "Q4 8:16",
 "live": true
 },
 {
-"t": "LAR 9 @ SF 27",
-"s": "Q4 2:22",
+"t": "LAR 12 @ SF 27",
+"s": "Q4 0:58",
 "live": true
 },
 {
