@@ -1,26 +1,30 @@
 {
 "status": "live",
-"clock": "Q3 4:15",
+"clock": "Q3 1:13",
 "score": {
 "GB": 30,
-"BUF": 20
+"BUF": 27
 },
+"src": "Sportradar",
 "players": {
 "Josh Allen": {
 "pass_cmp": 21,
 "pass_yds": 194,
-"int": 1,
-"rush_att": 3,
-"rush_yds": 12,
 "pass_td_lengths": [
 13,
 5,
 9
-]
+],
+"int": 1,
+"rush_att": 3,
+"rush_yds": 12
 },
 "James Cook": {
-"rush_att": 8,
-"rush_yds": 39,
+"rush_att": 12,
+"rush_yds": 90,
+"rush_td_lengths": [
+34
+],
 "rec": 1,
 "rec_yds": 13,
 "rec_td_lengths": [
@@ -32,15 +36,16 @@
 "rec_yds": 24
 },
 "Jordan Love": {
-"pass_cmp": 17,
-"pass_yds": 187,
-"rush_att": 2,
-"rush_td_lengths": [
-1
-],
+"pass_cmp": 18,
+"pass_yds": 191,
 "pass_td_lengths": [
 38,
 9
+],
+"rush_att": 2,
+"rush_yds": 0,
+"rush_td_lengths": [
+1
 ]
 },
 "Matthew Golden": {
@@ -67,26 +72,30 @@
 "fg_made_dist": [
 33
 ],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+55
+],
+"miss_label": {
+"55": "50+ yd"
+},
 "xp_made": 3,
 "xp_missed": 1
 }
 },
 "defenses": {
-"BUF": {
-"sacks": 0,
-"int": 0,
-"fum_rec": 0,
-"safeties": 0,
-"def_st_td_lengths": []
-},
 "GB": {
 "sacks": 0,
 "int": 1,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
-}
 },
-"src": "ESPN"
+"BUF": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+}
 }
