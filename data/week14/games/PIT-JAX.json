@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q1 9:56",
+"clock": "Q1 3:25",
 "score": {
-"PIT": 0,
+"PIT": 3,
 "JAX": 0
 },
 "src": "Sportradar",
@@ -12,10 +12,17 @@
 "rec_yds": 8
 },
 "Brenton Strange": {},
-"J.K. Dobbins": {}
+"J.K. Dobbins": {
+"rush_att": 2,
+"rush_yds": 23
+}
 },
 "kickers": {
-"Chris Boswell": {},
+"Chris Boswell": {
+"fg_made_dist": [
+32
+]
+},
 "Cam Little": {}
 },
 "defenses": {
