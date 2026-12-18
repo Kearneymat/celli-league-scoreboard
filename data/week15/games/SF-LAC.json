@@ -1,0 +1,15 @@
+{"status":"final","clock":"Final","score":{"SF":31,"LAC":21},"src":"Sportradar",
+ "players":{
+  "Justin Herbert":{"pass_cmp":29,"pass_yds":291,"pass_td_lengths":[1,14],"int":0,"rush_att":3,"rush_yds":8,"two_pt":1},
+  "Ladd McConkey":{"rec":3,"rec_yds":33,"fl":1},
+  "Quentin Johnston":{"rec":6,"rec_yds":62},
+  "Omarion Hampton":{"rush_att":12,"rush_yds":44,"rec":4,"rec_yds":22,"fl":1},
+  "Brock Purdy":{"pass_cmp":24,"pass_yds":327,"pass_td_lengths":[50,6,6],"int":1,"rush_att":2,"rush_yds":15,"fl":1},
+  "Christian McCaffrey":{"rush_att":15,"rush_yds":39,"rec":7,"rec_yds":113,"rec_td_lengths":[50]},
+  "George Kittle":{"rec":4,"rec_yds":38,"rec_td_lengths":[6]},
+  "Deebo Samuel":{"rec":4,"rec_yds":51,"rush_att":1,"rush_yds":4},
+  "Keenan Allen":{"rec":2,"rec_yds":13},
+  "Mike Evans":{"rec":5,"rec_yds":106}},
+ "kickers":{"Eddy Pineiro":{"fg_made_dist":[25],"fg_missed_dist":[52,40],"miss_label":{"52":"50+ yd","40":"40 yd (blocked)"},"xp_made":4},
+            "Cameron Dicker":{"fg_missed_dist":[52],"miss_label":{"52":"50+ yd"},"xp_made":1}},
+ "defenses":{"SF":{"sacks":4,"int":0,"fum_rec":2,"safeties":0,"def_st_td_lengths":[]},"LAC":{"sacks":2,"int":1,"fum_rec":1,"safeties":0,"def_st_td_lengths":[54]}}}
