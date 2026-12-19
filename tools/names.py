@@ -151,3 +151,5 @@ DF.update({'beras': 'CHI'})
 
 # Week 15
 PL.update({'deebo': ('Deebo Samuel', 'SF'), 'samuel': ('Deebo Samuel', 'SF'), 'cmc': ('Christian McCaffrey', 'SF'), 'kittle': ('George Kittle', 'SF'), 'purdy': ('Brock Purdy', 'SF')})
+PL.update({'cakeb': ('Caleb Williams', 'CHI')})
+DF.update({'seatle': 'SEA'})

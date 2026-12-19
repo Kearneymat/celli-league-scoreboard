@@ -2,7 +2,18 @@
  {
   "owner": "D Maze",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Ben",
@@ -12,33 +23,128 @@
     "pos": "WR",
     "raw": "Mcconkey",
     "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
    }
   ]
  },
  {
   "owner": "Ian",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Dogga",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "J Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonnett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Tuttle",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Cook",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "TE",
+    "raw": "Kincaid",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Danny Woodcock",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Gavin",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Snipes",
@@ -47,6 +153,16 @@
    {
     "pos": "WR",
     "raw": "Mcconkey",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -64,13 +180,34 @@
     "pos": "WR",
     "raw": "Q Johnson",
     "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
    }
   ]
  },
  {
   "owner": "Hummer",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Duncanson",
@@ -86,22 +223,60 @@
  {
   "owner": "Nutting",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Tar Heels",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Caleb",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Keoni",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "J Cell",
   "alive": true,
   "lineup": [
+   {
+    "pos": "QB",
+    "raw": "J Allen",
+    "sheet_pts": null
+   },
    {
     "pos": "WR",
     "raw": "Mcconkey",
@@ -112,15 +287,36 @@
  {
   "owner": "Big Daddy",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Adam",
   "alive": true,
   "lineup": [
    {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonnet",
+    "sheet_pts": null
+   },
+   {
     "pos": "WR",
     "raw": "Mcconkey",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -133,12 +329,44 @@
  {
   "owner": "Tre/Connor",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Al Cat",
   "alive": true,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Dj Moore",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Boogie Man",
@@ -148,13 +376,24 @@
     "pos": "DEF",
     "raw": "Sanfran",
     "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
    }
   ]
  },
  {
   "owner": "Cobb",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Bella",
@@ -172,8 +411,18 @@
   "alive": false,
   "lineup": [
    {
+    "pos": "RB",
+    "raw": "Cook",
+    "sheet_pts": null
+   },
+   {
     "pos": "WR",
     "raw": "Mcconkey",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -185,6 +434,26 @@
    {
     "pos": "QB",
     "raw": "Herbert",
+    "sheet_pts": null
+   },
+   {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -204,8 +473,18 @@
     "sheet_pts": null
    },
    {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
     "pos": "DEF",
     "raw": "Sanfran",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -220,6 +499,21 @@
   "alive": false,
   "lineup": [
    {
+    "pos": "QB",
+    "raw": "Caleb",
+    "sheet_pts": null
+   },
+   {
+    "pos": "QB",
+    "raw": "J Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonnett",
+    "sheet_pts": null
+   },
+   {
     "pos": "K",
     "raw": "Dicker",
     "sheet_pts": null
@@ -229,12 +523,58 @@
  {
   "owner": "Pacman",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Cakeb",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Cook",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Shakir",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Svendson",
   "alive": false,
   "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Darnold",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
    {
     "pos": "DEF",
     "raw": "Sanfran",
@@ -255,6 +595,11 @@
     "pos": "RB",
     "raw": "CMC",
     "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
    }
   ]
  },
@@ -266,12 +611,23 @@
  {
   "owner": "Romano",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Lynn",
   "alive": false,
   "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Darnold",
+    "sheet_pts": null
+   },
    {
     "pos": "RB",
     "raw": "CMC",
@@ -281,6 +637,16 @@
     "pos": "WR",
     "raw": "Mcconkey",
     "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
    }
   ]
  },
@@ -289,6 +655,16 @@
   "alive": false,
   "lineup": [
    {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "J Cook",
+    "sheet_pts": null
+   },
+   {
     "pos": "WR",
     "raw": "Mcconkey",
     "sheet_pts": null
@@ -296,6 +672,11 @@
    {
     "pos": "K",
     "raw": "Dicker",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -308,13 +689,34 @@
     "pos": "QB",
     "raw": "Purdy",
     "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
    }
   ]
  },
  {
   "owner": "TJP",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Jori",
@@ -331,6 +733,11 @@
     "sheet_pts": null
    },
    {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
     "pos": "DEF",
     "raw": "Sanfran",
     "sheet_pts": null
@@ -340,7 +747,33 @@
  {
   "owner": "Kawazoe",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "J Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "QB",
+    "raw": "Caleb",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Charbonnett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Shane H",
@@ -352,8 +785,28 @@
     "sheet_pts": null
    },
    {
+    "pos": "QB",
+    "raw": "J Allen",
+    "sheet_pts": null
+   },
+   {
     "pos": "WR",
     "raw": "K Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
     "sheet_pts": null
    }
   ]
@@ -373,8 +826,18 @@
     "sheet_pts": null
    },
    {
+    "pos": "RB",
+    "raw": "Swift",
+    "sheet_pts": null
+   },
+   {
     "pos": "WR",
     "raw": "Deebo",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Burden",
     "sheet_pts": null
    },
    {
@@ -392,20 +855,62 @@
  {
   "owner": "Pork Chop",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Odunze",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Chi Chi",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "Caleb",
+    "sheet_pts": null
+   },
+   {
+    "pos": "QB",
+    "raw": "Allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Max Cat",
   "alive": false,
   "lineup": [
    {
+    "pos": "QB",
+    "raw": "Caleb",
+    "sheet_pts": null
+   },
+   {
     "pos": "WR",
     "raw": "Evans",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "Shakir",
     "sheet_pts": null
    },
    {
@@ -443,17 +948,69 @@
     "pos": "TE",
     "raw": "Kittle",
     "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seatle",
+    "sheet_pts": null
    }
   ]
  },
  {
   "owner": "Maffeo",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "QB",
+    "raw": "J allen",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "J Cook",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "E Wilson",
+    "sheet_pts": null
+   },
+   {
+    "pos": "RB",
+    "raw": "Swift",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "DEF",
+    "raw": "Seattle",
+    "sheet_pts": null
+   }
+  ]
  },
  {
   "owner": "Matt CH",
   "alive": false,
-  "lineup": []
+  "lineup": [
+   {
+    "pos": "RB",
+    "raw": "Charbonett",
+    "sheet_pts": null
+   },
+   {
+    "pos": "WR",
+    "raw": "JSN",
+    "sheet_pts": null
+   },
+   {
+    "pos": "TE",
+    "raw": "Kincaid",
+    "sheet_pts": null
+   }
+  ]
  }
 ]

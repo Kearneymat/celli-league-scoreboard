@@ -4,16 +4,46 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4463,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Ben",
 "champ": false,
-"total": -3,
+"total": 12,
 "comm": null,
 "prev": 4277,
 "alive": true,
@@ -31,58 +61,297 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Ian",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4505,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Dogga",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4062,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4390,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "RB",
+"name": "James Cook",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Dalton Kincaid",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4325,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 3841,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Snipes",
 "champ": false,
-"total": -3,
+"total": 12,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -100,6 +369,35 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
@@ -158,17 +456,67 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Hummer",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4178,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Duncanson",
@@ -197,29 +545,119 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4167,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4094,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 3974,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "J Cell",
@@ -229,6 +667,16 @@
 "prev": 4371,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -252,16 +700,47 @@
 "comm": null,
 "prev": 3989,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Adam",
 "champ": false,
-"total": -3,
+"total": 12,
 "comm": null,
 "prev": 3949,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -275,6 +754,25 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
@@ -290,25 +788,105 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4179,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4209,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "DJ Moore",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 17,
+"total": 32,
 "comm": null,
 "prev": 4033,
 "alive": false,
@@ -338,17 +916,56 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Cobb",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4234,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Bella",
@@ -389,11 +1006,21 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": -3,
+"total": 12,
 "comm": null,
 "prev": 4003,
 "alive": false,
 "lineup": [
+{
+"pos": "RB",
+"name": "James Cook",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -407,13 +1034,32 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Kearney",
 "champ": false,
-"total": 43,
+"total": 58,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -447,13 +1093,62 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Paradis",
 "champ": false,
-"total": 94,
+"total": 109,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -523,6 +1218,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "49ers D",
 "team": "SF",
@@ -547,6 +1252,25 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
@@ -567,6 +1291,36 @@
 "prev": 3703,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
 {
 "pos": "K",
 "name": "Cameron Dicker",
@@ -590,11 +1344,81 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 3884,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "James Cook",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Khalil Shakir",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Svendson",
@@ -604,6 +1428,36 @@
 "prev": 4295,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Sam Darnold",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
 {
 "pos": "DEF",
 "name": "49ers D",
@@ -674,6 +1528,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
@@ -693,16 +1557,37 @@
 "comm": null,
 "prev": 3935,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 32,
+"total": 47,
 "comm": null,
 "prev": 3988,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Sam Darnold",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
 {
 "pos": "RB",
 "name": "Christian McCaffrey",
@@ -742,17 +1627,66 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": -2,
+"total": 13,
 "comm": null,
 "prev": 4275,
 "alive": false,
 "lineup": [
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "RB",
+"name": "James Cook",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -784,6 +1718,25 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
@@ -832,17 +1785,67 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "TJP",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 4041,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Jori",
@@ -917,6 +1920,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
 "pos": "DEF",
 "name": "49ers D",
 "team": "SF",
@@ -947,16 +1960,76 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 3645,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Shane H",
 "champ": false,
-"total": 42,
+"total": 57,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -1000,6 +2073,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Keenan Allen",
 "team": "SF",
@@ -1007,6 +2090,45 @@
 "comm": null,
 "bd": [],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
@@ -1054,6 +2176,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "D'Andre Swift",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Deebo Samuel",
 "team": "SF",
@@ -1066,6 +2198,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Luther Burden",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
 },
 {
 "pos": "TE",
@@ -1124,7 +2266,38 @@
 "comm": null,
 "prev": 4044,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Chi Chi",
@@ -1133,7 +2306,38 @@
 "comm": null,
 "prev": 3515,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Max Cat",
@@ -1143,6 +2347,16 @@
 "prev": 3698,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Mike Evans",
@@ -1160,6 +2374,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Khalil Shakir",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
 },
 {
 "pos": "TE",
@@ -1241,7 +2465,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 15,
+"total": 30,
 "comm": null,
 "prev": 3912,
 "alive": false,
@@ -1281,17 +2505,106 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
 }
 ]
 },
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 0,
+"total": 15,
 "comm": null,
 "prev": 3495,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "James Cook",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Emanuel Wilson",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "RB",
+"name": "D'Andre Swift",
+"team": "CHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Seahawks D",
+"team": "SEA",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"3 pts allowed",
+15
+],
+[
+"Trailing",
+0
+]
+],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+}
+]
 },
 {
 "owner": "Matt CH",
@@ -1300,7 +2613,38 @@
 "comm": null,
 "prev": 3570,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "RB",
+"name": "Zach Charbonnet",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "WR",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 0 @ PHI 3 \u00b7 Q1 7:52",
+"on": true
+},
+{
+"pos": "TE",
+"name": "Dalton Kincaid",
+"team": "BUF",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CHI @ BUF \u00b7 Sat 8:20 ET",
+"yet": true
+}
+]
 }
 ],
 "games": [
@@ -1310,9 +2654,9 @@
 "live": false
 },
 {
-"t": "SEA @ PHI",
-"s": "Sat 5:00 ET",
-"live": false
+"t": "SEA 0 @ PHI 3",
+"s": "Q1 7:52",
+"live": true
 },
 {
 "t": "CHI @ BUF",
