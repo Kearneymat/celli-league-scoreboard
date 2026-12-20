@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Halftime",
 "score": {
 "ARI": 0,
 "NYJ": 17
@@ -10,7 +10,8 @@
 "pass_cmp": 13,
 "pass_yds": 176,
 "int": 1,
-"rush_att": 1,
+"rush_att": 2,
+"rush_yds": -1,
 "fl": 2,
 "pass_td_lengths": [
 4,
@@ -35,8 +36,8 @@
 "rec_yds": 6
 },
 "Trey McBride": {
-"rec": 1,
-"rec_yds": 17
+"rec": 2,
+"rec_yds": 44
 }
 },
 "kickers": {
@@ -47,11 +48,19 @@
 "fg_missed_dist": [],
 "xp_made": 2,
 "xp_missed": 0
+},
+"Chad Ryland": {
+"fg_made_dist": [],
+"fg_missed_dist": [
+22
+],
+"xp_made": 0,
+"xp_missed": 0
 }
 },
 "defenses": {
 "NYJ": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 1,
 "safeties": 0,
