@@ -1,29 +1,33 @@
 {
 "status": "live",
-"clock": "Q3 8:49",
+"clock": "Q3 1:13",
 "score": {
-"HOU": 3,
-"JAX": 13
+"HOU": 10,
+"JAX": 16
 },
 "players": {
 "Marvin Harrison Jr.": {
-"rec": 3,
-"rec_yds": 31
+"rec": 4,
+"rec_yds": 58,
+"rec_td_lengths": [
+27
+]
 },
 "Nico Collins": {
-"rec": 3,
-"rec_yds": 28
+"rec": 4,
+"rec_yds": 34
 },
 "Dalton Schultz": {
-"rec": 3,
-"rec_yds": 15
+"rec": 4,
+"rec_yds": 26
 }
 },
 "kickers": {
 "Cam Little": {
 "fg_made_dist": [
 47,
-23
+23,
+42
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
@@ -34,7 +38,7 @@
 59
 ],
 "fg_missed_dist": [],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 }
 },

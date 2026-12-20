@@ -1,15 +1,15 @@
 {
 "status": "live",
-"clock": "Q3 3:14",
+"clock": "Q4 10:35",
 "score": {
-"GB": 14,
+"GB": 21,
 "MIA": 7
 },
 "players": {
 "Jordan Love": {
-"pass_cmp": 14,
-"pass_yds": 151,
-"rush_att": 5,
+"pass_cmp": 17,
+"pass_yds": 186,
+"rush_att": 6,
 "rush_yds": 47,
 "rush_td_lengths": [
 12
@@ -19,27 +19,30 @@
 ]
 },
 "Josh Jacobs": {
-"rush_att": 16,
-"rush_yds": 52,
+"rush_att": 21,
+"rush_yds": 80,
 "rec": 1,
-"rec_yds": 23
+"rec_yds": 23,
+"rush_td_lengths": [
+1
+]
 },
 "Matthew Golden": {
 "rush_att": 1,
 "rush_yds": 6,
-"rec": 3,
-"rec_yds": 26
+"rec": 4,
+"rec_yds": 38
 },
 "Christian Watson": {
-"rec": 3,
-"rec_yds": 30
+"rec": 4,
+"rec_yds": 44
 }
 },
 "kickers": {
 "Trey Smack": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
@@ -52,7 +55,7 @@
 "def_st_td_lengths": []
 },
 "GB": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

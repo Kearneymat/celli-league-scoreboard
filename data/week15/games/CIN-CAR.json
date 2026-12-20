@@ -1,14 +1,15 @@
 {
 "status": "live",
-"clock": "Q3 8:37",
+"clock": "End Q3",
 "score": {
 "CAR": 38,
 "CIN": 13
 },
 "players": {
 "Joe Burrow": {
-"pass_cmp": 13,
-"pass_yds": 159,
+"pass_cmp": 17,
+"pass_yds": 199,
+"int": 1,
 "rush_att": 1,
 "rush_yds": -1,
 "pass_td_lengths": [
@@ -16,25 +17,25 @@
 ]
 },
 "Chase Brown": {
-"rush_att": 7,
-"rush_yds": 57,
+"rush_att": 11,
+"rush_yds": 77,
 "rec": 2,
 "rec_yds": 3
 },
 "Tee Higgins": {
-"rec": 5,
-"rec_yds": 82,
+"rec": 6,
+"rec_yds": 96,
 "rec_td_lengths": [
 42
 ]
 },
 "Ja'Marr Chase": {
-"rec": 5,
-"rec_yds": 73
+"rec": 7,
+"rec_yds": 89
 },
 "Bryce Young": {
-"pass_cmp": 20,
-"pass_yds": 295,
+"pass_cmp": 21,
+"pass_yds": 301,
 "rush_att": 1,
 "rush_yds": 9,
 "pass_td_lengths": [
@@ -44,8 +45,8 @@
 ]
 },
 "Chuba Hubbard": {
-"rush_att": 17,
-"rush_yds": 87,
+"rush_att": 18,
+"rush_yds": 101,
 "rec": 2,
 "rec_yds": 7,
 "rush_td_lengths": [
@@ -93,7 +94,7 @@
 },
 "CAR": {
 "sacks": 1,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []

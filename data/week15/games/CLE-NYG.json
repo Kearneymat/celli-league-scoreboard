@@ -1,34 +1,34 @@
 {
 "status": "live",
-"clock": "Q3 3:02",
+"clock": "Q4 8:56",
 "score": {
-"NYG": 7,
+"NYG": 14,
 "CLE": 10
 },
 "players": {
 "Shedeur Sanders": {
-"pass_cmp": 10,
-"pass_yds": 139,
-"int": 1,
+"pass_cmp": 13,
+"pass_yds": 170,
+"int": 2,
 "rush_att": 7,
 "rush_yds": 21,
 "fl": 1
 },
 "Harold Fannin": {
-"rec": 4,
-"rec_yds": 75
+"rec": 6,
+"rec_yds": 90
 },
 "KC Concepcion": {
-"rec": 1,
-"rec_yds": 20
+"rec": 2,
+"rec_yds": 36
 },
 "Denzel Boston": {
 "rec": 1,
 "rec_yds": 16
 },
 "Cam Skattebo": {
-"rush_att": 10,
-"rush_yds": 28,
+"rush_att": 13,
+"rush_yds": 50,
 "rec": 1,
 "rec_yds": 5,
 "rush_td_lengths": [
@@ -36,8 +36,8 @@
 ]
 },
 "Malik Nabers": {
-"rec": 3,
-"rec_yds": 34
+"rec": 5,
+"rec_yds": 76
 },
 "Isaiah Likely": {
 "rec": 2,
@@ -64,7 +64,7 @@
 },
 "NYG": {
 "sacks": 2,
-"int": 1,
+"int": 2,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
