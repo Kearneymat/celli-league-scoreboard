@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 11:32",
 "score": {
 "ARI": 0,
 "NYJ": 17
 },
 "players": {
 "Geno Smith": {
-"pass_cmp": 13,
-"pass_yds": 176,
+"pass_cmp": 15,
+"pass_yds": 225,
 "int": 1,
 "rush_att": 2,
 "rush_yds": -1,
@@ -30,14 +30,14 @@
 ]
 },
 "Tyler Allgeier": {
-"rush_att": 8,
-"rush_yds": 30,
+"rush_att": 10,
+"rush_yds": 39,
 "rec": 1,
 "rec_yds": 6
 },
 "Trey McBride": {
-"rec": 2,
-"rec_yds": 44
+"rec": 3,
+"rec_yds": 52
 }
 },
 "kickers": {
@@ -61,7 +61,7 @@
 "defenses": {
 "NYJ": {
 "sacks": 2,
-"int": 0,
+"int": 1,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []

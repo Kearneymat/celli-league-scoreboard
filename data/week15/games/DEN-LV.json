@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Q2 3:09",
+"clock": "Halftime",
 "score": {
-"LV": 13,
+"LV": 20,
 "DEN": 17
 },
 "players": {
@@ -10,7 +10,8 @@
 "pass_cmp": 12,
 "pass_yds": 160,
 "int": 1,
-"rush_att": 1,
+"rush_att": 2,
+"rush_yds": -1,
 "pass_td_lengths": [
 24
 ]
@@ -26,8 +27,8 @@
 },
 "Jaylen Waddle": {},
 "Brock Bowers": {
-"rec": 4,
-"rec_yds": 70
+"rec": 5,
+"rec_yds": 80
 }
 },
 "kickers": {
@@ -45,7 +46,7 @@
 30
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
