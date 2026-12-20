@@ -1,26 +1,26 @@
 {
 "status": "live",
-"clock": "Q4 10:16",
+"clock": "Q4 1:42",
 "score": {
 "TB": 20,
-"NO": 25
+"NO": 32
 },
 "players": {
 "Juwan Johnson": {
-"rec": 4,
-"rec_yds": 40
+"rec": 6,
+"rec_yds": 55
 },
 "Baker Mayfield": {
-"pass_cmp": 12,
-"pass_yds": 122,
+"pass_cmp": 13,
+"pass_yds": 120,
 "int": 2,
 "rush_att": 3,
 "rush_yds": 21,
 "fl": 1
 },
 "Sean Tucker": {
-"rush_att": 20,
-"rush_yds": 89,
+"rush_att": 21,
+"rush_yds": 93,
 "rush_td_lengths": [
 1,
 1
@@ -48,14 +48,14 @@
 },
 "defenses": {
 "NO": {
-"sacks": 2,
+"sacks": 3,
 "int": 2,
-"fum_rec": 2,
+"fum_rec": 3,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "TB": {
-"sacks": 2,
+"sacks": 4,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,

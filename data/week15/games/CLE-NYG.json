@@ -1,9 +1,9 @@
 {
-"status": "live",
-"clock": "Q4 2:00",
+"status": "final",
+"clock": "Final",
 "score": {
 "NYG": 21,
-"CLE": 10
+"CLE": 13
 },
 "players": {
 "Shedeur Sanders": {
@@ -27,8 +27,8 @@
 "rec_yds": 16
 },
 "Cam Skattebo": {
-"rush_att": 17,
-"rush_yds": 76,
+"rush_att": 18,
+"rush_yds": 117,
 "rec": 1,
 "rec_yds": 5,
 "rush_td_lengths": [
@@ -50,7 +50,8 @@
 "kickers": {
 "Andre Szmyt": {
 "fg_made_dist": [
-27
+27,
+32
 ],
 "fg_missed_dist": [],
 "xp_made": 1,

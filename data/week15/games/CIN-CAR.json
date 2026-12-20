@@ -1,6 +1,6 @@
 {
-"status": "live",
-"clock": "Q4 7:16",
+"status": "final",
+"clock": "Final",
 "score": {
 "CAR": 45,
 "CIN": 20
@@ -8,13 +8,13 @@
 "players": {
 "Joe Burrow": {
 "pass_cmp": 22,
-"pass_yds": 256,
+"pass_yds": 257,
 "int": 1,
 "rush_att": 1,
 "rush_yds": -1,
 "pass_td_lengths": [
 42,
-27
+28
 ]
 },
 "Chase Brown": {
@@ -25,9 +25,9 @@
 },
 "Ja'Marr Chase": {
 "rec": 9,
-"rec_yds": 120,
+"rec_yds": 121,
 "rec_td_lengths": [
-27
+28
 ]
 },
 "Tee Higgins": {
@@ -91,7 +91,7 @@
 },
 "defenses": {
 "CIN": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,

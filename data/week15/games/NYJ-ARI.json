@@ -1,0 +1,36 @@
+{
+"status": "live",
+"clock": "Q1 11:50",
+"score": {
+"ARI": 0,
+"NYJ": 0
+},
+"players": {
+"Geno Smith": {
+"int": 1
+},
+"Garrett Wilson": {},
+"Tyler Allgeier": {
+"rush_att": 4,
+"rush_yds": 23
+}
+},
+"kickers": {},
+"defenses": {
+"NYJ": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"ARI": {
+"sacks": 0,
+"int": 1,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}

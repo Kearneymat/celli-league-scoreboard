@@ -1,9 +1,9 @@
 {
-"status": "live",
-"clock": "Q4 1:54",
+"status": "final",
+"clock": "Final",
 "score": {
 "WAS": 21,
-"ATL": 14
+"ATL": 22
 },
 "players": {
 "Bijan Robinson": {
@@ -13,8 +13,8 @@
 "rec_yds": 12
 },
 "Kyle Pitts": {
-"rec": 4,
-"rec_yds": 35,
+"rec": 6,
+"rec_yds": 57,
 "rec_td_lengths": [
 7
 ]
@@ -43,13 +43,13 @@
 "defenses": {
 "ATL": {
 "sacks": 2,
-"int": 1,
+"int": 2,
 "fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "WAS": {
-"sacks": 1,
+"sacks": 2,
 "int": 1,
 "fum_rec": 1,
 "safeties": 0,

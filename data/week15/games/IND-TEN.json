@@ -1,14 +1,14 @@
 {
-"status": "live",
-"clock": "Q4 4:50",
+"status": "final",
+"clock": "Final",
 "score": {
 "TEN": 20,
 "IND": 14
 },
 "players": {
 "Anthony Richardson": {
-"pass_cmp": 14,
-"pass_yds": 92,
+"pass_cmp": 18,
+"pass_yds": 145,
 "rush_att": 8,
 "rush_yds": 46,
 "rush_td_lengths": [
@@ -16,21 +16,21 @@
 ]
 },
 "Jonathan Taylor": {
-"rush_att": 10,
-"rush_yds": 15,
-"rec": 4,
-"rec_yds": 25
+"rush_att": 11,
+"rush_yds": 16,
+"rec": 5,
+"rec_yds": 30
 },
 "Tyler Warren": {
-"rec": 7,
-"rec_yds": 46,
+"rec": 8,
+"rec_yds": 65,
 "fl": 1
 },
 "Cam Ward": {
 "pass_cmp": 25,
 "pass_yds": 249,
-"rush_att": 3,
-"rush_yds": 9,
+"rush_att": 4,
+"rush_yds": 8,
 "pass_td_lengths": [
 10,
 9
@@ -73,7 +73,7 @@
 "def_st_td_lengths": []
 },
 "TEN": {
-"sacks": 0,
+"sacks": 2,
 "int": 0,
 "fum_rec": 1,
 "safeties": 0,
