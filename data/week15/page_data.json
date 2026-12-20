@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 134,
+"total": 204,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -13,19 +13,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -60,19 +72,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -89,19 +101,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -111,7 +127,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -121,45 +137,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Malik Nabers",
 "team": "NYG",
-"pts": 12,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"76 rec yds",
+"94 rec yds",
+9
+],
+[
+"18-yd TD catch",
 7
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -192,7 +212,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -235,7 +255,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -243,23 +263,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Ben",
 "champ": false,
-"total": 131,
+"total": 178,
 "comm": null,
 "prev": 4277,
 "alive": true,
@@ -268,19 +287,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -297,15 +328,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -317,7 +348,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -334,15 +365,15 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -350,8 +381,7 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -374,26 +404,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -420,19 +454,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -455,7 +489,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -474,7 +508,7 @@
 1
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -518,7 +552,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 132,
+"total": 198,
 "comm": null,
 "prev": 4505,
 "alive": true,
@@ -527,19 +561,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -556,19 +602,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -585,15 +631,15 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -601,8 +647,7 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -629,26 +674,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -658,7 +706,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -675,19 +723,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -704,7 +752,7 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 8,
+"pts": 20,
 "comm": null,
 "bd": [
 [
@@ -712,11 +760,15 @@
 6
 ],
 [
+"50-yd FG",
+12
+],
+[
 "2 XP",
 2
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -760,7 +812,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 202,
+"total": 241,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -815,7 +867,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -840,15 +892,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -860,7 +912,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -927,57 +979,65 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -1030,7 +1090,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -1038,23 +1098,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 144,
+"total": 198,
 "comm": null,
 "prev": 4390,
 "alive": true,
@@ -1063,35 +1122,47 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -1104,9 +1175,13 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -1180,26 +1255,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -1209,7 +1287,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -1257,7 +1335,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -1310,7 +1388,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 }
 ]
@@ -1318,7 +1396,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 237,
+"total": 271,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -1327,16 +1405,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -1349,25 +1427,29 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -1378,22 +1460,22 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -1405,7 +1487,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -1422,15 +1504,15 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -1438,8 +1520,7 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1480,7 +1561,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -1490,26 +1571,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -1532,7 +1613,7 @@
 6
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -1547,7 +1628,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -1590,7 +1671,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -1598,23 +1679,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 137,
+"total": 159,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -1669,7 +1749,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -1694,15 +1774,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -1714,7 +1794,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -1731,19 +1811,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -1763,7 +1847,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -1773,8 +1857,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -1808,7 +1891,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -1851,7 +1934,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -1859,23 +1942,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Snipes",
 "champ": false,
-"total": 76,
+"total": 98,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -1884,9 +1966,13 @@
 "pos": "QB",
 "name": "Shedeur Sanders",
 "team": "CLE",
-"pts": -13,
+"pts": -8,
 "comm": null,
 "bd": [
+[
+"208 pass yds",
+5
+],
 [
 "2 INT",
 -10
@@ -1896,7 +1982,7 @@
 -3
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -1911,23 +1997,23 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Sean Tucker",
 "team": "TB",
-"pts": 27,
+"pts": 30,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"20 rushes",
+10
 ],
 [
-"77 rush yds",
-7
+"89 rush yds",
+8
 ],
 [
 "1-yd TD run",
@@ -1938,7 +2024,7 @@
 6
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -1963,7 +2049,7 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -2009,26 +2095,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2067,7 +2157,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -2130,7 +2220,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 }
 ]
@@ -2138,7 +2228,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 154,
+"total": 171,
 "comm": null,
 "prev": 3821,
 "alive": true,
@@ -2185,7 +2275,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -2195,7 +2285,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -2210,22 +2300,22 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -2237,7 +2327,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2284,19 +2374,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2306,7 +2400,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -2359,19 +2453,23 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
 "14 pts allowed",
 5
+],
+[
+"1 sacks",
+2
 ],
 [
 "1 INT",
@@ -2390,7 +2488,7 @@
 0
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -2408,7 +2506,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 181,
+"total": 226,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -2417,26 +2515,7 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
-"comm": null,
-"bd": [
-[
-"42-yd TD pass",
-10
-],
-[
-"1 INT",
--5
-]
-],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
-"on": true
-},
-{
-"pos": "QB",
-"name": "Cam Ward",
-"team": "TEN",
-"pts": 28,
+"pts": 30,
 "comm": null,
 "bd": [
 [
@@ -2444,8 +2523,39 @@
 7
 ],
 [
-"237 pass yds",
+"256 pass yds",
+10
+],
+[
+"42-yd TD pass",
+10
+],
+[
+"27-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
+]
+],
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
+"on": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 32,
+"comm": null,
+"bd": [
+[
+"25 completions",
+10
+],
+[
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -2456,7 +2566,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -2481,15 +2591,15 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -2497,22 +2607,21 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -2524,7 +2633,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2552,7 +2661,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -2569,19 +2678,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2596,7 +2709,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -2635,7 +2748,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -2672,7 +2785,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -2688,7 +2801,7 @@
 0
 ]
 ],
-"game": "BAL 7 @ PIT 10 \u00b7 Q4 12:40",
+"game": "BAL 10 @ PIT 13 \u00b7 Q4 2:44",
 "on": true
 }
 ]
@@ -2696,7 +2809,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 118,
+"total": 177,
 "comm": null,
 "prev": 3627,
 "alive": true,
@@ -2705,26 +2818,7 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
-"comm": null,
-"bd": [
-[
-"42-yd TD pass",
-10
-],
-[
-"1 INT",
--5
-]
-],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
-"on": true
-},
-{
-"pos": "QB",
-"name": "Cam Ward",
-"team": "TEN",
-"pts": 28,
+"pts": 30,
 "comm": null,
 "bd": [
 [
@@ -2732,8 +2826,39 @@
 7
 ],
 [
-"237 pass yds",
+"256 pass yds",
+10
+],
+[
+"42-yd TD pass",
+10
+],
+[
+"27-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
+]
+],
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
+"on": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 32,
+"comm": null,
+"bd": [
+[
+"25 completions",
+10
+],
+[
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -2744,22 +2869,22 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -2771,7 +2896,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2788,19 +2913,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -2824,7 +2949,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -2834,26 +2959,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -2863,7 +2991,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -2878,7 +3006,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -2905,7 +3033,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -2913,16 +3041,15 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2939,7 +3066,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 130,
+"total": 138,
 "comm": null,
 "prev": 4167,
 "alive": true,
@@ -2968,15 +3095,15 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -2984,8 +3111,7 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3001,15 +3127,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -3021,7 +3147,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -3063,7 +3189,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -3073,8 +3199,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3090,19 +3215,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -3121,7 +3246,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -3175,7 +3300,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 146,
+"total": 206,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -3210,35 +3335,47 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Sean Tucker",
 "team": "TB",
-"pts": 27,
+"pts": 30,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"20 rushes",
+10
 ],
 [
-"77 rush yds",
-7
+"89 rush yds",
+8
 ],
 [
 "1-yd TD run",
@@ -3249,7 +3386,7 @@
 6
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -3279,7 +3416,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -3296,19 +3433,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -3318,8 +3459,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3335,19 +3475,23 @@
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -3366,7 +3510,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -3409,7 +3553,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -3417,23 +3561,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 163,
+"total": 223,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -3450,23 +3593,23 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -3479,9 +3622,13 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -3498,15 +3645,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -3518,7 +3665,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -3570,45 +3717,53 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -3634,7 +3789,7 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 8,
+"pts": 20,
 "comm": null,
 "bd": [
 [
@@ -3642,11 +3797,15 @@
 6
 ],
 [
+"50-yd FG",
+12
+],
+[
 "2 XP",
 2
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -3679,7 +3838,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -3687,23 +3846,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 146,
+"total": 211,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -3750,34 +3908,46 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -3789,7 +3959,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -3830,19 +4000,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -3862,7 +4036,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -3877,33 +4051,33 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 8,
+"pts": 20,
 "comm": null,
 "bd": [
 [
@@ -3911,11 +4085,15 @@
 6
 ],
 [
+"50-yd FG",
+12
+],
+[
 "2 XP",
 2
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -3932,7 +4110,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -3940,16 +4118,15 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3966,7 +4143,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 131,
+"total": 175,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -4013,19 +4190,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4042,15 +4231,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -4062,7 +4251,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4095,7 +4284,7 @@
 10
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4105,8 +4294,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4140,26 +4328,30 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -4178,7 +4370,7 @@
 3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -4195,7 +4387,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -4203,16 +4395,15 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -4229,7 +4420,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 223,
+"total": 277,
 "comm": null,
 "prev": 3949,
 "alive": true,
@@ -4276,16 +4467,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -4298,9 +4489,13 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4325,34 +4520,34 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -4364,7 +4559,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4395,11 +4590,23 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 0,
+"pts": 17,
 "comm": null,
-"bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"56 rec yds",
+5
+],
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4408,7 +4615,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -4425,19 +4632,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -4456,7 +4663,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -4471,7 +4678,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -4504,7 +4711,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -4512,23 +4719,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Hurls",
 "champ": false,
-"total": 102,
+"total": 171,
 "comm": null,
 "prev": 4043,
 "alive": true,
@@ -4537,38 +4743,61 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 14,
+"pts": 32,
 "comm": null,
 "bd": [
 [
+"21 completions",
+6
+],
+[
+"215 pass yds",
+6
+],
+[
 "11-yd TD pass",
 7
+],
+[
+"4-yd TD pass",
+6
 ],
 [
 "12-yd TD run",
 7
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4583,22 +4812,22 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -4610,22 +4839,22 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chase Brown",
 "team": "CIN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
-"77 rush yds",
-7
+"88 rush yds",
+8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4635,18 +4864,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 0,
+"pts": 17,
 "comm": null,
-"bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"56 rec yds",
+5
+],
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4668,7 +4908,7 @@
 10
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4678,7 +4918,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -4688,7 +4928,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -4703,7 +4943,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -4728,7 +4968,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -4745,7 +4985,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -4753,23 +4993,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 176,
+"total": 216,
 "comm": null,
 "prev": 4179,
 "alive": true,
@@ -4804,38 +5043,50 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -4852,15 +5103,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -4872,7 +5123,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -4900,7 +5151,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -4910,7 +5161,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -4929,7 +5180,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -4946,19 +5197,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -5022,7 +5273,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 202,
+"total": 265,
 "comm": null,
 "prev": 4209,
 "alive": true,
@@ -5031,35 +5282,46 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 14,
+"pts": 32,
 "comm": null,
 "bd": [
 [
+"21 completions",
+6
+],
+[
+"215 pass yds",
+6
+],
+[
 "11-yd TD pass",
 7
+],
+[
+"4-yd TD pass",
+6
 ],
 [
 "12-yd TD run",
 7
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -5070,7 +5332,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5080,22 +5342,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -5107,26 +5369,26 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5181,19 +5443,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -5203,26 +5469,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5237,7 +5507,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -5256,7 +5526,7 @@
 3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -5299,7 +5569,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -5307,23 +5577,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 83,
+"total": 102,
 "comm": null,
 "prev": 4033,
 "alive": false,
@@ -5332,16 +5601,16 @@
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -5352,22 +5621,26 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Baker Mayfield",
 "team": "TB",
-"pts": -10,
+"pts": -13,
 "comm": null,
 "bd": [
 [
 "2 INT",
 -10
+],
+[
+"1 lost fumble",
+-3
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -5377,22 +5650,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -5404,7 +5677,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -5421,11 +5694,23 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 0,
+"pts": 17,
 "comm": null,
-"bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"56 rec yds",
+5
+],
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5434,8 +5719,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5444,7 +5728,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5454,7 +5738,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -5474,7 +5758,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -5503,7 +5787,7 @@
 3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -5563,7 +5847,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 86,
+"total": 131,
 "comm": null,
 "prev": 4234,
 "alive": false,
@@ -5582,34 +5866,46 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -5617,26 +5913,25 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5665,7 +5960,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -5675,7 +5970,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5685,8 +5980,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -5702,19 +5996,23 @@
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5739,7 +6037,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5793,7 +6091,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 119,
+"total": 170,
 "comm": null,
 "prev": 4115,
 "alive": false,
@@ -5802,16 +6100,16 @@
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -5822,26 +6120,38 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -5858,15 +6168,15 @@
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -5874,8 +6184,7 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5894,7 +6203,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -5911,19 +6220,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -5933,7 +6246,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -5972,7 +6285,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -6015,7 +6328,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -6023,23 +6336,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 98,
+"total": 122,
 "comm": null,
 "prev": 4003,
 "alive": false,
@@ -6048,15 +6360,19 @@
 "pos": "QB",
 "name": "Baker Mayfield",
 "team": "TB",
-"pts": -10,
+"pts": -13,
 "comm": null,
 "bd": [
 [
 "2 INT",
 -10
+],
+[
+"1 lost fumble",
+-3
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -6071,7 +6387,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -6104,7 +6420,7 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -6138,8 +6454,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6155,38 +6470,42 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -6225,7 +6544,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -6258,7 +6577,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -6266,23 +6585,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Kearney",
 "champ": false,
-"total": 184,
+"total": 221,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -6387,15 +6705,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -6407,7 +6725,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -6446,11 +6764,23 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 0,
+"pts": 17,
 "comm": null,
-"bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"56 rec yds",
+5
+],
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6459,7 +6789,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -6476,19 +6806,23 @@
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -6505,16 +6839,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6546,7 +6879,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -6554,23 +6887,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Paradis",
 "champ": false,
-"total": 264,
+"total": 300,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -6617,16 +6949,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -6639,9 +6971,13 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -6674,15 +7010,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -6694,7 +7030,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -6704,7 +7040,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -6732,26 +7068,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -6768,19 +7108,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -6795,7 +7135,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -6814,7 +7154,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -6884,7 +7224,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 180,
+"total": 228,
 "comm": null,
 "prev": 4015,
 "alive": false,
@@ -6893,16 +7233,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -6915,25 +7255,29 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -6944,7 +7288,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -6961,15 +7305,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -6981,7 +7325,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -6998,19 +7342,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7020,7 +7368,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -7030,7 +7378,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7040,7 +7388,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -7057,19 +7405,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -7086,7 +7434,7 @@
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 14,
+"pts": 15,
 "comm": null,
 "bd": [
 [
@@ -7094,11 +7442,11 @@
 9
 ],
 [
-"5 XP",
-5
+"6 XP",
+6
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7115,7 +7463,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -7123,23 +7471,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Putin",
 "champ": false,
-"total": 228,
+"total": 277,
 "comm": null,
 "prev": 3703,
 "alive": false,
@@ -7230,34 +7577,7 @@
 "pos": "RB",
 "name": "Sean Tucker",
 "team": "TB",
-"pts": 27,
-"comm": null,
-"bd": [
-[
-"18 rushes",
-8
-],
-[
-"77 rush yds",
-7
-],
-[
-"1-yd TD run",
-6
-],
-[
-"1-yd TD run",
-6
-]
-],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
-"on": true
-},
-{
-"pos": "RB",
-"name": "Tony Pollard",
-"team": "TEN",
-"pts": 21,
+"pts": 30,
 "comm": null,
 "bd": [
 [
@@ -7265,11 +7585,38 @@
 10
 ],
 [
-"111 rush yds",
-11
+"89 rush yds",
+8
+],
+[
+"1-yd TD run",
+6
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
+"on": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 29,
+"comm": null,
+"bd": [
+[
+"25 rushes",
+15
+],
+[
+"143 rush yds",
+14
+]
+],
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -7289,8 +7636,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7299,64 +7645,72 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -7393,14 +7747,14 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -7408,16 +7762,15 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -7434,7 +7787,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 317,
+"total": 354,
 "comm": null,
 "prev": 3884,
 "alive": false,
@@ -7469,16 +7822,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -7491,9 +7844,13 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7536,15 +7893,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -7556,7 +7913,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7623,26 +7980,30 @@
 9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7652,7 +8013,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -7675,7 +8036,7 @@
 6
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7728,7 +8089,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -7736,23 +8097,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Svendson",
 "champ": false,
-"total": 161,
+"total": 213,
 "comm": null,
 "prev": 4295,
 "alive": false,
@@ -7787,20 +8147,31 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 14,
+"pts": 32,
 "comm": null,
 "bd": [
 [
+"21 completions",
+6
+],
+[
+"215 pass yds",
+6
+],
+[
 "11-yd TD pass",
 7
+],
+[
+"4-yd TD pass",
+6
 ],
 [
 "12-yd TD run",
 7
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7834,15 +8205,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -7854,7 +8225,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7886,26 +8257,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -7915,7 +8289,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -7940,14 +8314,14 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 8,
+"pts": 20,
 "comm": null,
 "bd": [
 [
@@ -7955,11 +8329,15 @@
 6
 ],
 [
+"50-yd FG",
+12
+],
+[
 "2 XP",
 2
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -8002,7 +8380,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -8010,23 +8388,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Tansey",
 "champ": false,
-"total": 111,
+"total": 151,
 "comm": null,
 "prev": 3752,
 "alive": false,
@@ -8035,16 +8412,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -8057,25 +8434,29 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -8086,7 +8467,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8111,7 +8492,7 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -8121,26 +8502,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -8160,7 +8545,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8170,7 +8555,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -8180,7 +8565,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -8210,14 +8595,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -8225,16 +8610,15 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8256,7 +8640,7 @@
 0
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 }
 ]
@@ -8264,7 +8648,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 163,
+"total": 200,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -8273,16 +8657,16 @@
 "pos": "QB",
 "name": "Cam Ward",
 "team": "TEN",
-"pts": 28,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"22 completions",
-7
+"25 completions",
+10
 ],
 [
-"237 pass yds",
-8
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -8293,26 +8677,38 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -8355,15 +8751,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -8375,7 +8771,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -8407,7 +8803,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -8430,7 +8826,7 @@
 10
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -8440,7 +8836,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8465,7 +8861,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -8492,7 +8888,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -8500,16 +8896,15 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8526,7 +8921,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 61,
+"total": 109,
 "comm": null,
 "prev": 3658,
 "alive": false,
@@ -8535,26 +8930,7 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
-"comm": null,
-"bd": [
-[
-"42-yd TD pass",
-10
-],
-[
-"1 INT",
--5
-]
-],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
-"on": true
-},
-{
-"pos": "QB",
-"name": "Cam Ward",
-"team": "TEN",
-"pts": 28,
+"pts": 30,
 "comm": null,
 "bd": [
 [
@@ -8562,8 +8938,39 @@
 7
 ],
 [
-"237 pass yds",
+"256 pass yds",
+10
+],
+[
+"42-yd TD pass",
+10
+],
+[
+"27-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
+]
+],
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
+"on": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 32,
+"comm": null,
+"bd": [
+[
+"25 completions",
+10
+],
+[
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -8574,7 +8981,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8609,7 +9016,7 @@
 7
 ]
 ],
-"game": "BAL 7 @ PIT 10 \u00b7 Q4 12:40",
+"game": "BAL 10 @ PIT 13 \u00b7 Q4 2:44",
 "on": true
 },
 {
@@ -8626,29 +9033,38 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -8658,7 +9074,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8683,7 +9099,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -8740,7 +9156,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 }
 ]
@@ -8748,7 +9164,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 134,
+"total": 187,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -8757,16 +9173,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -8779,9 +9195,13 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -8796,22 +9216,22 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -8823,26 +9243,26 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8891,11 +9311,23 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 0,
+"pts": 17,
 "comm": null,
-"bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"56 rec yds",
+5
+],
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8904,7 +9336,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8921,19 +9353,23 @@
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -8950,16 +9386,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -8995,7 +9430,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 }
 ]
@@ -9003,7 +9438,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 151,
+"total": 159,
 "comm": null,
 "prev": 3988,
 "alive": false,
@@ -9046,7 +9481,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9079,15 +9514,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -9099,7 +9534,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -9155,7 +9590,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9180,7 +9615,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -9215,7 +9650,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9248,7 +9683,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -9256,23 +9691,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 200,
+"total": 261,
 "comm": null,
 "prev": 4275,
 "alive": false,
@@ -9281,16 +9715,16 @@
 "pos": "QB",
 "name": "Bryce Young",
 "team": "CAR",
-"pts": 48,
+"pts": 63,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"23 completions",
+8
 ],
 [
-"301 pass yds",
-15
+"340 pass yds",
+19
 ],
 [
 "56-yd TD pass",
@@ -9303,28 +9737,44 @@
 [
 "5-yd TD pass",
 6
+],
+[
+"36-yd TD pass",
+9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -9367,15 +9817,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -9387,7 +9837,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -9411,7 +9861,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9421,45 +9871,49 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -9482,7 +9936,7 @@
 6
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -9515,7 +9969,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9559,7 +10013,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 156,
+"total": 164,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -9626,15 +10080,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -9646,22 +10100,22 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Josh Jacobs",
 "team": "GB",
-"pts": 25,
+"pts": 26,
 "comm": null,
 "bd": [
 [
-"21 rushes",
-11
+"22 rushes",
+12
 ],
 [
-"80 rush yds",
+"82 rush yds",
 8
 ],
 [
@@ -9669,8 +10123,7 @@
 6
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9701,7 +10154,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -9711,8 +10164,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9721,7 +10173,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9738,19 +10190,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -9783,7 +10235,7 @@
 2
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9810,7 +10262,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -9828,7 +10280,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 173,
+"total": 232,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -9837,26 +10289,7 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
-"comm": null,
-"bd": [
-[
-"42-yd TD pass",
-10
-],
-[
-"1 INT",
--5
-]
-],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
-"on": true
-},
-{
-"pos": "QB",
-"name": "Cam Ward",
-"team": "TEN",
-"pts": 28,
+"pts": 30,
 "comm": null,
 "bd": [
 [
@@ -9864,8 +10297,39 @@
 7
 ],
 [
-"237 pass yds",
+"256 pass yds",
+10
+],
+[
+"42-yd TD pass",
+10
+],
+[
+"27-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
+]
+],
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
+"on": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 32,
+"comm": null,
+"bd": [
+[
+"25 completions",
+10
+],
+[
+"249 pass yds",
+9
 ],
 [
 "10-yd TD pass",
@@ -9876,7 +10340,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -9901,34 +10365,34 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -9940,7 +10404,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -9968,26 +10432,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -9997,26 +10465,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -10043,16 +10511,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -10104,7 +10571,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 }
 ]
@@ -10112,7 +10579,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 186,
+"total": 247,
 "comm": null,
 "prev": 3081,
 "alive": false,
@@ -10159,19 +10626,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -10204,38 +10683,42 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Cam Skattebo",
 "team": "NYG",
-"pts": 11,
+"pts": 20,
 "comm": null,
 "bd": [
 [
-"50 rush yds",
-5
+"17 rushes",
+7
+],
+[
+"76 rush yds",
+7
 ],
 [
 "4-yd TD run",
 6
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -10277,7 +10760,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -10287,22 +10770,30 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Kyle Pitts",
 "team": "ATL",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"4 catches",
+7
+],
+[
+"35 rec yds",
+5
+],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -10330,7 +10821,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -10349,7 +10840,7 @@
 3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -10382,7 +10873,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -10390,23 +10881,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 212,
+"total": 219,
 "comm": null,
 "prev": 3645,
 "alive": false,
@@ -10507,15 +10997,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -10527,7 +11017,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -10555,7 +11045,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -10565,8 +11055,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10575,7 +11064,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -10592,19 +11081,19 @@
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -10614,7 +11103,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 7 @ PIT 10 \u00b7 Q4 12:40",
+"game": "BAL 10 @ PIT 13 \u00b7 Q4 2:44",
 "on": true
 },
 {
@@ -10641,7 +11130,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -10685,7 +11174,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 198,
+"total": 215,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -10780,15 +11269,15 @@
 "pos": "RB",
 "name": "Chase Brown",
 "team": "CIN",
-"pts": 7,
+"pts": 8,
 "comm": null,
 "bd": [
 [
-"77 rush yds",
-7
+"88 rush yds",
+8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -10803,7 +11292,7 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -10859,19 +11348,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -10896,7 +11389,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -10933,7 +11426,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -10966,12 +11459,16 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 21,
+"pts": 23,
 "comm": null,
 "bd": [
 [
 "14 pts allowed",
 5
+],
+[
+"1 sacks",
+2
 ],
 [
 "1 INT",
@@ -10990,7 +11487,7 @@
 0
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 }
 ]
@@ -10998,7 +11495,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 81,
+"total": 90,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -11065,19 +11562,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -11116,7 +11613,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -11160,16 +11657,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11215,7 +11711,7 @@
 0
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 }
 ]
@@ -11223,7 +11719,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 225,
+"total": 258,
 "comm": null,
 "prev": 3304,
 "alive": false,
@@ -11232,20 +11728,31 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 14,
+"pts": 32,
 "comm": null,
 "bd": [
 [
+"21 completions",
+6
+],
+[
+"215 pass yds",
+6
+],
+[
 "11-yd TD pass",
 7
+],
+[
+"4-yd TD pass",
+6
 ],
 [
 "12-yd TD run",
 7
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -11259,7 +11766,7 @@
 6
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -11306,19 +11813,19 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -11381,7 +11888,7 @@
 9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -11391,8 +11898,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11468,7 +11974,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -11501,7 +12007,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -11509,23 +12015,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 206,
+"total": 260,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -11572,34 +12077,45 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 14,
+"pts": 32,
 "comm": null,
 "bd": [
 [
+"21 completions",
+6
+],
+[
+"215 pass yds",
+6
+],
+[
 "11-yd TD pass",
 7
+],
+[
+"4-yd TD pass",
+6
 ],
 [
 "12-yd TD run",
 7
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -11611,23 +12127,23 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Sean Tucker",
 "team": "TB",
-"pts": 27,
+"pts": 30,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"20 rushes",
+10
 ],
 [
-"77 rush yds",
-7
+"89 rush yds",
+8
 ],
 [
 "1-yd TD run",
@@ -11638,7 +12154,7 @@
 6
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -11695,19 +12211,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -11717,8 +12237,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -11732,26 +12251,30 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -11782,7 +12305,7 @@
 "comm": null,
 "bd": [
 [
-"7 pts allowed",
+"10 pts allowed",
 10
 ],
 [
@@ -11798,14 +12321,14 @@
 0
 ]
 ],
-"game": "BAL 7 @ PIT 10 \u00b7 Q4 12:40",
+"game": "BAL 10 @ PIT 13 \u00b7 Q4 2:44",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -11813,23 +12336,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 203,
+"total": 238,
 "comm": null,
 "prev": 3515,
 "alive": false,
@@ -11902,15 +12424,15 @@
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -11922,7 +12444,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -11942,7 +12464,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 7 @ PIT 10 \u00b7 Q4 12:40",
+"game": "BAL 10 @ PIT 13 \u00b7 Q4 2:44",
 "on": true
 },
 {
@@ -11971,11 +12493,23 @@
 "pos": "WR",
 "name": "Christian Watson",
 "team": "GB",
-"pts": 0,
+"pts": 17,
 "comm": null,
-"bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"bd": [
+[
+"6 catches",
+6
+],
+[
+"56 rec yds",
+5
+],
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11984,7 +12518,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -12003,45 +12537,49 @@
 8
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Harold Fannin",
 "team": "CLE",
-"pts": 28,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"6 catches",
-11
+"7 catches",
+13
 ],
 [
-"90 rec yds",
-17
+"114 rec yds",
+21
 ]
 ],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Tyler Warren",
 "team": "IND",
-"pts": 6,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"7 catches",
+13
+],
+[
+"46 rec yds",
+7
 ],
 [
 "1 lost fumble",
 -3
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -12060,7 +12598,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -12107,7 +12645,7 @@
 0
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 }
 ]
@@ -12115,7 +12653,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 192,
+"total": 201,
 "comm": null,
 "prev": 3698,
 "alive": false,
@@ -12160,34 +12698,34 @@
 "pos": "RB",
 "name": "Tony Pollard",
 "team": "TEN",
-"pts": 21,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"25 rushes",
+15
 ],
 [
-"111 rush yds",
-11
+"143 rush yds",
+14
 ]
 ],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Chuba Hubbard",
 "team": "CAR",
-"pts": 31,
+"pts": 32,
 "comm": null,
 "bd": [
 [
-"18 rushes",
-8
+"19 rushes",
+9
 ],
 [
-"101 rush yds",
+"100 rush yds",
 10
 ],
 [
@@ -12199,7 +12737,7 @@
 7
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -12209,7 +12747,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -12259,7 +12797,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -12269,7 +12807,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -12338,7 +12876,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -12430,7 +12968,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -12481,7 +13019,7 @@
 9
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -12614,7 +13152,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 50,
+"total": 80,
 "comm": null,
 "prev": 3912,
 "alive": false,
@@ -12633,19 +13171,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -12655,7 +13205,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -12680,7 +13230,7 @@
 -3
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -12711,10 +13261,15 @@
 "pos": "WR",
 "name": "Nico Collins",
 "team": "HOU",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -12761,7 +13316,7 @@
 5
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
@@ -12780,7 +13335,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -12834,7 +13389,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 187,
+"total": 219,
 "comm": null,
 "prev": 3495,
 "alive": false,
@@ -12881,20 +13436,31 @@
 "pos": "QB",
 "name": "Jordan Love",
 "team": "GB",
-"pts": 14,
+"pts": 32,
 "comm": null,
 "bd": [
 [
+"21 completions",
+6
+],
+[
+"215 pass yds",
+6
+],
+[
 "11-yd TD pass",
 7
+],
+[
+"4-yd TD pass",
+6
 ],
 [
 "12-yd TD run",
 7
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12966,8 +13532,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -12976,7 +13541,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 14 @ TEN 20 \u00b7 Q4 14:59",
+"game": "IND 14 @ TEN 20 \u00b7 Q4 4:50",
 "on": true
 },
 {
@@ -12986,7 +13551,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -13005,22 +13570,26 @@
 7
 ]
 ],
-"game": "NO 25 @ TB 17 \u00b7 Q4 15:00",
+"game": "NO 25 @ TB 20 \u00b7 Q4 10:16",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Dalton Schultz",
 "team": "HOU",
-"pts": 7,
+"pts": 14,
 "comm": null,
 "bd": [
 [
-"4 catches",
-7
+"5 catches",
+9
+],
+[
+"36 rec yds",
+5
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -13047,7 +13616,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -13066,7 +13635,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q3 1:13",
+"game": "JAX 16 @ HOU 10 \u00b7 Q4 8:27",
 "on": true
 },
 {
@@ -13099,7 +13668,7 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 16,
+"pts": 23,
 "comm": null,
 "bd": [
 [
@@ -13107,23 +13676,22 @@
 10
 ],
 [
-"3 sacks",
-6
+"4 sacks",
+8
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "MIA 7 @ GB 21 \u00b7 Q4 10:35",
-"on": true
+"game": "MIA 7 @ GB 28 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 61,
+"total": 100,
 "comm": null,
 "prev": 3570,
 "alive": false,
@@ -13132,19 +13700,31 @@
 "pos": "QB",
 "name": "Joe Burrow",
 "team": "CIN",
-"pts": 5,
+"pts": 30,
 "comm": null,
 "bd": [
 [
+"22 completions",
+7
+],
+[
+"256 pass yds",
+10
+],
+[
 "42-yd TD pass",
 10
+],
+[
+"27-yd TD pass",
+8
 ],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -13221,19 +13801,23 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 15,
+"pts": 29,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"9 catches",
+9
 ],
 [
-"89 rec yds",
+"120 rec yds",
+12
+],
+[
+"27-yd TD catch",
 8
 ]
 ],
-"game": "CIN 13 @ CAR 38 \u00b7 End Q3",
+"game": "CIN 20 @ CAR 45 \u00b7 Q4 7:16",
 "on": true
 },
 {
@@ -13243,7 +13827,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -13262,7 +13846,7 @@
 7
 ]
 ],
-"game": "ATL 14 @ WAS 21 \u00b7 Q4 8:44",
+"game": "ATL 14 @ WAS 21 \u00b7 Q4 1:54",
 "on": true
 },
 {
@@ -13291,7 +13875,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 10 @ NYG 14 \u00b7 Q4 8:56",
+"game": "CLE 10 @ NYG 21 \u00b7 Q4 2:00",
 "on": true
 },
 {
@@ -13344,43 +13928,43 @@
 "live": false
 },
 {
-"t": "MIA 7 @ GB 21",
-"s": "Q4 10:35",
-"live": true
+"t": "MIA 7 @ GB 28",
+"s": "Final",
+"live": false
 },
 {
-"t": "NO 25 @ TB 17",
-"s": "Q4 15:00",
+"t": "NO 25 @ TB 20",
+"s": "Q4 10:16",
 "live": true
 },
 {
 "t": "IND 14 @ TEN 20",
-"s": "Q4 14:59",
+"s": "Q4 4:50",
 "live": true
 },
 {
 "t": "ATL 14 @ WAS 21",
-"s": "Q4 8:44",
+"s": "Q4 1:54",
 "live": true
 },
 {
-"t": "CIN 13 @ CAR 38",
-"s": "End Q3",
+"t": "CIN 20 @ CAR 45",
+"s": "Q4 7:16",
 "live": true
 },
 {
-"t": "CLE 10 @ NYG 14",
-"s": "Q4 8:56",
+"t": "CLE 10 @ NYG 21",
+"s": "Q4 2:00",
 "live": true
 },
 {
-"t": "BAL 7 @ PIT 10",
-"s": "Q4 12:40",
+"t": "BAL 10 @ PIT 13",
+"s": "Q4 2:44",
 "live": true
 },
 {
 "t": "JAX 16 @ HOU 10",
-"s": "Q3 1:13",
+"s": "Q4 8:27",
 "live": true
 },
 {
