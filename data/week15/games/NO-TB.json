@@ -1,21 +1,25 @@
 {
 "status": "live",
-"clock": "Q1 8:19",
+"clock": "Q2 14:19",
 "score": {
 "TB": 0,
-"NO": 0
+"NO": 3
 },
 "players": {
 "Juwan Johnson": {},
 "Baker Mayfield": {
-"pass_cmp": 1,
-"pass_yds": 7,
+"pass_cmp": 5,
+"pass_yds": 51,
 "rush_att": 1,
 "rush_yds": 6
 },
 "Sean Tucker": {
-"rush_att": 2,
-"rush_yds": 8
+"rush_att": 7,
+"rush_yds": 39
+},
+"Emeka Egbuka": {
+"rec": 1,
+"rec_yds": 2
 }
 },
 "kickers": {},

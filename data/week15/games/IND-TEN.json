@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q1 8:17",
+"clock": "Q1 3:02",
 "score": {
 "TEN": 14,
 "IND": 0
@@ -8,7 +8,13 @@
 "players": {
 "Anthony Richardson": {
 "pass_cmp": 1,
-"pass_yds": 7
+"pass_yds": 7,
+"rush_att": 1,
+"rush_yds": 5
+},
+"Jonathan Taylor": {
+"rush_att": 2,
+"rush_yds": 5
 },
 "Tyler Warren": {
 "rec": 1,
@@ -16,8 +22,8 @@
 "fl": 1
 },
 "Cam Ward": {
-"pass_cmp": 9,
-"pass_yds": 96,
+"pass_cmp": 12,
+"pass_yds": 130,
 "rush_att": 1,
 "rush_yds": 1,
 "pass_td_lengths": [
@@ -26,14 +32,14 @@
 ]
 },
 "Tony Pollard": {
-"rush_att": 3,
-"rush_yds": 28,
+"rush_att": 5,
+"rush_yds": 37,
 "rec": 1,
 "rec_yds": 4
 },
 "Carnell Tate": {
-"rec": 2,
-"rec_yds": 10
+"rec": 3,
+"rec_yds": 21
 }
 },
 "kickers": {
@@ -46,7 +52,7 @@
 },
 "defenses": {
 "IND": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
