@@ -1,8 +1,8 @@
 {
 "status": "live",
-"clock": "Halftime",
+"clock": "Q3 8:37",
 "score": {
-"CAR": 31,
+"CAR": 38,
 "CIN": 13
 },
 "players": {
@@ -33,8 +33,8 @@
 "rec_yds": 73
 },
 "Bryce Young": {
-"pass_cmp": 16,
-"pass_yds": 253,
+"pass_cmp": 20,
+"pass_yds": 295,
 "rush_att": 1,
 "rush_yds": 9,
 "pass_td_lengths": [
@@ -44,12 +44,13 @@
 ]
 },
 "Chuba Hubbard": {
-"rush_att": 12,
-"rush_yds": 61,
-"rec": 1,
-"rec_yds": 5,
+"rush_att": 17,
+"rush_yds": 87,
+"rec": 2,
+"rec_yds": 7,
 "rush_td_lengths": [
-3
+3,
+14
 ]
 },
 "Tetairoa McMillan": {
@@ -61,15 +62,15 @@
 ]
 },
 "Tommy Tremble": {
-"rec": 5,
-"rec_yds": 31,
+"rec": 6,
+"rec_yds": 50,
 "rec_td_lengths": [
 5
 ]
 },
 "Jalen Coker": {
-"rec": 2,
-"rec_yds": 6
+"rec": 3,
+"rec_yds": 18
 }
 },
 "kickers": {
@@ -78,7 +79,7 @@
 44
 ],
 "fg_missed_dist": [],
-"xp_made": 4,
+"xp_made": 5,
 "xp_missed": 0
 }
 },

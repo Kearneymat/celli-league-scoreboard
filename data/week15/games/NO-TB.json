@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q3 12:01",
+"clock": "Q3 4:00",
 "score": {
-"TB": 10,
-"NO": 6
+"TB": 17,
+"NO": 12
 },
 "players": {
 "Juwan Johnson": {
@@ -11,22 +11,23 @@
 "rec_yds": 40
 },
 "Baker Mayfield": {
-"pass_cmp": 8,
-"pass_yds": 75,
+"pass_cmp": 12,
+"pass_yds": 122,
 "int": 1,
 "rush_att": 3,
 "rush_yds": 21
 },
 "Sean Tucker": {
-"rush_att": 13,
-"rush_yds": 56,
+"rush_att": 17,
+"rush_yds": 65,
 "rush_td_lengths": [
+1,
 1
 ]
 },
 "Cade Otton": {
-"rec": 1,
-"rec_yds": 15
+"rec": 2,
+"rec_yds": 32
 },
 "Emeka Egbuka": {
 "rec": 1,
@@ -39,7 +40,7 @@
 34
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },

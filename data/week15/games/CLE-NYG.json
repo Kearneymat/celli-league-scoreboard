@@ -1,22 +1,22 @@
 {
 "status": "live",
-"clock": "Q3 10:47",
+"clock": "Q3 3:02",
 "score": {
-"NYG": 0,
+"NYG": 7,
 "CLE": 10
 },
 "players": {
 "Shedeur Sanders": {
-"pass_cmp": 9,
-"pass_yds": 135,
+"pass_cmp": 10,
+"pass_yds": 139,
 "int": 1,
 "rush_att": 7,
 "rush_yds": 21,
 "fl": 1
 },
 "Harold Fannin": {
-"rec": 3,
-"rec_yds": 71
+"rec": 4,
+"rec_yds": 75
 },
 "KC Concepcion": {
 "rec": 1,
@@ -27,18 +27,21 @@
 "rec_yds": 16
 },
 "Cam Skattebo": {
-"rush_att": 8,
-"rush_yds": 23,
+"rush_att": 10,
+"rush_yds": 28,
 "rec": 1,
-"rec_yds": 5
+"rec_yds": 5,
+"rush_td_lengths": [
+4
+]
 },
 "Malik Nabers": {
-"rec": 2,
-"rec_yds": 31
+"rec": 3,
+"rec_yds": 34
 },
 "Isaiah Likely": {
-"rec": 1,
-"rec_yds": 8
+"rec": 2,
+"rec_yds": 20
 }
 },
 "kickers": {
