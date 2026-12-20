@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 67,
+"total": 71,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -21,7 +21,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -59,7 +59,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -76,10 +76,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -89,7 +94,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -99,7 +104,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -109,7 +114,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -124,7 +129,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -141,15 +146,19 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 2,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"33-yd FG",
+6
+],
 [
 "2 XP",
 2
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -192,19 +201,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -212,7 +221,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 36,
+"total": 49,
 "comm": null,
 "prev": 4277,
 "alive": true,
@@ -229,7 +238,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -249,7 +258,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -269,7 +278,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -293,17 +302,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -338,37 +352,45 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 2,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"33-yd FG",
+6
+],
 [
 "2 XP",
 2
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "K",
 "name": "Andre Szmyt",
 "team": "CLE",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
 "27-yd FG",
 3
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -412,7 +434,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 49,
+"total": 56,
 "comm": null,
 "prev": 4505,
 "alive": true,
@@ -429,7 +451,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -449,7 +471,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -469,7 +491,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -497,17 +519,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -517,7 +544,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -542,7 +569,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -559,10 +586,15 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -606,7 +638,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 126,
+"total": 124,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -656,7 +688,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -684,7 +716,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -751,10 +783,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -769,7 +806,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -784,7 +821,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -837,19 +874,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -857,7 +894,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 112,
+"total": 118,
 "comm": null,
 "prev": 4390,
 "alive": true,
@@ -874,7 +911,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -893,7 +930,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -967,17 +1004,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -987,7 +1029,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1026,7 +1068,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -1075,11 +1117,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 }
 ]
@@ -1087,7 +1129,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 96,
+"total": 88,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -1108,7 +1150,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1127,7 +1169,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1137,7 +1179,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1157,7 +1199,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -1199,7 +1241,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -1209,7 +1251,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1224,7 +1266,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -1234,7 +1276,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1244,7 +1286,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1287,19 +1329,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -1307,7 +1349,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 87,
+"total": 85,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -1357,7 +1399,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1385,7 +1427,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1402,10 +1444,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1425,7 +1472,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1435,7 +1482,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -1465,7 +1512,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1508,19 +1555,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -1528,7 +1575,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 49,
+"total": 55,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -1540,7 +1587,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -1550,7 +1597,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1580,7 +1627,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -1626,17 +1673,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1666,7 +1718,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -1725,11 +1777,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 }
 ]
@@ -1737,7 +1789,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 95,
+"total": 107,
 "comm": null,
 "prev": 3821,
 "alive": true,
@@ -1779,7 +1831,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1789,7 +1841,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1799,7 +1851,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -1809,7 +1861,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1856,10 +1908,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1869,7 +1926,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -1906,15 +1963,19 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 2,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"33-yd FG",
+6
+],
 [
 "2 XP",
 2
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -1927,9 +1988,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -1947,7 +2012,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 86,
+"total": 92,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -1964,7 +2029,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -1983,7 +2048,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2011,7 +2076,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -2021,7 +2086,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2049,7 +2114,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2066,10 +2131,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2079,7 +2149,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -2109,7 +2179,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -2152,9 +2222,13 @@
 [
 "1 sacks",
 2
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "BAL 0 @ PIT 0 \u00b7 Q1 1:44",
+"game": "BAL 0 @ PIT 3 \u00b7 Q2 8:57",
 "on": true
 }
 ]
@@ -2162,7 +2236,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 40,
+"total": 38,
 "comm": null,
 "prev": 3627,
 "alive": true,
@@ -2179,7 +2253,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2198,7 +2272,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2208,7 +2282,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2228,7 +2302,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2252,7 +2326,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2262,17 +2336,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2282,7 +2361,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -2292,7 +2371,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -2319,19 +2398,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -2381,7 +2460,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -2401,7 +2480,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2443,7 +2522,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2453,7 +2532,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -2478,7 +2557,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -2488,7 +2567,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -2542,7 +2621,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 91,
+"total": 89,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -2585,7 +2664,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2625,7 +2704,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2642,10 +2721,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2655,7 +2739,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -2680,7 +2764,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2690,7 +2774,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -2733,19 +2817,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -2753,7 +2837,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 71,
+"total": 70,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -2765,7 +2849,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2784,7 +2868,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2804,7 +2888,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2856,17 +2940,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -2881,7 +2970,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -2907,10 +2996,15 @@
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -2943,19 +3037,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -2963,7 +3057,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 77,
+"total": 76,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -3018,7 +3112,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3028,7 +3122,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3069,10 +3163,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3092,7 +3191,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3102,7 +3201,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -3117,17 +3216,22 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -3144,19 +3248,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3174,7 +3278,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 77,
+"total": 70,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -3229,7 +3333,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3249,7 +3353,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3274,7 +3378,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3284,7 +3388,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3314,7 +3418,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -3329,22 +3433,26 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
 "missed 54-yd FG",
 -1
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -3361,19 +3469,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3391,7 +3499,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 114,
+"total": 106,
 "comm": null,
 "prev": 3949,
 "alive": true,
@@ -3450,7 +3558,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3478,7 +3586,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3488,7 +3596,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3522,7 +3630,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3532,7 +3640,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -3557,7 +3665,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -3567,7 +3675,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -3577,7 +3685,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3610,19 +3718,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -3630,7 +3738,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 47,
+"total": 39,
 "comm": null,
 "prev": 4043,
 "alive": true,
@@ -3647,7 +3755,7 @@
 7
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3662,7 +3770,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3672,7 +3780,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -3682,7 +3790,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3692,7 +3800,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3702,7 +3810,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3712,7 +3820,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -3727,7 +3835,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3737,7 +3845,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3747,7 +3855,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -3757,7 +3865,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -3777,7 +3885,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3794,19 +3902,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -3857,7 +3965,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3867,7 +3975,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3887,7 +3995,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -3915,7 +4023,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -3925,7 +4033,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -3935,7 +4043,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -3960,7 +4068,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -4024,7 +4132,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 100,
+"total": 99,
 "comm": null,
 "prev": 4209,
 "alive": true,
@@ -4041,7 +4149,7 @@
 7
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4060,7 +4168,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4070,7 +4178,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4080,7 +4188,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4090,7 +4198,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4145,10 +4253,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4158,7 +4271,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4173,7 +4286,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4183,22 +4296,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
 "missed 54-yd FG",
 -1
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -4241,19 +4358,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -4261,7 +4378,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 44,
+"total": 45,
 "comm": null,
 "prev": 4033,
 "alive": false,
@@ -4282,7 +4399,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4292,7 +4409,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -4302,7 +4419,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4312,7 +4429,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4332,7 +4449,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4342,7 +4459,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4352,7 +4469,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4362,7 +4479,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -4382,7 +4499,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -4399,15 +4516,19 @@
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
 "missed 54-yd FG",
 -1
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -4494,7 +4615,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4504,7 +4625,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4514,7 +4635,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4534,7 +4655,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -4544,7 +4665,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4554,7 +4675,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4579,7 +4700,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4599,7 +4720,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4653,7 +4774,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 60,
+"total": 58,
 "comm": null,
 "prev": 4115,
 "alive": false,
@@ -4674,7 +4795,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4689,7 +4810,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4709,7 +4830,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4729,7 +4850,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4746,10 +4867,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4759,7 +4885,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -4789,7 +4915,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -4832,19 +4958,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -4852,7 +4978,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 62,
+"total": 60,
 "comm": null,
 "prev": 4003,
 "alive": false,
@@ -4864,7 +4990,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -4874,7 +5000,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -4902,7 +5028,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -4936,7 +5062,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -4953,10 +5079,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -4971,7 +5102,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -5001,7 +5132,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -5034,19 +5165,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -5054,7 +5185,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 145,
+"total": 138,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -5162,7 +5293,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5204,7 +5335,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -5214,7 +5345,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -5239,7 +5370,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -5256,10 +5387,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -5292,19 +5428,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -5312,7 +5448,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 154,
+"total": 160,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -5371,7 +5507,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5407,7 +5543,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5417,7 +5553,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -5445,17 +5581,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5480,7 +5621,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -5490,7 +5631,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -5500,7 +5641,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -5570,7 +5711,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 65,
+"total": 72,
 "comm": null,
 "prev": 4015,
 "alive": false,
@@ -5591,7 +5732,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5610,7 +5751,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -5630,7 +5771,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5647,10 +5788,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5660,7 +5806,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -5670,7 +5816,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5680,7 +5826,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -5705,7 +5851,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -5722,15 +5868,19 @@
 "pos": "K",
 "name": "Ryan Fitzgerald",
 "team": "CAR",
-"pts": 2,
+"pts": 11,
 "comm": null,
 "bd": [
+[
+"44-yd FG",
+9
+],
 [
 "2 XP",
 2
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5747,19 +5897,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -5767,7 +5917,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 128,
+"total": 126,
 "comm": null,
 "prev": 3703,
 "alive": false,
@@ -5871,7 +6021,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -5891,7 +6041,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -5901,17 +6051,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -5926,7 +6081,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -5941,7 +6096,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -5969,26 +6124,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -6006,7 +6161,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 211,
+"total": 213,
 "comm": null,
 "prev": 3884,
 "alive": false,
@@ -6053,7 +6208,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6099,7 +6254,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6146,12 +6301,12 @@
 "pos": "WR",
 "name": "Tetairoa McMillan",
 "team": "CAR",
-"pts": 32,
+"pts": 36,
 "comm": null,
 "bd": [
 [
-"111 rec yds",
-11
+"155 rec yds",
+15
 ],
 [
 "56-yd TD catch",
@@ -6162,17 +6317,22 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6182,7 +6342,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -6192,7 +6352,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6245,19 +6405,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -6265,7 +6425,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 99,
+"total": 98,
 "comm": null,
 "prev": 4295,
 "alive": false,
@@ -6308,7 +6468,7 @@
 7
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -6346,7 +6506,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6378,17 +6538,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6398,7 +6563,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -6418,17 +6583,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
 "pos": "K",
 "name": "Chase McLaughlin",
 "team": "TB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -6471,19 +6641,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -6491,7 +6661,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 76,
+"total": 74,
 "comm": null,
 "prev": 3752,
 "alive": false,
@@ -6512,7 +6682,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6531,7 +6701,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -6551,7 +6721,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -6561,17 +6731,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6591,7 +6766,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -6601,7 +6776,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6611,7 +6786,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -6641,26 +6816,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -6683,7 +6858,7 @@
 0
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 }
 ]
@@ -6691,7 +6866,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 106,
+"total": 98,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -6712,7 +6887,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -6727,7 +6902,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6773,7 +6948,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6805,7 +6980,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -6820,7 +6995,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6830,7 +7005,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -6850,7 +7025,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -6877,19 +7052,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -6907,7 +7082,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 42,
+"total": 48,
 "comm": null,
 "prev": 3658,
 "alive": false,
@@ -6924,7 +7099,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -6943,7 +7118,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -6973,7 +7148,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 0 @ PIT 0 \u00b7 Q1 1:44",
+"game": "BAL 0 @ PIT 3 \u00b7 Q2 8:57",
 "on": true
 },
 {
@@ -6990,10 +7165,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7003,7 +7183,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -7013,7 +7193,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7033,7 +7213,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -7086,11 +7266,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 }
 ]
@@ -7098,7 +7278,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 55,
+"total": 56,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -7119,7 +7299,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7129,7 +7309,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7139,7 +7319,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7149,7 +7329,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7201,7 +7381,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -7211,7 +7391,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7236,7 +7416,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7253,10 +7433,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -7289,11 +7474,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 }
 ]
@@ -7301,7 +7486,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 111,
+"total": 103,
 "comm": null,
 "prev": 3988,
 "alive": false,
@@ -7339,7 +7524,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7375,7 +7560,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7431,7 +7616,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7451,7 +7636,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -7481,7 +7666,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7514,19 +7699,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -7534,7 +7719,7 @@
 {
 "owner": "Sleepy Joe",
 "champ": false,
-"total": 85,
+"total": 91,
 "comm": null,
 "prev": 4275,
 "alive": false,
@@ -7555,7 +7740,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7570,7 +7755,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7616,7 +7801,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7640,7 +7825,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7650,17 +7835,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7675,7 +7865,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -7685,7 +7875,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7713,7 +7903,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7757,7 +7947,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 90,
+"total": 96,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -7827,7 +8017,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -7837,7 +8027,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -7869,7 +8059,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -7879,7 +8069,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -7889,7 +8079,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7914,7 +8104,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -7931,15 +8121,19 @@
 "pos": "K",
 "name": "Joey Slye",
 "team": "TEN",
-"pts": 2,
+"pts": 8,
 "comm": null,
 "bd": [
+[
+"33-yd FG",
+6
+],
 [
 "2 XP",
 2
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -7962,11 +8156,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -7984,7 +8178,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 92,
+"total": 99,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -8001,7 +8195,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8020,7 +8214,7 @@
 6
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -8048,7 +8242,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -8058,7 +8252,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8086,17 +8280,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8106,7 +8305,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -8121,7 +8320,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -8148,10 +8347,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -8200,11 +8404,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 }
 ]
@@ -8212,7 +8416,7 @@
 {
 "owner": "Jori",
 "champ": false,
-"total": 141,
+"total": 134,
 "comm": null,
 "prev": 3081,
 "alive": false,
@@ -8267,7 +8471,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8303,7 +8507,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -8313,7 +8517,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -8355,7 +8559,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -8365,7 +8569,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -8375,7 +8579,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -8394,22 +8598,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
 "pos": "K",
 "name": "Drew Stevens",
 "team": "WAS",
-"pts": -1,
+"pts": 0,
 "comm": null,
 "bd": [
 [
 "missed 54-yd FG",
 -1
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -8442,19 +8650,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -8566,7 +8774,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8594,7 +8802,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -8604,7 +8812,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -8614,7 +8822,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -8639,7 +8847,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -8649,7 +8857,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 0 @ PIT 0 \u00b7 Q1 1:44",
+"game": "BAL 0 @ PIT 3 \u00b7 Q2 8:57",
 "on": true
 },
 {
@@ -8664,7 +8872,7 @@
 9
 ]
 ],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -8708,7 +8916,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 160,
+"total": 166,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -8806,7 +9014,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8816,7 +9024,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -8872,10 +9080,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -8895,7 +9108,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -8920,7 +9133,7 @@
 9
 ]
 ],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -8959,9 +9172,13 @@
 [
 "0 pts allowed",
 20
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 }
 ]
@@ -8969,7 +9186,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 75,
+"total": 76,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -9039,7 +9256,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -9078,7 +9295,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -9122,10 +9339,15 @@
 "pos": "K",
 "name": "Trey Smack",
 "team": "GB",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -9168,11 +9390,11 @@
 2
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 }
 ]
@@ -9180,7 +9402,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 171,
+"total": 167,
 "comm": null,
 "prev": 3304,
 "alive": false,
@@ -9197,7 +9419,7 @@
 7
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -9207,7 +9429,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -9257,7 +9479,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -9300,12 +9522,12 @@
 "pos": "WR",
 "name": "Tetairoa McMillan",
 "team": "CAR",
-"pts": 32,
+"pts": 36,
 "comm": null,
 "bd": [
 [
-"111 rec yds",
-11
+"155 rec yds",
+15
 ],
 [
 "56-yd TD catch",
@@ -9316,7 +9538,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -9326,7 +9548,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -9391,7 +9613,7 @@
 9
 ]
 ],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -9424,19 +9646,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -9444,7 +9666,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 120,
+"total": 124,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -9499,7 +9721,7 @@
 7
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -9509,17 +9731,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Sean Tucker",
 "team": "TB",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"bd": [
+[
+"1-yd TD run",
+6
+]
+],
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -9576,10 +9803,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -9589,7 +9821,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -9599,7 +9831,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -9614,7 +9846,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -9651,28 +9883,32 @@
 [
 "1 sacks",
 2
-]
-],
-"game": "BAL 0 @ PIT 0 \u00b7 Q1 1:44",
-"on": true
-},
-{
-"pos": "DEF",
-"name": "Packers D",
-"team": "GB",
-"pts": 20,
-"comm": null,
-"bd": [
-[
-"0 pts allowed",
-20
 ],
 [
 "Leading",
 0
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "BAL 0 @ PIT 3 \u00b7 Q2 8:57",
+"on": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 12,
+"comm": null,
+"bd": [
+[
+"7 pts allowed",
+10
+],
+[
+"1 sacks",
+2
+]
+],
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -9756,7 +9992,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -9776,7 +10012,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 0 @ PIT 0 \u00b7 Q1 1:44",
+"game": "BAL 0 @ PIT 3 \u00b7 Q2 8:57",
 "on": true
 },
 {
@@ -9808,7 +10044,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -9818,7 +10054,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -9828,7 +10064,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -9843,7 +10079,7 @@
 9
 ]
 ],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -9858,7 +10094,7 @@
 -3
 ]
 ],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -9868,7 +10104,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -9911,7 +10147,7 @@
 0
 ]
 ],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 }
 ]
@@ -9967,7 +10203,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -9977,7 +10213,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -9987,7 +10223,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -10037,7 +10273,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -10047,7 +10283,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -10107,7 +10343,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -10151,7 +10387,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 123,
+"total": 127,
 "comm": null,
 "prev": 2710,
 "alive": false,
@@ -10199,7 +10435,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -10230,12 +10466,12 @@
 "pos": "WR",
 "name": "Tetairoa McMillan",
 "team": "CAR",
-"pts": 32,
+"pts": 36,
 "comm": null,
 "bd": [
 [
-"111 rec yds",
-11
+"155 rec yds",
+15
 ],
 [
 "56-yd TD catch",
@@ -10246,7 +10482,7 @@
 9
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -10406,7 +10642,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -10416,7 +10652,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -10436,7 +10672,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -10470,7 +10706,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -10512,7 +10748,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -10522,7 +10758,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -10576,7 +10812,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 137,
+"total": 129,
 "comm": null,
 "prev": 3495,
 "alive": false,
@@ -10631,7 +10867,7 @@
 7
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -10704,7 +10940,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 },
 {
@@ -10714,7 +10950,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND 0 @ TEN 14 \u00b7 Q1 3:02",
+"game": "IND 0 @ TEN 17 \u00b7 Q2 12:41",
 "on": true
 },
 {
@@ -10724,7 +10960,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -10734,7 +10970,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 3 @ TB 0 \u00b7 Q2 14:19",
+"game": "NO 3 @ TB 7 \u00b7 Q2 4:29",
 "on": true
 },
 {
@@ -10744,7 +10980,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -10759,7 +10995,7 @@
 9
 ]
 ],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -10769,7 +11005,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX 3 @ HOU 0 \u00b7 Q2 15:00",
+"game": "JAX 3 @ HOU 0 \u00b7 Q2 10:48",
 "on": true
 },
 {
@@ -10802,19 +11038,19 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 20,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"7 pts allowed",
+10
 ],
 [
-"Leading",
-0
+"1 sacks",
+2
 ]
 ],
-"game": "MIA 0 @ GB 6 \u00b7 Q2 11:27",
+"game": "MIA 7 @ GB 7 \u00b7 Q2 6:53",
 "on": true
 }
 ]
@@ -10822,7 +11058,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 39,
+"total": 45,
 "comm": null,
 "prev": 3570,
 "alive": false,
@@ -10839,7 +11075,7 @@
 10
 ]
 ],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -10916,10 +11152,15 @@
 "pos": "WR",
 "name": "Ja'Marr Chase",
 "team": "CIN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CIN 7 @ CAR 14 \u00b7 Q2 15:00",
+"bd": [
+[
+"64 rec yds",
+6
+]
+],
+"game": "CIN 10 @ CAR 17 \u00b7 Q2 9:21",
 "on": true
 },
 {
@@ -10929,7 +11170,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -10939,7 +11180,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL 0 @ WAS 0 \u00b7 Q2 11:59",
+"game": "ATL 0 @ WAS 7 \u00b7 Q2 2:30",
 "on": true
 },
 {
@@ -10968,7 +11209,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE 3 @ NYG 0 \u00b7 Q2 14:18",
+"game": "CLE 10 @ NYG 0 \u00b7 Q2 5:17",
 "on": true
 },
 {
@@ -11021,43 +11262,43 @@
 "live": false
 },
 {
-"t": "MIA 0 @ GB 6",
-"s": "Q2 11:27",
+"t": "MIA 7 @ GB 7",
+"s": "Q2 6:53",
 "live": true
 },
 {
-"t": "NO 3 @ TB 0",
-"s": "Q2 14:19",
+"t": "NO 3 @ TB 7",
+"s": "Q2 4:29",
 "live": true
 },
 {
-"t": "IND 0 @ TEN 14",
-"s": "Q1 3:02",
+"t": "IND 0 @ TEN 17",
+"s": "Q2 12:41",
 "live": true
 },
 {
-"t": "ATL 0 @ WAS 0",
-"s": "Q2 11:59",
+"t": "ATL 0 @ WAS 7",
+"s": "Q2 2:30",
 "live": true
 },
 {
-"t": "CIN 7 @ CAR 14",
-"s": "Q2 15:00",
+"t": "CIN 10 @ CAR 17",
+"s": "Q2 9:21",
 "live": true
 },
 {
-"t": "CLE 3 @ NYG 0",
-"s": "Q2 14:18",
+"t": "CLE 10 @ NYG 0",
+"s": "Q2 5:17",
 "live": true
 },
 {
-"t": "BAL 0 @ PIT 0",
-"s": "Q1 1:44",
+"t": "BAL 0 @ PIT 3",
+"s": "Q2 8:57",
 "live": true
 },
 {
 "t": "JAX 3 @ HOU 0",
-"s": "Q2 15:00",
+"s": "Q2 10:48",
 "live": true
 },
 {

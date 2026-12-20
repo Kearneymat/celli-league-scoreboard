@@ -1,28 +1,41 @@
 {
 "status": "live",
-"clock": "Q2 14:19",
+"clock": "Q2 4:29",
 "score": {
-"TB": 0,
+"TB": 7,
 "NO": 3
 },
 "players": {
-"Juwan Johnson": {},
+"Juwan Johnson": {
+"rec": 2,
+"rec_yds": 27
+},
 "Baker Mayfield": {
-"pass_cmp": 5,
-"pass_yds": 51,
-"rush_att": 1,
-"rush_yds": 6
+"pass_cmp": 7,
+"pass_yds": 60,
+"rush_att": 2,
+"rush_yds": 17
 },
 "Sean Tucker": {
-"rush_att": 7,
-"rush_yds": 39
+"rush_att": 10,
+"rush_yds": 46,
+"rush_td_lengths": [
+1
+]
 },
 "Emeka Egbuka": {
 "rec": 1,
 "rec_yds": 2
 }
 },
-"kickers": {},
+"kickers": {
+"Chase McLaughlin": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
 "defenses": {
 "NO": {
 "sacks": 0,

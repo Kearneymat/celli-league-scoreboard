@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 11:27",
+"clock": "Q2 6:53",
 "score": {
-"GB": 6,
-"MIA": 0
+"GB": 7,
+"MIA": 7
 },
 "players": {
 "Jordan Love": {
@@ -30,17 +30,24 @@
 "rec_yds": 11
 }
 },
-"kickers": {},
+"kickers": {
+"Trey Smack": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+}
+},
 "defenses": {
 "MIA": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "GB": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
