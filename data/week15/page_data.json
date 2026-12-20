@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 26,
+"total": 46,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -16,8 +16,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -54,8 +54,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -74,8 +74,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -84,8 +84,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -94,8 +94,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -104,8 +104,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -114,8 +114,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -134,8 +134,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -177,11 +177,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -200,8 +205,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -220,8 +225,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -240,8 +245,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -264,8 +269,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -274,8 +279,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -304,8 +309,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -314,8 +319,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -324,8 +329,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "DEF",
@@ -380,8 +385,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -400,8 +405,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -420,8 +425,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -448,8 +453,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -458,8 +463,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -468,8 +473,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -488,8 +493,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -508,8 +513,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "DEF",
@@ -552,7 +557,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 100,
+"total": 120,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -602,8 +607,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -630,8 +635,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -700,8 +705,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -710,8 +715,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -720,8 +725,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -773,18 +778,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 62,
+"total": 82,
 "comm": null,
 "prev": 4390,
 "alive": true,
@@ -796,8 +806,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -806,8 +816,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -880,8 +890,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -890,8 +900,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -900,8 +910,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -939,8 +949,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -972,18 +982,23 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 }
 ]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 33,
+"total": 53,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -995,8 +1010,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -1005,8 +1020,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1015,8 +1030,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -1035,8 +1050,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -1077,8 +1092,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -1087,8 +1102,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -1097,8 +1112,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -1107,8 +1122,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "K",
@@ -1117,8 +1132,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -1160,18 +1175,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Gavin",
 "champ": false,
-"total": 67,
+"total": 87,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -1221,8 +1241,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1249,8 +1269,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -1269,8 +1289,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -1289,8 +1309,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -1299,8 +1319,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "TE",
@@ -1329,8 +1349,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -1372,18 +1392,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Snipes",
 "champ": false,
-"total": 30,
+"total": 50,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -1395,8 +1420,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "QB",
@@ -1405,8 +1430,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1435,8 +1460,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -1481,8 +1506,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -1491,8 +1516,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -1521,8 +1546,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -1564,18 +1589,23 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 }
 ]
 },
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 73,
+"total": 93,
 "comm": null,
 "prev": 3821,
 "alive": true,
@@ -1617,8 +1647,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1627,8 +1657,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1637,8 +1667,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "RB",
@@ -1647,8 +1677,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -1697,8 +1727,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -1707,8 +1737,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -1747,18 +1777,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1775,7 +1810,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 41,
+"total": 61,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -1787,8 +1822,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -1797,8 +1832,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1825,8 +1860,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -1835,8 +1870,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -1863,8 +1898,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -1883,8 +1918,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -1893,8 +1928,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "TE",
@@ -1923,8 +1958,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -1956,18 +1991,23 @@
 "pos": "DEF",
 "name": "Steelers D",
 "team": "PIT",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "BAL 0 @ PIT 0 \u00b7 Q1 14:21",
+"on": true
 }
 ]
 },
 {
 "owner": "Duncanson",
 "champ": false,
-"total": -3,
+"total": 17,
 "comm": null,
 "prev": 3627,
 "alive": true,
@@ -1979,8 +2019,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -1989,8 +2029,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -1999,8 +2039,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2019,8 +2059,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -2043,8 +2083,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -2053,8 +2093,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -2063,8 +2103,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -2073,8 +2113,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -2083,8 +2123,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -2110,11 +2150,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2163,8 +2208,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -2183,8 +2228,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -2225,8 +2270,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -2235,8 +2280,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "TE",
@@ -2255,8 +2300,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -2265,8 +2310,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -2319,7 +2364,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 64,
+"total": 84,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -2357,8 +2402,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2397,8 +2442,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -2417,8 +2462,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -2427,8 +2472,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "TE",
@@ -2447,8 +2492,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -2457,8 +2502,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -2500,18 +2545,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Keoni",
 "champ": false,
-"total": 33,
+"total": 53,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -2523,8 +2573,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "QB",
@@ -2533,8 +2583,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2553,8 +2603,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2605,8 +2655,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -2615,8 +2665,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -2625,8 +2675,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -2654,8 +2704,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2687,18 +2737,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "J Cell",
 "champ": false,
-"total": 38,
+"total": 58,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -2748,8 +2803,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2758,8 +2813,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2802,8 +2857,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -2822,8 +2877,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -2832,8 +2887,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "TE",
@@ -2842,8 +2897,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -2852,8 +2907,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -2869,11 +2924,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2890,7 +2950,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 41,
+"total": 61,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -2940,8 +3000,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2960,8 +3020,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -2980,8 +3040,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -2990,8 +3050,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -3020,8 +3080,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "TE",
@@ -3030,8 +3090,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -3040,8 +3100,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "K",
@@ -3057,11 +3117,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3078,7 +3143,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 64,
+"total": 84,
 "comm": null,
 "prev": 3949,
 "alive": true,
@@ -3128,8 +3193,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -3156,8 +3221,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -3166,8 +3231,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -3200,8 +3265,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -3210,8 +3275,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -3230,8 +3295,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -3240,8 +3305,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -3250,8 +3315,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3283,18 +3348,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Hurls",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 4043,
 "alive": true,
@@ -3306,8 +3376,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "QB",
@@ -3316,8 +3386,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -3326,8 +3396,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "RB",
@@ -3336,8 +3406,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -3346,8 +3416,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -3356,8 +3426,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -3366,8 +3436,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -3376,8 +3446,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -3386,8 +3456,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -3396,8 +3466,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -3406,8 +3476,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -3426,8 +3496,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "DEF",
@@ -3443,11 +3513,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -3492,8 +3567,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -3502,8 +3577,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -3522,8 +3597,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -3550,8 +3625,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -3560,8 +3635,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "WR",
@@ -3570,8 +3645,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "TE",
@@ -3590,8 +3665,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -3654,7 +3729,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 64,
+"total": 84,
 "comm": null,
 "prev": 4209,
 "alive": true,
@@ -3666,8 +3741,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "QB",
@@ -3676,8 +3751,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -3686,8 +3761,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -3696,8 +3771,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -3706,8 +3781,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -3764,8 +3839,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -3774,8 +3849,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -3784,8 +3859,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -3794,8 +3869,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -3804,8 +3879,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "K",
@@ -3847,11 +3922,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -3870,8 +3950,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "QB",
@@ -3880,8 +3960,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "RB",
@@ -3890,8 +3970,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -3900,8 +3980,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -3920,8 +4000,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -3930,8 +4010,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -3940,8 +4020,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -3950,8 +4030,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -3970,8 +4050,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -3990,8 +4070,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4072,8 +4152,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -4082,8 +4162,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -4092,8 +4172,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -4112,8 +4192,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -4122,8 +4202,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -4132,8 +4212,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -4152,8 +4232,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -4172,8 +4252,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -4226,7 +4306,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 17,
+"total": 37,
 "comm": null,
 "prev": 4115,
 "alive": false,
@@ -4238,8 +4318,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "QB",
@@ -4248,8 +4328,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -4268,8 +4348,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -4288,8 +4368,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -4308,8 +4388,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -4318,8 +4398,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -4348,8 +4428,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -4391,18 +4471,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 33,
+"total": 53,
 "comm": null,
 "prev": 4003,
 "alive": false,
@@ -4414,8 +4499,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "QB",
@@ -4424,8 +4509,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -4452,8 +4537,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "RB",
@@ -4486,8 +4571,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -4506,8 +4591,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -4516,8 +4601,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -4546,8 +4631,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4579,18 +4664,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Kearney",
 "champ": false,
-"total": 128,
+"total": 148,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -4698,8 +4788,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -4740,8 +4830,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -4750,8 +4840,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -4770,8 +4860,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -4790,8 +4880,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -4823,11 +4913,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -4884,8 +4979,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -4920,8 +5015,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -4930,8 +5025,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -4958,8 +5053,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -4968,8 +5063,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -4988,8 +5083,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -4998,8 +5093,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -5008,8 +5103,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -5078,7 +5173,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 4015,
 "alive": false,
@@ -5090,8 +5185,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -5100,8 +5195,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -5120,8 +5215,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -5140,8 +5235,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5150,8 +5245,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -5160,8 +5255,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5170,8 +5265,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -5190,8 +5285,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -5210,8 +5305,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5227,18 +5322,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Putin",
 "champ": false,
-"total": 102,
+"total": 122,
 "comm": null,
 "prev": 3703,
 "alive": false,
@@ -5342,8 +5442,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -5362,8 +5462,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -5372,8 +5472,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -5382,8 +5482,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -5392,8 +5492,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -5402,8 +5502,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -5430,18 +5530,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5458,7 +5563,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 138,
+"total": 158,
 "comm": null,
 "prev": 3884,
 "alive": false,
@@ -5496,8 +5601,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -5542,8 +5647,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5592,8 +5697,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5602,8 +5707,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -5612,8 +5717,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -5622,8 +5727,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "K",
@@ -5675,18 +5780,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Svendson",
 "champ": false,
-"total": 72,
+"total": 92,
 "comm": null,
 "prev": 4295,
 "alive": false,
@@ -5724,8 +5834,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -5762,8 +5872,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5794,8 +5904,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -5804,8 +5914,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5814,8 +5924,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -5834,8 +5944,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -5844,8 +5954,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -5887,18 +5997,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Tansey",
 "champ": false,
-"total": 0,
+"total": 40,
 "comm": null,
 "prev": 3752,
 "alive": false,
@@ -5910,8 +6025,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -5920,8 +6035,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -5940,8 +6055,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "RB",
@@ -5950,8 +6065,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -5960,8 +6075,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -5980,8 +6095,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -5990,8 +6105,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -6000,8 +6115,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -6030,35 +6145,45 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Titans D",
 "team": "TEN",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 }
 ]
 },
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 53,
+"total": 73,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -6070,8 +6195,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "QB",
@@ -6080,8 +6205,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -6126,8 +6251,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -6158,8 +6283,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "WR",
@@ -6168,8 +6293,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -6178,8 +6303,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -6198,8 +6323,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -6225,11 +6350,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6246,7 +6376,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 0,
+"total": 20,
 "comm": null,
 "prev": 3658,
 "alive": false,
@@ -6258,8 +6388,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -6268,8 +6398,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -6298,8 +6428,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ PIT 0 \u00b7 Q1 14:21",
+"on": true
 },
 {
 "pos": "WR",
@@ -6318,8 +6448,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -6328,8 +6458,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "WR",
@@ -6338,8 +6468,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -6358,8 +6488,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -6395,18 +6525,23 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 }
 ]
 },
 {
 "owner": "Romano",
 "champ": false,
-"total": 18,
+"total": 38,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -6418,8 +6553,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -6428,8 +6563,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -6438,8 +6573,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -6448,8 +6583,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -6500,8 +6635,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -6510,8 +6645,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -6530,8 +6665,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -6550,8 +6685,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6567,18 +6702,23 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 }
 ]
 },
 {
 "owner": "Lynn",
 "champ": false,
-"total": 91,
+"total": 111,
 "comm": null,
 "prev": 3988,
 "alive": false,
@@ -6616,8 +6756,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -6652,8 +6792,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -6708,8 +6848,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -6728,8 +6868,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "TE",
@@ -6758,8 +6898,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "DEF",
@@ -6791,11 +6931,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -6814,8 +6959,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -6824,8 +6969,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -6870,8 +7015,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -6894,8 +7039,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -6904,8 +7049,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -6914,8 +7059,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -6924,8 +7069,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -6934,8 +7079,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "K",
@@ -6962,8 +7107,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7006,7 +7151,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 60,
+"total": 80,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -7076,8 +7221,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -7086,8 +7231,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -7118,8 +7263,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -7128,8 +7273,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -7138,8 +7283,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -7158,8 +7303,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -7178,18 +7323,23 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7206,7 +7356,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 41,
+"total": 61,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -7218,8 +7368,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -7228,8 +7378,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -7256,8 +7406,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -7266,8 +7416,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -7294,8 +7444,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -7304,8 +7454,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -7314,8 +7464,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "TE",
@@ -7324,8 +7474,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -7354,8 +7504,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7387,18 +7537,23 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 }
 ]
 },
 {
 "owner": "Jori",
 "champ": false,
-"total": 112,
+"total": 132,
 "comm": null,
 "prev": 3081,
 "alive": false,
@@ -7448,8 +7603,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -7484,8 +7639,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -7494,8 +7649,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "WR",
@@ -7536,8 +7691,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -7546,8 +7701,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "TE",
@@ -7556,8 +7711,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "TE",
@@ -7575,8 +7730,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -7585,8 +7740,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7618,11 +7773,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -7733,8 +7893,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -7761,8 +7921,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "WR",
@@ -7771,8 +7931,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -7781,8 +7941,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "TE",
@@ -7801,8 +7961,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -7811,8 +7971,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ PIT 0 \u00b7 Q1 14:21",
+"on": true
 },
 {
 "pos": "K",
@@ -7821,8 +7981,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7865,7 +8025,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 131,
+"total": 151,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -7963,8 +8123,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -7973,8 +8133,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -8032,8 +8192,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "TE",
@@ -8052,8 +8212,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -8072,8 +8232,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -8105,18 +8265,23 @@
 "pos": "DEF",
 "name": "Commanders D",
 "team": "WAS",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 }
 ]
 },
 {
 "owner": "Moser",
 "champ": false,
-"total": 56,
+"total": 76,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -8186,8 +8351,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -8225,8 +8390,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -8272,8 +8437,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "K",
@@ -8299,18 +8464,23 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 }
 ]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 103,
+"total": 123,
 "comm": null,
 "prev": 3304,
 "alive": false,
@@ -8322,8 +8492,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "QB",
@@ -8332,8 +8502,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -8382,8 +8552,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -8428,8 +8598,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -8438,8 +8608,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "TE",
@@ -8498,8 +8668,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -8531,18 +8701,23 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 74,
+"total": 114,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -8592,8 +8767,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -8602,8 +8777,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -8612,8 +8787,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "RB",
@@ -8672,8 +8847,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -8682,8 +8857,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "TE",
@@ -8692,8 +8867,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "TE",
@@ -8702,8 +8877,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -8729,28 +8904,38 @@
 "pos": "DEF",
 "name": "Steelers D",
 "team": "PIT",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "BAL 0 @ PIT 0 \u00b7 Q1 14:21",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 108,
+"total": 128,
 "comm": null,
 "prev": 3515,
 "alive": false,
@@ -8826,8 +9011,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -8846,8 +9031,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "BAL 0 @ PIT 0 \u00b7 Q1 14:21",
+"on": true
 },
 {
 "pos": "WR",
@@ -8878,8 +9063,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -8888,8 +9073,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -8898,8 +9083,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "TE",
@@ -8908,8 +9093,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -8918,8 +9103,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "K",
@@ -8928,8 +9113,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -8955,11 +9140,16 @@
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 }
 ]
 },
@@ -9014,8 +9204,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -9024,8 +9214,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -9034,8 +9224,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -9084,8 +9274,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -9094,8 +9284,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -9154,8 +9344,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -9246,8 +9436,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "RB",
@@ -9280,8 +9470,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -9435,8 +9625,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "RB",
@@ -9445,8 +9635,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "RB",
@@ -9465,8 +9655,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "WR",
@@ -9499,8 +9689,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "WR",
@@ -9541,8 +9731,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "K",
@@ -9551,8 +9741,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -9605,7 +9795,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 101,
+"total": 121,
 "comm": null,
 "prev": 3495,
 "alive": false,
@@ -9655,8 +9845,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "RB",
@@ -9728,8 +9918,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 },
 {
 "pos": "WR",
@@ -9738,8 +9928,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "IND @ TEN \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "IND 0 @ TEN 0 \u00b7 Q1 14:03",
+"on": true
 },
 {
 "pos": "WR",
@@ -9748,8 +9938,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "TE",
@@ -9758,8 +9948,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO @ TB \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "NO 0 @ TB 0 \u00b7 Q1 14:48",
+"on": true
 },
 {
 "pos": "TE",
@@ -9768,8 +9958,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -9778,8 +9968,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "K",
@@ -9788,8 +9978,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "JAX 0 @ HOU 0 \u00b7 Q1 13:26",
+"on": true
 },
 {
 "pos": "DEF",
@@ -9821,11 +10011,16 @@
 "pos": "DEF",
 "name": "Packers D",
 "team": "GB",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "MIA @ GB \u00b7 Sun 1:00 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "MIA 0 @ GB 0 \u00b7 Q1 13:49",
+"on": true
 }
 ]
 },
@@ -9844,8 +10039,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "QB",
@@ -9924,8 +10119,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CIN 0 @ CAR 0 \u00b7 Q1 13:43",
+"on": true
 },
 {
 "pos": "WR",
@@ -9934,8 +10129,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "WR",
@@ -9944,8 +10139,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "ATL 0 @ WAS 0 \u00b7 Q1 14:34",
+"on": true
 },
 {
 "pos": "TE",
@@ -9973,8 +10168,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
-"yet": true
+"game": "CLE 0 @ NYG 0 \u00b7 Q1 14:22",
+"on": true
 },
 {
 "pos": "K",
@@ -10026,44 +10221,44 @@
 "live": false
 },
 {
-"t": "MIA @ GB",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "MIA 0 @ GB 0",
+"s": "Q1 13:49",
+"live": true
 },
 {
-"t": "NO @ TB",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "NO 0 @ TB 0",
+"s": "Q1 14:48",
+"live": true
 },
 {
-"t": "IND @ TEN",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "IND 0 @ TEN 0",
+"s": "Q1 14:03",
+"live": true
 },
 {
-"t": "ATL @ WAS",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "ATL 0 @ WAS 0",
+"s": "Q1 14:34",
+"live": true
 },
 {
-"t": "CIN @ CAR",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "CIN 0 @ CAR 0",
+"s": "Q1 13:43",
+"live": true
 },
 {
-"t": "CLE @ NYG",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "CLE 0 @ NYG 0",
+"s": "Q1 14:22",
+"live": true
 },
 {
-"t": "BAL @ PIT",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "BAL 0 @ PIT 0",
+"s": "Q1 14:21",
+"live": true
 },
 {
-"t": "JAX @ HOU",
-"s": "Sun 1:00 ET",
-"live": false
+"t": "JAX 0 @ HOU 0",
+"s": "Q1 13:26",
+"live": true
 },
 {
 "t": "NYJ @ ARI",
