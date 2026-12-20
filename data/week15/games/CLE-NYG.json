@@ -1,20 +1,26 @@
 {
 "status": "live",
-"clock": "Q2 5:17",
+"clock": "Q2 0:12",
 "score": {
 "NYG": 0,
 "CLE": 10
 },
 "players": {
 "Shedeur Sanders": {
-"pass_cmp": 7,
-"pass_yds": 103,
-"rush_att": 6,
-"rush_yds": 15
+"pass_cmp": 9,
+"pass_yds": 135,
+"int": 1,
+"rush_att": 7,
+"rush_yds": 21,
+"fl": 1
 },
 "Harold Fannin": {
-"rec": 2,
-"rec_yds": 59
+"rec": 3,
+"rec_yds": 71
+},
+"KC Concepcion": {
+"rec": 1,
+"rec_yds": 20
 },
 "Denzel Boston": {
 "rec": 1,
@@ -26,8 +32,14 @@
 "rec": 1,
 "rec_yds": 5
 },
-"Isaiah Likely": {},
-"Malik Nabers": {}
+"Malik Nabers": {
+"rec": 1,
+"rec_yds": 21
+},
+"Isaiah Likely": {
+"rec": 1,
+"rec_yds": 8
+}
 },
 "kickers": {
 "Andre Szmyt": {
@@ -41,7 +53,7 @@
 },
 "defenses": {
 "CLE": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
@@ -49,8 +61,8 @@
 },
 "NYG": {
 "sacks": 2,
-"int": 0,
-"fum_rec": 0,
+"int": 1,
+"fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
 }

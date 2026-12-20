@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 10:48",
+"clock": "Q2 3:19",
 "score": {
 "HOU": 0,
-"JAX": 3
+"JAX": 6
 },
 "players": {
 "Dalton Schultz": {
@@ -18,7 +18,8 @@
 "kickers": {
 "Cam Little": {
 "fg_made_dist": [
-47
+47,
+23
 ],
 "fg_missed_dist": [],
 "xp_made": 0,
@@ -27,15 +28,15 @@
 },
 "defenses": {
 "JAX": {
-"sacks": 0,
-"int": 0,
-"fum_rec": 0,
+"sacks": 1,
+"int": 1,
+"fum_rec": 1,
 "safeties": 0,
 "def_st_td_lengths": []
 },
 "HOU": {
 "sacks": 1,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
