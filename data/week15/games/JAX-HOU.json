@@ -1,11 +1,15 @@
 {
 "status": "live",
-"clock": "Q2 3:19",
+"clock": "Halftime",
 "score": {
-"HOU": 0,
-"JAX": 6
+"HOU": 3,
+"JAX": 13
 },
 "players": {
+"Nico Collins": {
+"rec": 3,
+"rec_yds": 28
+},
 "Dalton Schultz": {
 "rec": 2,
 "rec_yds": 11
@@ -20,6 +24,14 @@
 "fg_made_dist": [
 47,
 23
+],
+"fg_missed_dist": [],
+"xp_made": 1,
+"xp_missed": 0
+},
+"Ka'imi Fairbairn": {
+"fg_made_dist": [
+59
 ],
 "fg_missed_dist": [],
 "xp_made": 0,
