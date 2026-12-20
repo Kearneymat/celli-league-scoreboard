@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 204,
+"total": 205,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -46,8 +46,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "RB",
@@ -92,8 +92,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -211,10 +211,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -348,8 +353,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -425,8 +430,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "TE",
@@ -435,7 +440,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -611,8 +616,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -752,8 +757,7 @@
 2
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -796,7 +800,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 247,
+"total": 248,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -904,8 +908,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -1026,17 +1030,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -1092,7 +1101,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 197,
+"total": 198,
 "comm": null,
 "prev": 4390,
 "alive": true,
@@ -1278,10 +1287,15 @@
 "pos": "TE",
 "name": "Mason Taylor",
 "team": "NYJ",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"4-yd TD catch",
+6
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -1310,8 +1324,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -1343,7 +1356,7 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -1359,19 +1372,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 271,
+"total": 272,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -1469,8 +1481,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -1602,10 +1614,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -1661,7 +1678,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 159,
+"total": 160,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -1769,8 +1786,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -1860,10 +1877,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -1919,7 +1941,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 99,
+"total": 94,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -1984,8 +2006,7 @@
 6
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1994,8 +2015,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -2085,8 +2106,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "TE",
@@ -2095,7 +2116,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -2114,8 +2135,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -2124,8 +2144,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2157,7 +2177,7 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -2173,12 +2193,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 }
 ]
 },
@@ -2366,8 +2385,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "TE",
@@ -2376,7 +2395,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -2386,8 +2405,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "K",
@@ -2460,7 +2479,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 221,
+"total": 222,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -2658,8 +2677,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -2668,17 +2686,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -2697,8 +2720,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2746,7 +2768,7 @@
 2
 ]
 ],
-"game": "BAL 13 @ PIT 13 \u00b7 OT 8:47",
+"game": "BAL 13 @ PIT 13 \u00b7 OT 0:18",
 "on": true
 }
 ]
@@ -2754,7 +2776,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 177,
+"total": 200,
 "comm": null,
 "prev": 3627,
 "alive": true,
@@ -2848,8 +2870,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -2944,17 +2966,21 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -2964,8 +2990,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "DEF",
@@ -2993,18 +3019,31 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 }
 ]
 },
 {
 "owner": "Nutting",
 "champ": false,
-"total": 138,
+"total": 139,
 "comm": null,
 "prev": 4167,
 "alive": true,
@@ -3016,8 +3055,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "QB",
@@ -3058,8 +3097,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -3181,17 +3220,21 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -3235,7 +3278,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 214,
+"total": 215,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -3320,8 +3363,7 @@
 6
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3330,7 +3372,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -3340,8 +3382,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -3441,17 +3483,21 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -3507,7 +3553,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 229,
+"total": 230,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -3603,8 +3649,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -3704,10 +3750,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -3730,8 +3781,7 @@
 2
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3786,7 +3836,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 211,
+"total": 212,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -3892,8 +3942,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -3902,7 +3952,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -3972,8 +4022,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -4013,17 +4062,21 @@
 2
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -4063,7 +4116,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 181,
+"total": 182,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -4179,8 +4232,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -4245,8 +4298,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -4292,10 +4344,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -4536,7 +4593,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -4573,8 +4630,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -4643,7 +4699,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 171,
+"total": 172,
 "comm": null,
 "prev": 4043,
 "alive": true,
@@ -4845,17 +4901,21 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -4909,7 +4969,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 216,
+"total": 229,
 "comm": null,
 "prev": 4179,
 "alive": true,
@@ -4995,8 +5055,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -5085,8 +5145,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "TE",
@@ -5110,21 +5170,31 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"55-yd FG",
+12
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5399,8 +5469,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -5427,8 +5496,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "DEF",
@@ -5483,7 +5552,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 107,
+"total": 108,
 "comm": null,
 "prev": 4033,
 "alive": false,
@@ -5530,8 +5599,7 @@
 -3
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5580,8 +5648,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -5639,7 +5707,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -5655,10 +5723,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -5736,7 +5809,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 132,
+"total": 139,
 "comm": null,
 "prev": 4234,
 "alive": false,
@@ -5745,15 +5818,19 @@
 "pos": "QB",
 "name": "Geno Smith",
 "team": "NYJ",
-"pts": -5,
+"pts": 1,
 "comm": null,
 "bd": [
+[
+"4-yd TD pass",
+6
+],
 [
 "1 INT",
 -5
 ]
 ],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -5911,7 +5988,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -5932,10 +6009,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -5979,7 +6061,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 170,
+"total": 171,
 "comm": null,
 "prev": 4115,
 "alive": false,
@@ -6047,7 +6129,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -6079,8 +6161,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -6098,8 +6180,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -6139,7 +6221,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -6149,8 +6231,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "K",
@@ -6168,17 +6250,21 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -6255,8 +6341,7 @@
 -3
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -6311,8 +6396,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -6394,7 +6479,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -6423,8 +6508,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6577,8 +6661,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -6676,8 +6760,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "TE",
@@ -6708,8 +6792,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "K",
@@ -6778,7 +6862,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 305,
+"total": 306,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -7010,8 +7094,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -7029,17 +7112,21 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -7207,8 +7294,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -7266,8 +7353,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "TE",
@@ -7294,8 +7381,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "K",
@@ -7463,8 +7550,7 @@
 6
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7608,8 +7694,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -7901,8 +7986,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "K",
@@ -7911,8 +7996,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
@@ -7967,7 +8052,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 213,
+"total": 214,
 "comm": null,
 "prev": 4295,
 "alive": false,
@@ -8053,8 +8138,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -8166,8 +8251,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8189,17 +8273,21 @@
 2
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -8327,8 +8415,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -8382,8 +8470,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -8429,7 +8517,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -8494,7 +8582,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 200,
+"total": 201,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -8588,8 +8676,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -8701,17 +8789,21 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -8721,8 +8813,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "DEF",
@@ -8761,7 +8853,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 128,
+"total": 139,
 "comm": null,
 "prev": 3658,
 "alive": false,
@@ -8829,8 +8921,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -8839,8 +8931,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "RB",
@@ -8854,7 +8946,7 @@
 7
 ]
 ],
-"game": "BAL 13 @ PIT 13 \u00b7 OT 8:47",
+"game": "BAL 13 @ PIT 13 \u00b7 OT 0:18",
 "on": true
 },
 {
@@ -8864,8 +8956,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -8901,8 +8993,7 @@
 5
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8935,8 +9026,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8945,39 +9035,56 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"55-yd FG",
+12
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Jets D",
 "team": "NYJ",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
 "0 pts allowed",
 20
+],
+[
+"1 sacks",
+2
+],
+[
+"1 fum rec",
+2
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -8993,19 +9100,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Romano",
 "champ": false,
-"total": 192,
+"total": 209,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -9109,8 +9215,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -9141,8 +9247,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -9235,17 +9341,30 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -9261,12 +9380,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 }
 ]
 },
@@ -9377,8 +9495,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -9447,8 +9565,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -9457,8 +9574,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "K",
@@ -9467,8 +9584,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "K",
@@ -9835,7 +9952,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 163,
+"total": 181,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -9895,7 +10012,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -10027,10 +10144,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -10059,7 +10181,7 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -10075,29 +10197,41 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 }
 ]
 },
 {
 "owner": "TJP",
 "champ": false,
-"total": 231,
+"total": 227,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -10310,10 +10444,15 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -10360,7 +10499,7 @@
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -10376,12 +10515,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 }
 ]
 },
@@ -10556,8 +10694,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -10624,8 +10762,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -10698,7 +10835,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 219,
+"total": 241,
 "comm": null,
 "prev": 3645,
 "alive": false,
@@ -10792,8 +10929,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -10846,8 +10983,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10874,7 +11010,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -10902,7 +11038,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 13 @ PIT 13 \u00b7 OT 8:47",
+"game": "BAL 13 @ PIT 13 \u00b7 OT 0:18",
 "on": true
 },
 {
@@ -10929,8 +11065,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -10962,11 +11097,24 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 }
 ]
 },
@@ -11061,8 +11209,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -11170,7 +11318,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -11185,8 +11333,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11222,8 +11369,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11290,7 +11436,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 89,
+"total": 106,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -11434,7 +11580,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -11474,17 +11620,30 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
 "name": "Buccaneers D",
 "team": "TB",
-"pts": 0,
+"pts": -5,
 "comm": null,
 "bd": [
 [
@@ -11500,12 +11659,11 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 }
 ]
 },
@@ -11764,8 +11922,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -11820,7 +11977,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 263,
+"total": 275,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -11943,8 +12100,7 @@
 6
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11953,8 +12109,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -12039,8 +12195,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12068,11 +12223,16 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 0,
+"pts": 12,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"55-yd FG",
+12
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "K",
@@ -12104,7 +12264,7 @@
 2
 ]
 ],
-"game": "BAL 13 @ PIT 13 \u00b7 OT 8:47",
+"game": "BAL 13 @ PIT 13 \u00b7 OT 0:18",
 "on": true
 },
 {
@@ -12134,7 +12294,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 244,
+"total": 239,
 "comm": null,
 "prev": 3515,
 "alive": false,
@@ -12236,8 +12396,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "RB",
@@ -12246,7 +12406,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "BAL 13 @ PIT 13 \u00b7 OT 8:47",
+"game": "BAL 13 @ PIT 13 \u00b7 OT 0:18",
 "on": true
 },
 {
@@ -12318,8 +12478,7 @@
 8
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12377,8 +12536,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -12404,7 +12562,7 @@
 "pos": "DEF",
 "name": "Texans D",
 "team": "HOU",
-"pts": 4,
+"pts": -1,
 "comm": null,
 "bd": [
 [
@@ -12420,19 +12578,18 @@
 2
 ],
 [
-"Trailing",
-0
+"Loss",
+-5
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 201,
+"total": 221,
 "comm": null,
 "prev": 3698,
 "alive": false,
@@ -12650,8 +12807,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -12683,18 +12839,23 @@
 "pos": "DEF",
 "name": "Rams D",
 "team": "LAR",
-"pts": 0,
+"pts": 20,
 "comm": null,
-"bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+]
+],
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 }
 ]
 },
 {
 "owner": "Lee",
 "champ": false,
-"total": 134,
+"total": 156,
 "comm": null,
 "prev": 2710,
 "alive": false,
@@ -12801,8 +12962,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "WR",
@@ -12903,11 +13064,24 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
@@ -12924,7 +13098,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 85,
+"total": 107,
 "comm": null,
 "prev": 3912,
 "alive": false,
@@ -12990,8 +13164,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "RB",
@@ -13028,7 +13202,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 0 @ ARI 0 \u00b7 Q1 11:50",
+"game": "NYJ 7 @ ARI 0 \u00b7 Q1 3:31",
 "on": true
 },
 {
@@ -13043,8 +13217,7 @@
 5
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13090,8 +13263,7 @@
 5
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -13109,8 +13281,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -13119,8 +13290,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "DEF",
@@ -13152,11 +13323,24 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 }
 ]
 },
@@ -13342,8 +13526,7 @@
 9
 ]
 ],
-"game": "NO 32 @ TB 20 \u00b7 Q4 1:42",
-"on": true
+"game": "NO 32 @ TB 20 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -13361,8 +13544,7 @@
 5
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -13388,8 +13570,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -13407,8 +13588,7 @@
 1
 ]
 ],
-"game": "JAX 16 @ HOU 10 \u00b7 Q4 0:25",
-"on": true
+"game": "JAX 16 @ HOU 10 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -13463,7 +13643,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 100,
+"total": 122,
 "comm": null,
 "prev": 3570,
 "alive": false,
@@ -13505,8 +13685,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "RB",
@@ -13543,8 +13723,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DAL 0 @ LAR 0 \u00b7 Q1 8:42",
+"on": true
 },
 {
 "pos": "WR",
@@ -13633,8 +13813,8 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "K",
@@ -13659,11 +13839,24 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 0,
+"pts": 22,
 "comm": null,
-"bd": [],
-"game": "DEN @ LV \u00b7 Sun 4:25 ET",
-"yet": true
+"bd": [
+[
+"0 pts allowed",
+20
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
+]
+],
+"game": "DEN 3 @ LV 0 \u00b7 Q1 9:05",
+"on": true
 },
 {
 "pos": "DEF",
@@ -13701,8 +13894,8 @@
 },
 {
 "t": "NO 32 @ TB 20",
-"s": "Q4 1:42",
-"live": true
+"s": "Final",
+"live": false
 },
 {
 "t": "IND 14 @ TEN 20",
@@ -13726,28 +13919,28 @@
 },
 {
 "t": "BAL 13 @ PIT 13",
-"s": "OT 8:47",
+"s": "OT 0:18",
 "live": true
 },
 {
 "t": "JAX 16 @ HOU 10",
-"s": "Q4 0:25",
-"live": true
-},
-{
-"t": "NYJ 0 @ ARI 0",
-"s": "Q1 11:50",
-"live": true
-},
-{
-"t": "DEN @ LV",
-"s": "Sun 4:25 ET",
+"s": "Final",
 "live": false
 },
 {
-"t": "DAL @ LAR",
-"s": "Sun 4:25 ET",
-"live": false
+"t": "NYJ 7 @ ARI 0",
+"s": "Q1 3:31",
+"live": true
+},
+{
+"t": "DEN 3 @ LV 0",
+"s": "Q1 9:05",
+"live": true
+},
+{
+"t": "DAL 0 @ LAR 0",
+"s": "Q1 8:42",
+"live": true
 },
 {
 "t": "DET @ MIN",

@@ -1,0 +1,46 @@
+{
+"status": "live",
+"clock": "Q1 9:05",
+"score": {
+"LV": 0,
+"DEN": 3
+},
+"players": {
+"Bo Nix": {
+"pass_cmp": 4,
+"pass_yds": 53
+},
+"Jonah Coleman": {
+"rush_att": 1,
+"rec": 1,
+"rec_yds": 13
+}
+},
+"kickers": {
+"Wil Lutz": {
+"fg_made_dist": [
+55
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"DEN": {
+"sacks": 1,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"LV": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}
