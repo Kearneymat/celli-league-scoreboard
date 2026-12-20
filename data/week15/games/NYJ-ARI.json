@@ -1,31 +1,42 @@
 {
 "status": "live",
-"clock": "Q2 10:49",
+"clock": "Q2 2:00",
 "score": {
 "ARI": 0,
-"NYJ": 10
+"NYJ": 17
 },
 "players": {
 "Geno Smith": {
-"pass_cmp": 5,
-"pass_yds": 41,
+"pass_cmp": 13,
+"pass_yds": 176,
 "int": 1,
-"fl": 1,
+"rush_att": 1,
+"fl": 2,
 "pass_td_lengths": [
-4
+4,
+8
 ]
 },
-"Mason Taylor": {
+"Garrett Wilson": {
 "rec": 2,
-"rec_yds": 20,
+"rec_yds": 65
+},
+"Mason Taylor": {
+"rec": 3,
+"rec_yds": 47,
 "rec_td_lengths": [
 4
 ]
 },
-"Garrett Wilson": {},
 "Tyler Allgeier": {
 "rush_att": 8,
-"rush_yds": 30
+"rush_yds": 30,
+"rec": 1,
+"rec_yds": 6
+},
+"Trey McBride": {
+"rec": 1,
+"rec_yds": 17
 }
 },
 "kickers": {
@@ -34,7 +45,7 @@
 22
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
@@ -49,7 +60,7 @@
 "ARI": {
 "sacks": 1,
 "int": 1,
-"fum_rec": 1,
+"fum_rec": 2,
 "safeties": 0,
 "def_st_td_lengths": []
 }

@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 208,
+"total": 215,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -51,7 +51,7 @@
 -5
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -94,15 +94,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -221,7 +225,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -229,11 +233,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -289,7 +293,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 189,
+"total": 200,
 "comm": null,
 "prev": 4277,
 "alive": true,
@@ -364,15 +368,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -446,10 +454,15 @@
 "pos": "WR",
 "name": "Konata Mumpfield",
 "team": "LAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -459,7 +472,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -565,7 +578,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 203,
+"total": 209,
 "comm": null,
 "prev": 4505,
 "alive": true,
@@ -632,15 +645,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -824,7 +841,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 259,
+"total": 267,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -929,15 +946,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -1056,26 +1077,11 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 3,
-"comm": null,
-"bd": [
-[
-"23-yd FG",
-3
-]
-],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
-"on": true
-},
-{
-"pos": "K",
-"name": "Jason Sanders",
-"team": "NYJ",
 "pts": 4,
 "comm": null,
 "bd": [
 [
-"22-yd FG",
+"23-yd FG",
 3
 ],
 [
@@ -1083,7 +1089,26 @@
 1
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
+"on": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 5,
+"comm": null,
+"bd": [
+[
+"22-yd FG",
+3
+],
+[
+"2 XP",
+2
+]
+],
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1139,7 +1164,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 198,
+"total": 210,
 "comm": null,
 "prev": 4390,
 "alive": true,
@@ -1325,15 +1350,23 @@
 "pos": "TE",
 "name": "Mason Taylor",
 "team": "NYJ",
-"pts": 6,
+"pts": 18,
 "comm": null,
 "bd": [
+[
+"3 catches",
+5
+],
+[
+"47 rec yds",
+7
+],
 [
 "4-yd TD catch",
 6
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1421,7 +1454,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 280,
+"total": 287,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -1516,15 +1549,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -1657,7 +1694,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -1665,11 +1702,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1725,7 +1762,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 168,
+"total": 175,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -1830,15 +1867,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -1929,7 +1970,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -1937,11 +1978,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -1997,7 +2038,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 99,
+"total": 112,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -2068,15 +2109,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -2164,10 +2209,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -2177,7 +2231,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -2202,10 +2256,15 @@
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
-"pts": 0,
+"pts": -9,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 missed XP",
+-9
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -2265,7 +2324,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 168,
+"total": 185,
 "comm": null,
 "prev": 3821,
 "alive": true,
@@ -2443,10 +2502,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -2456,17 +2524,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -2540,7 +2613,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 225,
+"total": 226,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -2747,14 +2820,14 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -2762,11 +2835,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -2840,7 +2913,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 203,
+"total": 206,
 "comm": null,
 "prev": 3627,
 "alive": true,
@@ -2931,15 +3004,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -3041,7 +3118,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -3049,21 +3126,26 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -3092,19 +3174,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 }
 ]
@@ -3112,7 +3194,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 142,
+"total": 149,
 "comm": null,
 "prev": 4167,
 "alive": true,
@@ -3129,7 +3211,7 @@
 -5
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -3168,15 +3250,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -3305,7 +3391,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -3313,11 +3399,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3361,7 +3447,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 223,
+"total": 230,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -3455,22 +3541,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -3577,7 +3667,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -3585,11 +3675,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3645,7 +3735,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 238,
+"total": 245,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -3738,15 +3828,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -3847,7 +3941,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -3855,11 +3949,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -3937,7 +4031,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 220,
+"total": 227,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -4040,15 +4134,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -4058,7 +4156,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4174,7 +4272,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -4182,11 +4280,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4226,7 +4324,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 190,
+"total": 197,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -4339,15 +4437,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -4459,7 +4561,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -4467,11 +4569,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4712,7 +4814,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -4818,7 +4920,7 @@
 {
 "owner": "Hurls",
 "champ": false,
-"total": 175,
+"total": 176,
 "comm": null,
 "prev": 4043,
 "alive": true,
@@ -5026,7 +5128,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -5034,11 +5136,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -5092,7 +5194,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 237,
+"total": 261,
 "comm": null,
 "prev": 4179,
 "alive": true,
@@ -5175,15 +5277,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -5270,10 +5376,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -5298,7 +5413,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -5306,26 +5421,30 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 12,
+"pts": 13,
 "comm": null,
 "bd": [
 [
 "55-yd FG",
 12
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -5369,7 +5488,7 @@
 {
 "owner": "Al Cat",
 "champ": false,
-"total": 276,
+"total": 277,
 "comm": null,
 "prev": 4209,
 "alive": true,
@@ -5625,10 +5744,15 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -5684,7 +5808,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 116,
+"total": 123,
 "comm": null,
 "prev": 4033,
 "alive": false,
@@ -5777,15 +5901,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -5844,7 +5972,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -5860,7 +5988,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -5868,11 +5996,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -5950,7 +6078,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 139,
+"total": 143,
 "comm": null,
 "prev": 4234,
 "alive": false,
@@ -5959,7 +6087,7 @@
 "pos": "QB",
 "name": "Geno Smith",
 "team": "NYJ",
-"pts": -2,
+"pts": 1,
 "comm": null,
 "bd": [
 [
@@ -5967,15 +6095,19 @@
 6
 ],
 [
+"8-yd TD pass",
+6
+],
+[
 "1 INT",
 -5
 ],
 [
-"1 lost fumble",
--3
+"2 lost fumble",
+-6
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6133,7 +6265,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6154,7 +6286,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -6162,11 +6294,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6210,7 +6342,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 179,
+"total": 207,
 "comm": null,
 "prev": 4115,
 "alive": false,
@@ -6278,7 +6410,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6307,15 +6439,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -6331,10 +6467,15 @@
 "pos": "WR",
 "name": "Konata Mumpfield",
 "team": "LAR",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"5 catches",
+5
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -6375,17 +6516,26 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -6410,7 +6560,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -6418,11 +6568,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6478,7 +6628,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 127,
+"total": 133,
 "comm": null,
 "prev": 4003,
 "alive": false,
@@ -6551,15 +6701,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -6642,7 +6796,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -6726,7 +6880,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 232,
+"total": 255,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -6821,15 +6975,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -6925,10 +7083,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -6957,10 +7124,15 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -7030,7 +7202,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 309,
+"total": 310,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -7286,7 +7458,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -7294,11 +7466,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -7358,7 +7530,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 236,
+"total": 259,
 "comm": null,
 "prev": 4015,
 "alive": false,
@@ -7463,15 +7635,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -7527,10 +7703,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -7555,15 +7740,19 @@
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
 "23-yd FG",
 3
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -7915,7 +8104,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 357,
+"total": 359,
 "comm": null,
 "prev": 3884,
 "alive": false,
@@ -8165,25 +8354,34 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
 "pos": "K",
 "name": "Matt Gay",
 "team": "LV",
-"pts": 3,
+"pts": 4,
 "comm": null,
 "bd": [
 [
 "23-yd FG",
 3
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -8239,7 +8437,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 222,
+"total": 229,
 "comm": null,
 "prev": 4295,
 "alive": false,
@@ -8322,15 +8520,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -8471,7 +8673,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -8479,11 +8681,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8539,7 +8741,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 165,
+"total": 171,
 "comm": null,
 "prev": 3752,
 "alive": false,
@@ -8608,15 +8810,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -8671,7 +8877,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -8718,7 +8924,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -8783,7 +8989,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 209,
+"total": 217,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -8874,15 +9080,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -9001,7 +9211,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -9009,21 +9219,26 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -9063,7 +9278,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 144,
+"total": 158,
 "comm": null,
 "prev": 3658,
 "alive": false,
@@ -9128,25 +9343,34 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"2-yd TD run",
+6
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -9170,7 +9394,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -9246,25 +9470,34 @@
 "pos": "K",
 "name": "Brandon McManus",
 "team": "LAR",
-"pts": 0,
+"pts": 1,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 XP",
+1
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 12,
+"pts": 13,
 "comm": null,
 "bd": [
 [
 "55-yd FG",
 12
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -9291,7 +9524,7 @@
 0
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -9325,7 +9558,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 209,
+"total": 210,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -9426,15 +9659,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -9466,7 +9703,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -9560,19 +9797,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -9606,7 +9843,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 164,
+"total": 177,
 "comm": null,
 "prev": 3988,
 "alive": false,
@@ -9707,15 +9944,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -9791,20 +10032,34 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 0,
+"pts": 16,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"3 catches",
+5
+],
+[
+"60 rec yds",
+11
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
-"pts": 0,
+"pts": -9,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 missed XP",
+-9
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -10172,7 +10427,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 179,
+"total": 175,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -10232,7 +10487,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -10364,7 +10619,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -10372,11 +10627,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -10431,19 +10686,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 }
 ]
@@ -10451,7 +10706,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 230,
+"total": 231,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -10664,7 +10919,7 @@
 "pos": "K",
 "name": "Jason Sanders",
 "team": "NYJ",
-"pts": 4,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -10672,11 +10927,11 @@
 3
 ],
 [
-"1 XP",
-1
+"2 XP",
+2
 ]
 ],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -10918,7 +11173,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -11059,7 +11314,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 241,
+"total": 242,
 "comm": null,
 "prev": 3645,
 "alive": false,
@@ -11150,15 +11405,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -11239,7 +11498,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -11325,19 +11584,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 }
 ]
@@ -11345,7 +11604,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 212,
+"total": 218,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -11430,15 +11689,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -11547,7 +11810,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -11665,7 +11928,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 101,
+"total": 96,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -11809,7 +12072,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -11849,19 +12112,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -12202,7 +12465,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 280,
+"total": 287,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -12331,15 +12594,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -12453,15 +12720,19 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 12,
+"pts": 13,
 "comm": null,
 "bd": [
 [
 "55-yd FG",
 12
+],
+[
+"1 XP",
+1
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -12523,7 +12794,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 244,
+"total": 250,
 "comm": null,
 "prev": 3515,
 "alive": false,
@@ -12622,15 +12893,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -12822,7 +13097,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 221,
+"total": 218,
 "comm": null,
 "prev": 3698,
 "alive": false,
@@ -13072,15 +13347,23 @@
 "pos": "DEF",
 "name": "Rams D",
 "team": "LAR",
-"pts": 20,
+"pts": 17,
 "comm": null,
 "bd": [
 [
-"0 pts allowed",
-20
+"6 pts allowed",
+15
+],
+[
+"1 sacks",
+2
+],
+[
+"Leading",
+0
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 }
 ]
@@ -13088,7 +13371,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 151,
+"total": 146,
 "comm": null,
 "prev": 2710,
 "alive": false,
@@ -13195,7 +13478,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -13297,19 +13580,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -13327,7 +13610,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 102,
+"total": 100,
 "comm": null,
 "prev": 3912,
 "alive": false,
@@ -13390,10 +13673,15 @@
 "pos": "RB",
 "name": "Jonah Coleman",
 "team": "DEN",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"bd": [
+[
+"2-yd TD run",
+6
+]
+],
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -13428,10 +13716,15 @@
 "pos": "WR",
 "name": "Garrett Wilson",
 "team": "NYJ",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "NYJ 10 @ ARI 0 \u00b7 Q2 10:49",
+"bd": [
+[
+"65 rec yds",
+6
+]
+],
+"game": "NYJ 17 @ ARI 0 \u00b7 Q2 2:00",
 "on": true
 },
 {
@@ -13516,10 +13809,15 @@
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
-"pts": 0,
+"pts": -9,
 "comm": null,
-"bd": [],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"bd": [
+[
+"1 missed XP",
+-9
+]
+],
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -13552,19 +13850,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 }
 ]
@@ -13868,7 +14166,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 117,
+"total": 118,
 "comm": null,
 "prev": 3570,
 "alive": false,
@@ -13915,7 +14213,7 @@
 -5
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -13950,15 +14248,19 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 5,
+"pts": 11,
 "comm": null,
 "bd": [
 [
-"54 rush yds",
+"55 rush yds",
 5
+],
+[
+"1-yd TD run",
+6
 ]
 ],
-"game": "DAL 0 @ LAR 0 \u00b7 Q2 15:00",
+"game": "DAL 6 @ LAR 7 \u00b7 Q2 5:02",
 "on": true
 },
 {
@@ -14048,7 +14350,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -14074,19 +14376,19 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 17,
+"pts": 12,
 "comm": null,
 "bd": [
 [
-"3 pts allowed",
-15
+"10 pts allowed",
+10
 ],
 [
 "1 sacks",
 2
 ]
 ],
-"game": "DEN 3 @ LV 3 \u00b7 Q2 15:00",
+"game": "DEN 10 @ LV 10 \u00b7 Q2 9:02",
 "on": true
 },
 {
@@ -14159,18 +14461,18 @@
 "live": false
 },
 {
-"t": "NYJ 10 @ ARI 0",
-"s": "Q2 10:49",
+"t": "NYJ 17 @ ARI 0",
+"s": "Q2 2:00",
 "live": true
 },
 {
-"t": "DEN 3 @ LV 3",
-"s": "Q2 15:00",
+"t": "DEN 10 @ LV 10",
+"s": "Q2 9:02",
 "live": true
 },
 {
-"t": "DAL 0 @ LAR 0",
-"s": "Q2 15:00",
+"t": "DAL 6 @ LAR 7",
+"s": "Q2 5:02",
 "live": true
 },
 {
