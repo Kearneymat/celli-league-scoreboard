@@ -108,7 +108,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 15,
+"total": 21,
 "comm": null,
 "prev": 4505,
 "alive": true,
@@ -117,10 +117,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -154,7 +159,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 52,
+"total": 53,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -163,15 +168,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -218,10 +227,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -255,7 +269,7 @@
 {
 "owner": "Tuttle",
 "champ": false,
-"total": 26,
+"total": 32,
 "comm": null,
 "prev": 4390,
 "alive": true,
@@ -285,17 +299,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -305,7 +324,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -397,7 +416,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 34,
+"total": 29,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -406,15 +425,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -618,7 +641,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 26,
+"total": 32,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -645,10 +668,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -764,7 +792,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 23,
+"total": 31,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -773,15 +801,19 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 8,
+"pts": 16,
 "comm": null,
 "bd": [
+[
+"231 pass yds",
+8
+],
 [
 "24-yd TD run",
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -873,7 +905,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 5,
+"total": 0,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -882,15 +914,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -912,7 +948,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 8,
+"total": 3,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -921,15 +957,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 }
 ]
@@ -937,7 +977,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 31,
+"total": 26,
 "comm": null,
 "prev": 3949,
 "alive": true,
@@ -946,15 +986,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1029,7 +1073,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 23,
+"total": 24,
 "comm": null,
 "prev": 4179,
 "alive": true,
@@ -1038,25 +1082,34 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1137,7 +1190,7 @@
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1317,7 +1370,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1365,7 +1418,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 95,
+"total": 90,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -1404,15 +1457,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1486,7 +1543,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 109,
+"total": 115,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -1559,10 +1616,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1631,7 +1693,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 28,
+"total": 31,
 "comm": null,
 "prev": 3703,
 "alive": false,
@@ -1640,30 +1702,38 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 8,
+"pts": 16,
 "comm": null,
 "bd": [
+[
+"231 pass yds",
+8
+],
 [
 "24-yd TD run",
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1707,7 +1777,7 @@
 {
 "owner": "Pacman",
 "champ": false,
-"total": 34,
+"total": 48,
 "comm": null,
 "prev": 3884,
 "alive": false,
@@ -1716,15 +1786,19 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 8,
+"pts": 16,
 "comm": null,
 "bd": [
+[
+"231 pass yds",
+8
+],
 [
 "24-yd TD run",
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1734,7 +1808,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -1762,17 +1836,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2170,7 +2249,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2306,7 +2385,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 26,
+"total": 32,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -2333,10 +2412,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2492,7 +2576,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 42,
+"total": 51,
 "comm": null,
 "prev": 3645,
 "alive": false,
@@ -2501,30 +2585,38 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 8,
+"pts": 16,
 "comm": null,
 "bd": [
+[
+"231 pass yds",
+8
+],
 [
 "24-yd TD run",
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2549,10 +2641,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2586,7 +2683,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 83,
+"total": 84,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -2633,15 +2730,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2679,10 +2780,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2763,7 +2869,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2787,7 +2893,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2843,7 +2949,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 26,
+"total": 27,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -2852,15 +2958,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2889,10 +2999,15 @@
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
-"pts": 0,
+"pts": 6,
 "comm": null,
-"bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"bd": [
+[
+"69 rec yds",
+6
+]
+],
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 }
 ]
@@ -2900,7 +3015,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 34,
+"total": 37,
 "comm": null,
 "prev": 3515,
 "alive": false,
@@ -2909,30 +3024,38 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 8,
+"pts": 16,
 "comm": null,
 "bd": [
+[
+"231 pass yds",
+8
+],
 [
 "24-yd TD run",
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -2962,7 +3085,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 59,
+"total": 67,
 "comm": null,
 "prev": 3698,
 "alive": false,
@@ -2971,15 +3094,19 @@
 "pos": "QB",
 "name": "Caleb Williams",
 "team": "CHI",
-"pts": 8,
+"pts": 16,
 "comm": null,
 "bd": [
+[
+"231 pass yds",
+8
+],
 [
 "24-yd TD run",
 8
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -3007,7 +3134,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -3162,7 +3289,7 @@
 {
 "owner": "Maffeo",
 "champ": false,
-"total": 41,
+"total": 36,
 "comm": null,
 "prev": 3495,
 "alive": false,
@@ -3171,15 +3298,19 @@
 "pos": "QB",
 "name": "Josh Allen",
 "team": "BUF",
-"pts": 8,
+"pts": 3,
 "comm": null,
 "bd": [
 [
 "22-yd TD pass",
 8
+],
+[
+"1 INT",
+-5
 ]
 ],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -3189,7 +3320,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -3208,7 +3339,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 },
 {
@@ -3316,7 +3447,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "CHI 14 @ BUF 9 \u00b7 Q2 0:17",
+"game": "CHI 14 @ BUF 9 \u00b7 Q3 13:30",
 "on": true
 }
 ]
@@ -3335,7 +3466,7 @@
 },
 {
 "t": "CHI 14 @ BUF 9",
-"s": "Q2 0:17",
+"s": "Q3 13:30",
 "live": true
 },
 {
