@@ -157,3 +157,4 @@ PL.update({'arich': ('Anthony Richardson', 'IND'), 'arichardson': ('Anthony Rich
   'tremble': ('Tommy Tremble', 'CAR'), 'jcmeritt': ('Jacory Croskey-Merritt', 'WAS'), 'jcmerritt': ('Jacory Croskey-Merritt', 'WAS'),
   'ctae': ('Carnell Tate', 'TEN'), 'tuckertb': ('Sean Tucker', 'TB'), 'aubry': ('Brandon Aubrey', 'DAL')})
 DF.update({'packer': 'GB', 'bucaneers': 'TB'})
+PL.update({'RB:tucker': ('Sean Tucker', 'TB')})
