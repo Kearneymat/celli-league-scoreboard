@@ -10,6 +10,26 @@
 "alive": true,
 "lineup": [
 {
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Bo Nix",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
@@ -28,6 +48,106 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Drake London",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Malik Nabers",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -52,6 +172,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -63,6 +193,56 @@
 "prev": 4277,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Kirk Cousins",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -78,6 +258,76 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Konata Mumpfield",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Andre Szmyt",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -102,6 +352,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -113,6 +373,56 @@
 "prev": 4505,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Kirk Cousins",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Rome Odunze",
@@ -132,6 +442,76 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jake Bates",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -156,6 +536,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -206,6 +596,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
@@ -222,6 +622,26 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -264,6 +684,66 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Matt Gay",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -288,6 +768,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -299,6 +789,26 @@
 "prev": 4390,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Zach Charbonnet",
@@ -336,6 +846,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
@@ -354,6 +874,36 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "TE",
 "name": "Dalton Kincaid",
 "team": "BUF",
@@ -361,6 +911,36 @@
 "comm": null,
 "bd": [],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Mason Taylor",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -387,6 +967,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -398,6 +988,56 @@
 "prev": 4325,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
@@ -421,6 +1061,76 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Drake London",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tommy Tremble",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -445,6 +1155,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -495,6 +1215,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
@@ -511,6 +1241,106 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Travis Kelce",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -537,6 +1367,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -548,6 +1388,56 @@
 "prev": 4079,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Shedeur Sanders",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tre Tucker",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -585,6 +1475,66 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon Aubrey",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -609,6 +1559,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -651,6 +1611,46 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonathan Taylor",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Quentin Johnston",
 "team": "LAC",
@@ -689,6 +1689,86 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -700,6 +1780,26 @@
 "prev": 4178,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Zach Charbonnet",
@@ -719,6 +1819,26 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
@@ -735,6 +1855,76 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -761,6 +1951,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Steelers D",
+"team": "PIT",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -772,6 +1972,56 @@
 "prev": 3627,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Ladd McConkey",
@@ -785,6 +2035,96 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -796,6 +2136,56 @@
 "prev": 4167,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Bo Nix",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Kirk Cousins",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
@@ -819,6 +2209,76 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -843,6 +2303,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -881,6 +2351,126 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tre Tucker",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tyler Allgeier",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -905,6 +2495,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -916,6 +2516,56 @@
 "prev": 3974,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
@@ -939,6 +2589,75 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Rob Gronkowski (retired)",
+"team": "",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "Retired"
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -963,6 +2682,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1013,6 +2742,46 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tyler Allgeier",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
@@ -1025,6 +2794,96 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -1073,6 +2932,146 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Tee Higgins",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Josh Downs",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -1123,6 +3122,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
@@ -1141,6 +3150,26 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
@@ -1153,6 +3182,76 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -1179,6 +3278,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1189,53 +3298,232 @@
 "comm": null,
 "prev": 4043,
 "alive": true,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Jordan Love",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chase Brown",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Tee Higgins",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 71,
+"total": 79,
 "comm": null,
 "prev": 4179,
 "alive": true,
 "lineup": [
 {
 "pos": "QB",
-"name": "Josh Allen",
-"team": "BUF",
-"pts": 41,
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 49,
 "comm": null,
 "bd": [
 [
-"296 pass yds",
-14
+"26 completions",
+11
 ],
 [
-"22-yd TD pass",
-8
+"391 pass yds",
+24
 ],
 [
-"4-yd TD pass",
+"7-yd TD pass",
 6
 ],
 [
-"36-yd TD pass",
-9
-],
-[
-"10-yd TD pass",
-7
-],
-[
-"1 INT",
--5
-],
-[
-"1 two-pt conv",
-2
+"24-yd TD run",
+8
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -1256,6 +3544,76 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Stefon Diggs",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Wil Lutz",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -1280,6 +3638,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -1291,6 +3659,56 @@
 "prev": 4209,
 "alive": true,
 "lineup": [
+{
+"pos": "QB",
+"name": "Jordan Love",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonathan Taylor",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
@@ -1340,6 +3758,66 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -1364,6 +3842,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1375,6 +3863,136 @@
 "prev": 4033,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Baker Mayfield",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonathan Taylor",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "DEF",
 "name": "49ers D",
@@ -1438,6 +4056,136 @@
 "alive": false,
 "lineup": [
 {
+"pos": "QB",
+"name": "Geno Smith",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Stefon Diggs",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -1462,6 +4210,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -1473,6 +4231,136 @@
 "prev": 4115,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tyler Allgeier",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Konata Mumpfield",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
 {
 "pos": "DEF",
 "name": "49ers D",
@@ -1498,6 +4386,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1509,6 +4407,26 @@
 "prev": 4003,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Baker Mayfield",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "James Cook",
@@ -1528,6 +4446,26 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
@@ -1540,6 +4478,76 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -1566,6 +4574,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1664,6 +4682,26 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
 "team": "SEA",
@@ -1684,6 +4722,76 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Trey Smack",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -1710,6 +4818,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -1760,6 +4878,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
@@ -1786,6 +4914,26 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonathan Taylor",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
@@ -1802,6 +4950,76 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jordan Addison",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -1864,7 +5082,158 @@
 "comm": null,
 "prev": 4015,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Matt Gay",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ryan Fitzgerald",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Putin",
@@ -1957,6 +5326,86 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Tre Tucker",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
@@ -1973,6 +5422,36 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -2011,6 +5490,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "James Cook",
 "team": "BUF",
@@ -2045,6 +5534,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -2087,6 +5586,66 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Tetairoa McMillan",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tommy Tremble",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Matt Gay",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -2111,6 +5670,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2149,6 +5718,16 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Jordan Love",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Zach Charbonnet",
 "team": "SEA",
@@ -2165,6 +5744,26 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -2187,6 +5786,76 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Travis Kelce",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chase McLaughlin",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -2213,6 +5882,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2223,7 +5902,158 @@
 "comm": null,
 "prev": 3752,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Bijan Robinson",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "CeeDee Lamb",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Isaiah Likely",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chad Ryland",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Dominik Zvada",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Titans D",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Macbeth",
@@ -2233,6 +6063,26 @@
 "prev": 3818,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Christian McCaffrey",
@@ -2260,6 +6110,26 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
 "team": "SEA",
@@ -2280,6 +6150,96 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Tee Higgins",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -2290,7 +6250,158 @@
 "comm": null,
 "prev": 3658,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Derrick Henry",
+"team": "BAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "CeeDee Lamb",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Nico Collins",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Travis Kelce",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon McManus",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Wil Lutz",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Jets D",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "Romano",
@@ -2300,6 +6411,56 @@
 "prev": 3935,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
 {
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
@@ -2321,6 +6482,96 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "CeeDee Lamb",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Travis Kelce",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jake Bates",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Trey Smack",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2359,6 +6610,16 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
@@ -2383,6 +6644,26 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -2421,6 +6702,66 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Brock Bowers",
+"team": "LV",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon Aubrey",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -2445,6 +6786,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2456,6 +6807,26 @@
 "prev": 4275,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Bryce Young",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Zach Charbonnet",
@@ -2493,6 +6864,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Ladd McConkey",
 "team": "LAC",
@@ -2505,6 +6886,56 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tommy Tremble",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "K",
@@ -2523,6 +6954,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Spencer Shrader",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -2549,6 +6990,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
 }
 ]
 },
@@ -2599,6 +7050,46 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Kirk Cousins",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tyler Allgeier",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Josh Jacobs",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
 "team": "SEA",
@@ -2619,6 +7110,96 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Drake London",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Travis Kelce",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Joey Slye",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -2630,6 +7211,26 @@
 "prev": 4041,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Cam Ward",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Zach Charbonnet",
@@ -2649,6 +7250,26 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
@@ -2665,6 +7286,76 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Drake London",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jason Sanders",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Trey Smack",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -2691,6 +7382,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2741,6 +7442,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "RB",
 "name": "Christian McCaffrey",
 "team": "SF",
@@ -2767,6 +7478,26 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Cam Skattebo",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
 "team": "SEA",
@@ -2787,6 +7518,75 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "George Pickens",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Drake London",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Kyle Pitts",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Rob Gronkowski (retired)",
+"team": "",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "Retired"
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Drew Stevens",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -2813,6 +7613,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -2907,6 +7717,26 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Rome Odunze",
 "team": "CHI",
@@ -2923,6 +7753,76 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Emeka Egbuka",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Chris Boswell",
+"team": "PIT",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -2949,6 +7849,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -3037,6 +7947,36 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chase Brown",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Keenan Allen",
 "team": "SF",
@@ -3086,6 +8026,56 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Andres Borregales",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -3110,26 +8100,241 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Commanders D",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Moser",
 "champ": false,
-"total": 0,
+"total": 56,
 "comm": null,
 "prev": 3788,
 "alive": false,
-"lineup": []
+"lineup": [
+{
+"pos": "QB",
+"name": "Josh Allen",
+"team": "BUF",
+"pts": 41,
+"comm": null,
+"bd": [
+[
+"296 pass yds",
+14
+],
+[
+"22-yd TD pass",
+8
+],
+[
+"4-yd TD pass",
+6
+],
+[
+"36-yd TD pass",
+9
+],
+[
+"10-yd TD pass",
+7
+],
+[
+"1 INT",
+-5
+],
+[
+"1 two-pt conv",
+2
+]
+],
+"game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Jared Goff",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Rhamondre Stevenson",
+"team": "NE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "DeVonta Smith",
+"team": "PHI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Mike Evans",
+"team": "SF",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"106 rec yds",
+10
+]
+],
+"game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Trey McBride",
+"team": "ARI",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Rob Gronkowski (retired)",
+"team": "",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "Retired"
+},
+{
+"pos": "K",
+"name": "Trey Smack",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Buccaneers D",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+}
+]
 },
 {
 "owner": "King",
 "champ": false,
-"total": 102,
+"total": 103,
 "comm": null,
 "prev": 3304,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Jordan Love",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Anthony Richardson",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Christian McCaffrey",
@@ -3171,6 +8376,16 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Deebo Samuel",
 "team": "SF",
@@ -3207,6 +8422,26 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Tetairoa McMillan",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "TE",
 "name": "George Kittle",
 "team": "SF",
@@ -3227,6 +8462,44 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cameron Dicker",
+"team": "LAC",
+"pts": 1,
+"comm": null,
+"bd": [
+[
+"missed 61 yd FG",
+0
+],
+[
+"1 XP",
+1
+]
+],
+"game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -3253,6 +8526,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3303,6 +8586,46 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "QB",
+"name": "Jordan Love",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Sean Tucker",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
 "team": "SEA",
@@ -3341,6 +8664,86 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Wil Lutz",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Jake Bates",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Steelers D",
+"team": "PIT",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3417,6 +8820,36 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jaylen Warren",
+"team": "PIT",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "BAL @ PIT \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "WR",
 "name": "Jaxon Smith-Njigba",
 "team": "SEA",
@@ -3437,6 +8870,96 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Christian Watson",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jalen Coker",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Marvin Harrison Jr.",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Harold Fannin",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Tyler Warren",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Justin Tucker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Chiefs D",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Texans D",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3473,6 +8996,46 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Kirk Cousins",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Tony Pollard",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Bijan Robinson",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -3515,6 +9078,26 @@
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "TE",
 "name": "George Kittle",
 "team": "SF",
@@ -3537,6 +9120,16 @@
 "game": "SF 31 @ LAC 21 \u00b7 Final"
 },
 {
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
 "pos": "K",
 "name": "Cameron Dicker",
 "team": "LAC",
@@ -3553,6 +9146,16 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -3579,39 +9182,143 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Rams D",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
 {
 "owner": "Lee",
 "champ": false,
-"total": 0,
+"total": 91,
 "comm": null,
 "prev": 2710,
 "alive": false,
-"lineup": []
-},
-{
-"owner": "Pizzi",
-"champ": false,
-"total": 30,
-"comm": null,
-"prev": 3912,
-"alive": false,
 "lineup": [
 {
-"pos": "WR",
-"name": "Ladd McConkey",
-"team": "LAC",
-"pts": -3,
+"pos": "QB",
+"name": "Jared Goff",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Caleb Williams",
+"team": "CHI",
+"pts": 49,
 "comm": null,
 "bd": [
 [
-"1 lost fumble",
--3
+"26 completions",
+11
+],
+[
+"391 pass yds",
+24
+],
+[
+"7-yd TD pass",
+6
+],
+[
+"24-yd TD run",
+8
 ]
 ],
+"game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Bijan Robinson",
+"team": "ATL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Kenneth Walker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "D'Andre Swift",
+"team": "CHI",
+"pts": 6,
+"comm": null,
+"bd": [
+[
+"2-yd TD run",
+6
+]
+],
+"game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Tetairoa McMillan",
+"team": "CAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Jaylen Waddle",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Keenan Allen",
+"team": "SF",
+"pts": 0,
+"comm": null,
+"bd": [],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Rome Odunze",
+"team": "CHI",
+"pts": 15,
+"comm": null,
+"bd": [
+[
+"5 catches",
+5
+],
+[
+"102 rec yds",
+10
+]
+],
+"game": "CHI 28 @ BUF 34 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -3634,6 +9341,228 @@
 ]
 ],
 "game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Justin Tucker",
+"team": "KC",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NE @ KC \u00b7 Mon 8:15 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Eddy Pineiro",
+"team": "SF",
+"pts": 3,
+"comm": null,
+"bd": [
+[
+"25-yd FG",
+3
+],
+[
+"missed 52 yd FG",
+-1
+],
+[
+"missed 40 yd (blocked) FG",
+-3
+],
+[
+"4 XP",
+4
+]
+],
+"game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Lions D",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+}
+]
+},
+{
+"owner": "Pizzi",
+"champ": false,
+"total": 30,
+"comm": null,
+"prev": 3912,
+"alive": false,
+"lineup": [
+{
+"pos": "QB",
+"name": "Kirk Cousins",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonathan Taylor",
+"team": "IND",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jonah Coleman",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Ladd McConkey",
+"team": "LAC",
+"pts": -3,
+"comm": null,
+"bd": [
+[
+"1 lost fumble",
+-3
+]
+],
+"game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "WR",
+"name": "Garrett Wilson",
+"team": "NYJ",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NYJ @ ARI \u00b7 Sun 4:05 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Nico Collins",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Justin Jefferson",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "George Kittle",
+"team": "SF",
+"pts": 18,
+"comm": null,
+"bd": [
+[
+"4 catches",
+7
+],
+[
+"38 rec yds",
+5
+],
+[
+"6-yd TD catch",
+6
+]
+],
+"game": "SF 31 @ LAC 21 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Cade Otton",
+"team": "TB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Brandon Aubrey",
+"team": "DAL",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "DEF",
@@ -3660,6 +9589,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
 }
 ]
 },
@@ -3708,6 +9647,16 @@
 ]
 ],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "QB",
+"name": "Jordan Love",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 },
 {
 "pos": "RB",
@@ -3773,6 +9722,76 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Matthew Golden",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Carnell Tate",
+"team": "TEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "IND @ TEN \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Denzel Boston",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Juwan Johnson",
+"team": "NO",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "NO @ TB \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "TE",
+"name": "Dalton Schultz",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Cam Little",
+"team": "JAX",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Ka'imi Fairbairn",
+"team": "HOU",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "JAX @ HOU \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "DEF",
 "name": "Seahawks D",
 "team": "SEA",
@@ -3797,6 +9816,16 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "DEF",
+"name": "Packers D",
+"team": "GB",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "MIA @ GB \u00b7 Sun 1:00 ET",
+"yet": true
 }
 ]
 },
@@ -3808,6 +9837,26 @@
 "prev": 3570,
 "alive": false,
 "lineup": [
+{
+"pos": "QB",
+"name": "Joe Burrow",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "QB",
+"name": "Bo Nix",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
 {
 "pos": "RB",
 "name": "Zach Charbonnet",
@@ -3825,6 +9874,26 @@
 ]
 ],
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
+},
+{
+"pos": "RB",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "RB",
+"name": "Blake Corum",
+"team": "LAR",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DAL @ LAR \u00b7 Sun 4:25 ET",
+"yet": true
 },
 {
 "pos": "WR",
@@ -3849,6 +9918,36 @@
 "game": "SEA 25 @ PHI 17 \u00b7 Final"
 },
 {
+"pos": "WR",
+"name": "Ja'Marr Chase",
+"team": "CIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CIN @ CAR \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "KC Concepcion",
+"team": "CLE",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "WR",
+"name": "Stefon Diggs",
+"team": "WAS",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "ATL @ WAS \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
 "pos": "TE",
 "name": "Dalton Kincaid",
 "team": "BUF",
@@ -3856,6 +9955,56 @@
 "comm": null,
 "bd": [],
 "game": "CHI 28 @ BUF 34 \u00b7 Final"
+},
+{
+"pos": "TE",
+"name": "Evan Engram",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Dominik Zvada",
+"team": "NYG",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "CLE @ NYG \u00b7 Sun 1:00 ET",
+"yet": true
+},
+{
+"pos": "K",
+"name": "Will Reichard",
+"team": "MIN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Broncos D",
+"team": "DEN",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DEN @ LV \u00b7 Sun 4:25 ET",
+"yet": true
+},
+{
+"pos": "DEF",
+"name": "Lions D",
+"team": "DET",
+"pts": 0,
+"comm": null,
+"bd": [],
+"game": "DET @ MIN \u00b7 Sun 8:20 ET",
+"yet": true
 }
 ]
 }

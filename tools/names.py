@@ -153,3 +153,7 @@ DF.update({'beras': 'CHI'})
 PL.update({'deebo': ('Deebo Samuel', 'SF'), 'samuel': ('Deebo Samuel', 'SF'), 'cmc': ('Christian McCaffrey', 'SF'), 'kittle': ('George Kittle', 'SF'), 'purdy': ('Brock Purdy', 'SF')})
 PL.update({'cakeb': ('Caleb Williams', 'CHI')})
 DF.update({'seatle': 'SEA'})
+PL.update({'arich': ('Anthony Richardson', 'IND'), 'arichardson': ('Anthony Richardson', 'IND'), 'mtaylorjets': ('Mason Taylor', 'NYJ'),
+  'tremble': ('Tommy Tremble', 'CAR'), 'jcmeritt': ('Jacory Croskey-Merritt', 'WAS'), 'jcmerritt': ('Jacory Croskey-Merritt', 'WAS'),
+  'ctae': ('Carnell Tate', 'TEN'), 'tuckertb': ('Sean Tucker', 'TB'), 'aubry': ('Brandon Aubrey', 'DAL')})
+DF.update({'packer': 'GB', 'bucaneers': 'TB'})
