@@ -1,27 +1,28 @@
 {
-"status": "live",
-"clock": "Q4 2:19",
+"status": "final",
+"clock": "Final",
 "score": {
-"MIN": 17,
+"MIN": 24,
 "DET": 27
 },
 "players": {
 "Kirk Cousins": {
-"pass_cmp": 31,
-"pass_yds": 242,
-"int": 1,
+"pass_cmp": 35,
+"pass_yds": 261,
+"int": 2,
 "rush_att": 1,
 "rush_yds": 3,
 "pass_td_lengths": [
 28,
-7
+7,
+1
 ]
 },
 "Jordan Addison": {
 "rush_att": 1,
 "rush_yds": 15,
-"rec": 6,
-"rec_yds": 81,
+"rec": 7,
+"rec_yds": 91,
 "rec_td_lengths": [
 28
 ]
@@ -34,16 +35,21 @@
 ]
 },
 "T.J. Hockenson": {
-"rec": 4,
-"rec_yds": 27
+"rec": 6,
+"rec_yds": 32,
+"rec_td_lengths": [
+1
+]
 },
 "Jared Goff": {
 "pass_cmp": 19,
-"pass_yds": 167
+"pass_yds": 167,
+"rush_att": 1,
+"rush_yds": -1
 },
 "Jahmyr Gibbs": {
-"rush_att": 23,
-"rush_yds": 126,
+"rush_att": 26,
+"rush_yds": 134,
 "rec": 3,
 "rec_yds": 19,
 "rush_td_lengths": [
@@ -67,14 +73,14 @@
 49
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 }
 },
 "defenses": {
 "DET": {
 "sacks": 7,
-"int": 1,
+"int": 2,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": [
