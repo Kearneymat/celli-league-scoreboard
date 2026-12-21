@@ -1,15 +1,17 @@
 {
 "status": "live",
-"clock": "Q4 14:08",
+"clock": "Q4 2:19",
 "score": {
 "MIN": 17,
-"DET": 24
+"DET": 27
 },
 "players": {
 "Kirk Cousins": {
-"pass_cmp": 21,
-"pass_yds": 176,
+"pass_cmp": 31,
+"pass_yds": 242,
 "int": 1,
+"rush_att": 1,
+"rush_yds": 3,
 "pass_td_lengths": [
 28,
 7
@@ -18,30 +20,30 @@
 "Jordan Addison": {
 "rush_att": 1,
 "rush_yds": 15,
-"rec": 5,
-"rec_yds": 66,
+"rec": 6,
+"rec_yds": 81,
 "rec_td_lengths": [
 28
 ]
 },
 "Justin Jefferson": {
-"rec": 7,
-"rec_yds": 41,
+"rec": 8,
+"rec_yds": 54,
 "rec_td_lengths": [
 7
 ]
 },
 "T.J. Hockenson": {
-"rec": 2,
-"rec_yds": 12
+"rec": 4,
+"rec_yds": 27
 },
 "Jared Goff": {
-"pass_cmp": 17,
-"pass_yds": 125
+"pass_cmp": 19,
+"pass_yds": 167
 },
 "Jahmyr Gibbs": {
-"rush_att": 19,
-"rush_yds": 122,
+"rush_att": 23,
+"rush_yds": 126,
 "rec": 3,
 "rec_yds": 19,
 "rush_td_lengths": [
@@ -53,7 +55,8 @@
 "kickers": {
 "Jake Bates": {
 "fg_made_dist": [
-36
+36,
+53
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
@@ -70,7 +73,7 @@
 },
 "defenses": {
 "DET": {
-"sacks": 4,
+"sacks": 7,
 "int": 1,
 "fum_rec": 0,
 "safeties": 0,

@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 297,
+"total": 304,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -215,10 +215,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -318,7 +323,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 273,
+"total": 292,
 "comm": null,
 "prev": 4277,
 "alive": true,
@@ -357,12 +362,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 15,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"31 completions",
+16
+],
+[
+"242 pass yds",
+9
 ],
 [
 "28-yd TD pass",
@@ -377,7 +386,7 @@
 -5
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -634,7 +643,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 260,
+"total": 298,
 "comm": null,
 "prev": 4505,
 "alive": true,
@@ -673,12 +682,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 15,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"31 completions",
+16
+],
+[
+"242 pass yds",
+9
 ],
 [
 "28-yd TD pass",
@@ -693,7 +706,7 @@
 -5
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -820,10 +833,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -848,7 +866,7 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -856,11 +874,15 @@
 6
 ],
 [
+"53-yd FG",
+12
+],
+[
 "3 XP",
 3
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -926,7 +948,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 334,
+"total": 340,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -1093,19 +1115,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -1491,7 +1517,7 @@
 2
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -1569,7 +1595,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 334,
+"total": 340,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -1730,19 +1756,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -1892,7 +1922,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 222,
+"total": 235,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -2041,19 +2071,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -2088,10 +2122,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -2789,7 +2828,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 270,
+"total": 276,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -2947,19 +2986,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -3410,7 +3453,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 259,
+"total": 291,
 "comm": null,
 "prev": 4167,
 "alive": true,
@@ -3453,12 +3496,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 15,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"31 completions",
+16
+],
+[
+"242 pass yds",
+9
 ],
 [
 "28-yd TD pass",
@@ -3473,7 +3520,7 @@
 -5
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -3572,19 +3619,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -3609,10 +3660,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -3714,7 +3770,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 277,
+"total": 290,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -3845,19 +3901,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -3895,10 +3955,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -4016,7 +4081,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 332,
+"total": 342,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -4073,15 +4138,15 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 40,
+"pts": 44,
 "comm": null,
 "bd": [
 [
-"19 rushes",
-9
+"23 rushes",
+13
 ],
 [
-"122 rush yds",
+"126 rush yds",
 12
 ],
 [
@@ -4093,7 +4158,7 @@
 12
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -4170,19 +4235,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -4344,7 +4413,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 274,
+"total": 280,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -4514,19 +4583,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -4651,7 +4724,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 244,
+"total": 250,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -4827,19 +4900,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -4955,7 +5032,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 314,
+"total": 320,
 "comm": null,
 "prev": 3949,
 "alive": true,
@@ -5112,19 +5189,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -6465,7 +6546,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 198,
+"total": 204,
 "comm": null,
 "prev": 4234,
 "alive": false,
@@ -6620,19 +6701,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -7053,7 +7138,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 208,
+"total": 214,
 "comm": null,
 "prev": 4003,
 "alive": false,
@@ -7171,19 +7256,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -7260,7 +7349,7 @@
 2
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -7334,7 +7423,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 313,
+"total": 319,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -7499,19 +7588,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -7674,7 +7767,7 @@
 {
 "owner": "Paradis",
 "champ": false,
-"total": 336,
+"total": 339,
 "comm": null,
 "prev": 4235,
 "alive": false,
@@ -7870,23 +7963,23 @@
 "pos": "WR",
 "name": "Jordan Addison",
 "team": "MIN",
-"pts": 19,
+"pts": 22,
 "comm": null,
 "bd": [
 [
-"5 catches",
-5
+"6 catches",
+6
 ],
 [
-"66 rec yds",
-6
+"81 rec yds",
+8
 ],
 [
 "28-yd TD catch",
 8
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -8307,7 +8400,7 @@
 {
 "owner": "Putin",
 "champ": false,
-"total": 298,
+"total": 304,
 "comm": null,
 "prev": 3703,
 "alive": false,
@@ -8442,19 +8535,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -9267,7 +9364,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 191,
+"total": 198,
 "comm": null,
 "prev": 3752,
 "alive": false,
@@ -9439,10 +9536,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -9525,7 +9627,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 247,
+"total": 254,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -9726,10 +9828,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -10117,7 +10224,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 246,
+"total": 258,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -10334,7 +10441,7 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -10342,11 +10449,15 @@
 6
 ],
 [
+"53-yd FG",
+12
+],
+[
 "3 XP",
 3
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -10420,7 +10531,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 250,
+"total": 256,
 "comm": null,
 "prev": 3988,
 "alive": false,
@@ -10588,19 +10699,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -11022,7 +11137,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 197,
+"total": 216,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -11069,12 +11184,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 15,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"31 completions",
+16
+],
+[
+"242 pass yds",
+9
 ],
 [
 "28-yd TD pass",
@@ -11089,7 +11208,7 @@
 -5
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -11327,7 +11446,7 @@
 {
 "owner": "TJP",
 "champ": false,
-"total": 238,
+"total": 245,
 "comm": null,
 "prev": 4041,
 "alive": false,
@@ -11530,10 +11649,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -12589,7 +12713,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 184,
+"total": 194,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -12639,22 +12763,22 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 40,
+"pts": 44,
 "comm": null,
 "bd": [
 [
-"19 rushes",
-9
+"23 rushes",
+13
 ],
 [
-"122 rush yds",
+"126 rush yds",
 12
 ],
 [
@@ -12666,7 +12790,7 @@
 12
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -12710,19 +12834,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -12809,7 +12937,7 @@
 2
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -12869,7 +12997,7 @@
 {
 "owner": "King",
 "champ": false,
-"total": 258,
+"total": 265,
 "comm": null,
 "prev": 3304,
 "alive": false,
@@ -13073,10 +13201,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -13176,7 +13309,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 326,
+"total": 338,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -13452,7 +13585,7 @@
 "pos": "K",
 "name": "Jake Bates",
 "team": "DET",
-"pts": 9,
+"pts": 21,
 "comm": null,
 "bd": [
 [
@@ -13460,11 +13593,15 @@
 6
 ],
 [
+"53-yd FG",
+12
+],
+[
 "3 XP",
 3
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -13822,7 +13959,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 229,
+"total": 255,
 "comm": null,
 "prev": 3698,
 "alive": false,
@@ -13857,12 +13994,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 15,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"31 completions",
+16
+],
+[
+"242 pass yds",
+9
 ],
 [
 "28-yd TD pass",
@@ -13877,7 +14018,7 @@
 -5
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -14017,10 +14158,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -14116,7 +14262,7 @@
 {
 "owner": "Lee",
 "champ": false,
-"total": 171,
+"total": 184,
 "comm": null,
 "prev": 2710,
 "alive": false,
@@ -14128,7 +14274,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -14283,10 +14429,15 @@
 "pos": "TE",
 "name": "T.J. Hockenson",
 "team": "MIN",
-"pts": 0,
+"pts": 7,
 "comm": null,
-"bd": [],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"bd": [
+[
+"4 catches",
+7
+]
+],
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -14355,7 +14506,7 @@
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
-"pts": 19,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -14363,8 +14514,8 @@
 0
 ],
 [
-"4 sacks",
-8
+"7 sacks",
+14
 ],
 [
 "1 INT",
@@ -14379,7 +14530,7 @@
 0
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 }
 ]
@@ -14387,7 +14538,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 146,
+"total": 171,
 "comm": null,
 "prev": 3912,
 "alive": false,
@@ -14396,12 +14547,16 @@
 "pos": "QB",
 "name": "Kirk Cousins",
 "team": "MIN",
-"pts": 15,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"21 completions",
-6
+"31 completions",
+16
+],
+[
+"242 pass yds",
+9
 ],
 [
 "28-yd TD pass",
@@ -14416,7 +14571,7 @@
 -5
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -14541,19 +14696,23 @@
 "pos": "WR",
 "name": "Justin Jefferson",
 "team": "MIN",
-"pts": 13,
+"pts": 19,
 "comm": null,
 "bd": [
 [
-"7 catches",
-7
+"8 catches",
+8
+],
+[
+"54 rec yds",
+5
 ],
 [
 "7-yd TD catch",
 6
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -14985,7 +15144,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 268,
+"total": 278,
 "comm": null,
 "prev": 3570,
 "alive": false,
@@ -15076,15 +15235,15 @@
 "pos": "RB",
 "name": "Jahmyr Gibbs",
 "team": "DET",
-"pts": 40,
+"pts": 44,
 "comm": null,
 "bd": [
 [
-"19 rushes",
-9
+"23 rushes",
+13
 ],
 [
-"122 rush yds",
+"126 rush yds",
 12
 ],
 [
@@ -15096,7 +15255,7 @@
 12
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -15240,7 +15399,7 @@
 2
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 },
 {
@@ -15273,7 +15432,7 @@
 "pos": "DEF",
 "name": "Lions D",
 "team": "DET",
-"pts": 19,
+"pts": 25,
 "comm": null,
 "bd": [
 [
@@ -15281,8 +15440,8 @@
 0
 ],
 [
-"4 sacks",
-8
+"7 sacks",
+14
 ],
 [
 "1 INT",
@@ -15297,7 +15456,7 @@
 0
 ]
 ],
-"game": "DET 24 @ MIN 17 \u00b7 Q4 14:08",
+"game": "DET 27 @ MIN 17 \u00b7 Q4 2:19",
 "on": true
 }
 ]
@@ -15375,8 +15534,8 @@
 "live": false
 },
 {
-"t": "DET 24 @ MIN 17",
-"s": "Q4 14:08",
+"t": "DET 27 @ MIN 17",
+"s": "Q4 2:19",
 "live": true
 },
 {
