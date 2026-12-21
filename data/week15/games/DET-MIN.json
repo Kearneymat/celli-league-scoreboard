@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q2 0:36",
+"clock": "Q3 14:44",
 "score": {
-"MIN": 7,
+"MIN": 10,
 "DET": 10
 },
 "players": {
 "Kirk Cousins": {
-"pass_cmp": 14,
-"pass_yds": 99,
+"pass_cmp": 16,
+"pass_yds": 117,
 "pass_td_lengths": [
 28
 ]
@@ -21,18 +21,19 @@
 ]
 },
 "Justin Jefferson": {
-"rec": 5,
-"rec_yds": 29
+"rec": 6,
+"rec_yds": 34
 },
 "T.J. Hockenson": {
-"rec": 1
+"rec": 2,
+"rec_yds": 12
 },
 "Jared Goff": {
 "pass_cmp": 14,
 "pass_yds": 114
 },
 "Jahmyr Gibbs": {
-"rush_att": 11,
+"rush_att": 12,
 "rush_yds": 37,
 "rec": 2,
 "rec_yds": 14,
@@ -51,7 +52,9 @@
 "xp_missed": 0
 },
 "Will Reichard": {
-"fg_made_dist": [],
+"fg_made_dist": [
+49
+],
 "fg_missed_dist": [],
 "xp_made": 1,
 "xp_missed": 0
@@ -59,7 +62,7 @@
 },
 "defenses": {
 "DET": {
-"sacks": 1,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
