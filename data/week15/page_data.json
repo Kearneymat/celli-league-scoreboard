@@ -4,7 +4,7 @@
 {
 "owner": "D Maze",
 "champ": false,
-"total": 264,
+"total": 297,
 "comm": null,
 "prev": 4463,
 "alive": true,
@@ -43,16 +43,16 @@
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 20,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"23 completions",
-8
+"30 completions",
+15
 ],
 [
-"239 pass yds",
-8
+"326 pass yds",
+17
 ],
 [
 "24-yd TD pass",
@@ -63,11 +63,15 @@
 6
 ],
 [
+"14-yd TD pass",
+7
+],
+[
 "2 INT",
 -10
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -110,24 +114,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -261,8 +264,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -317,7 +319,7 @@
 {
 "owner": "Ben",
 "champ": false,
-"total": 244,
+"total": 258,
 "comm": null,
 "prev": 4277,
 "alive": true,
@@ -392,24 +394,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -494,27 +495,25 @@
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -619,7 +618,7 @@
 {
 "owner": "Ian",
 "champ": false,
-"total": 226,
+"total": 236,
 "comm": null,
 "prev": 4505,
 "alive": true,
@@ -686,24 +685,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -886,7 +884,7 @@
 {
 "owner": "Dogga",
 "champ": false,
-"total": 311,
+"total": 321,
 "comm": null,
 "prev": 4062,
 "alive": true,
@@ -991,24 +989,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -1146,7 +1143,7 @@
 3
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -1169,8 +1166,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -1427,8 +1423,7 @@
 6
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -1515,7 +1510,7 @@
 {
 "owner": "Danny Woodcock",
 "champ": false,
-"total": 311,
+"total": 321,
 "comm": null,
 "prev": 4325,
 "alive": true,
@@ -1610,24 +1605,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -1775,8 +1769,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -1831,7 +1824,7 @@
 {
 "owner": "Gavin",
 "champ": false,
-"total": 199,
+"total": 209,
 "comm": null,
 "prev": 3841,
 "alive": true,
@@ -1936,24 +1929,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -2059,8 +2051,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2115,7 +2106,7 @@
 {
 "owner": "Snipes",
 "champ": false,
-"total": 165,
+"total": 192,
 "comm": null,
 "prev": 4079,
 "alive": true,
@@ -2186,24 +2177,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -2290,39 +2280,38 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -2346,9 +2335,13 @@
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
-"pts": -7,
+"pts": 2,
 "comm": null,
 "bd": [
+[
+"48-yd FG",
+9
+],
 [
 "2 XP",
 2
@@ -2358,8 +2351,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -2418,7 +2410,7 @@
 {
 "owner": "Paul Dej",
 "champ": false,
-"total": 215,
+"total": 223,
 "comm": null,
 "prev": 3821,
 "alive": true,
@@ -2596,39 +2588,38 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -2650,8 +2641,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -2724,7 +2714,7 @@
 {
 "owner": "Hummer",
 "champ": false,
-"total": 253,
+"total": 257,
 "comm": null,
 "prev": 4178,
 "alive": true,
@@ -2928,20 +2918,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -2963,8 +2952,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -3037,7 +3025,7 @@
 {
 "owner": "Duncanson",
 "champ": false,
-"total": 217,
+"total": 229,
 "comm": null,
 "prev": 3627,
 "alive": true,
@@ -3128,24 +3116,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3262,8 +3249,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -3285,8 +3271,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3314,7 +3299,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -3322,15 +3307,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 }
 ]
@@ -3338,7 +3323,7 @@
 {
 "owner": "Nutting",
 "champ": false,
-"total": 198,
+"total": 231,
 "comm": null,
 "prev": 4167,
 "alive": true,
@@ -3347,16 +3332,16 @@
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 20,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"23 completions",
-8
+"30 completions",
+15
 ],
 [
-"239 pass yds",
-8
+"326 pass yds",
+17
 ],
 [
 "24-yd TD pass",
@@ -3367,11 +3352,15 @@
 6
 ],
 [
+"14-yd TD pass",
+7
+],
+[
 "2 INT",
 -10
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -3410,24 +3399,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -3571,8 +3559,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3615,7 +3602,7 @@
 {
 "owner": "Tar Heels",
 "champ": false,
-"total": 254,
+"total": 264,
 "comm": null,
 "prev": 4094,
 "alive": true,
@@ -3709,31 +3696,29 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -3855,8 +3840,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -3911,7 +3895,7 @@
 {
 "owner": "Keoni",
 "champ": false,
-"total": 269,
+"total": 279,
 "comm": null,
 "prev": 3974,
 "alive": true,
@@ -4004,24 +3988,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4137,8 +4120,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -4215,7 +4197,7 @@
 {
 "owner": "J Cell",
 "champ": false,
-"total": 251,
+"total": 261,
 "comm": null,
 "prev": 4371,
 "alive": true,
@@ -4318,24 +4300,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -4344,8 +4325,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4476,8 +4456,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -4516,7 +4495,7 @@
 {
 "owner": "Big Daddy",
 "champ": false,
-"total": 221,
+"total": 231,
 "comm": null,
 "prev": 3989,
 "alive": true,
@@ -4629,24 +4608,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -4773,8 +4751,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -4813,7 +4790,7 @@
 {
 "owner": "Adam",
 "champ": false,
-"total": 297,
+"total": 301,
 "comm": null,
 "prev": 3949,
 "alive": true,
@@ -5011,20 +4988,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -5353,8 +5329,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -5407,7 +5382,7 @@
 {
 "owner": "Tre/Connor",
 "champ": false,
-"total": 301,
+"total": 316,
 "comm": null,
 "prev": 4179,
 "alive": true,
@@ -5490,24 +5465,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -5593,19 +5567,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -5646,14 +5620,13 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 15,
+"pts": 16,
 "comm": null,
 "bd": [
 [
@@ -5661,11 +5634,11 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -5981,8 +5954,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6037,7 +6009,7 @@
 {
 "owner": "Boogie Man",
 "champ": false,
-"total": 167,
+"total": 181,
 "comm": null,
 "prev": 4033,
 "alive": false,
@@ -6130,24 +6102,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6202,20 +6173,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -6246,8 +6216,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -6324,7 +6293,7 @@
 {
 "owner": "Cobb",
 "champ": false,
-"total": 181,
+"total": 185,
 "comm": null,
 "prev": 4234,
 "alive": false,
@@ -6357,8 +6326,7 @@
 -6
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "QB",
@@ -6512,20 +6480,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -6561,8 +6528,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6605,7 +6571,7 @@
 {
 "owner": "Bella",
 "champ": false,
-"total": 272,
+"total": 290,
 "comm": null,
 "prev": 4115,
 "alive": false,
@@ -6673,8 +6639,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -6702,24 +6667,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6746,8 +6710,7 @@
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -6784,38 +6747,37 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -6856,8 +6818,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -6912,7 +6873,7 @@
 {
 "owner": "Rich CH",
 "champ": true,
-"total": 170,
+"total": 184,
 "comm": null,
 "prev": 4003,
 "alive": false,
@@ -6985,24 +6946,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -7081,20 +7041,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -7177,7 +7136,7 @@
 {
 "owner": "Kearney",
 "champ": false,
-"total": 282,
+"total": 296,
 "comm": null,
 "prev": 3709,
 "alive": false,
@@ -7272,24 +7231,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -7384,19 +7342,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -7441,8 +7399,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -7783,8 +7740,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -7843,7 +7799,7 @@
 {
 "owner": "Bronson",
 "champ": false,
-"total": 310,
+"total": 324,
 "comm": null,
 "prev": 4015,
 "alive": false,
@@ -7948,24 +7904,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -8020,19 +7975,19 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -8077,7 +8032,7 @@
 3
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -8695,8 +8650,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -8722,7 +8676,7 @@
 3
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -8778,7 +8732,7 @@
 {
 "owner": "Svendson",
 "champ": false,
-"total": 253,
+"total": 263,
 "comm": null,
 "prev": 4295,
 "alive": false,
@@ -8861,24 +8815,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9034,8 +8987,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9090,7 +9042,7 @@
 {
 "owner": "Tansey",
 "champ": false,
-"total": 181,
+"total": 191,
 "comm": null,
 "prev": 3752,
 "alive": false,
@@ -9159,24 +9111,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9230,8 +9181,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9286,8 +9236,7 @@
 2
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9351,7 +9300,7 @@
 {
 "owner": "Macbeth",
 "champ": false,
-"total": 237,
+"total": 247,
 "comm": null,
 "prev": 3818,
 "alive": false,
@@ -9442,24 +9391,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9593,8 +9541,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -9616,8 +9563,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9656,7 +9602,7 @@
 {
 "owner": "Cann Man",
 "champ": false,
-"total": 162,
+"total": 180,
 "comm": null,
 "prev": 3658,
 "alive": false,
@@ -9721,24 +9667,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -9752,7 +9697,7 @@
 6
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -9776,8 +9721,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -9868,14 +9812,13 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 15,
+"pts": 16,
 "comm": null,
 "bd": [
 [
@@ -9883,18 +9826,18 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
 "pos": "DEF",
 "name": "Jets D",
 "team": "NYJ",
-"pts": 13,
+"pts": 20,
 "comm": null,
 "bd": [
 [
@@ -9906,20 +9849,19 @@
 4
 ],
 [
-"1 INT",
-2
+"2 INT",
+4
 ],
 [
 "1 fum rec",
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -9952,7 +9894,7 @@
 {
 "owner": "Romano",
 "champ": false,
-"total": 218,
+"total": 230,
 "comm": null,
 "prev": 3935,
 "alive": false,
@@ -10053,24 +9995,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10101,8 +10042,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10195,7 +10135,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -10203,15 +10143,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -10245,7 +10185,7 @@
 {
 "owner": "Lynn",
 "champ": false,
-"total": 210,
+"total": 233,
 "comm": null,
 "prev": 3988,
 "alive": false,
@@ -10346,24 +10286,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -10438,28 +10377,32 @@
 "pos": "TE",
 "name": "Brock Bowers",
 "team": "LV",
-"pts": 30,
+"pts": 34,
 "comm": null,
 "bd": [
 [
-"7 catches",
-13
+"8 catches",
+15
 ],
 [
-"98 rec yds",
-17
+"103 rec yds",
+19
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
-"pts": -7,
+"pts": 2,
 "comm": null,
 "bd": [
+[
+"48-yd FG",
+9
+],
 [
 "2 XP",
 2
@@ -10469,8 +10412,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -10837,7 +10779,7 @@
 {
 "owner": "Finger",
 "champ": false,
-"total": 173,
+"total": 175,
 "comm": null,
 "prev": 4064,
 "alive": false,
@@ -10897,8 +10839,7 @@
 "pts": 0,
 "comm": null,
 "bd": [],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11045,8 +10986,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11100,7 +11040,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -11108,15 +11048,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 }
 ]
@@ -11353,8 +11293,7 @@
 3
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "K",
@@ -11604,8 +11543,7 @@
 9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -11745,7 +11683,7 @@
 {
 "owner": "Kawazoe",
 "champ": false,
-"total": 270,
+"total": 286,
 "comm": null,
 "prev": 3645,
 "alive": false,
@@ -11836,24 +11774,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -11930,20 +11867,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12028,7 +11964,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -12036,15 +11972,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 }
 ]
@@ -12052,7 +11988,7 @@
 {
 "owner": "Shane H",
 "champ": false,
-"total": 255,
+"total": 269,
 "comm": null,
 "prev": 3825,
 "alive": false,
@@ -12137,24 +12073,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -12259,20 +12194,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12389,7 +12323,7 @@
 {
 "owner": "Moser",
 "champ": false,
-"total": 107,
+"total": 113,
 "comm": null,
 "prev": 3788,
 "alive": false,
@@ -12530,20 +12464,19 @@
 "pos": "TE",
 "name": "Trey McBride",
 "team": "ARI",
-"pts": 20,
+"pts": 24,
 "comm": null,
 "bd": [
 [
-"5 catches",
-9
+"6 catches",
+11
 ],
 [
-"64 rec yds",
-11
+"71 rec yds",
+13
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "TE",
@@ -12582,7 +12515,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -12590,15 +12523,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -12939,7 +12872,7 @@
 {
 "owner": "Pork Chop",
 "champ": false,
-"total": 306,
+"total": 317,
 "comm": null,
 "prev": 4044,
 "alive": false,
@@ -13068,24 +13001,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -13198,7 +13130,7 @@
 "pos": "K",
 "name": "Wil Lutz",
 "team": "DEN",
-"pts": 15,
+"pts": 16,
 "comm": null,
 "bd": [
 [
@@ -13206,11 +13138,11 @@
 12
 ],
 [
-"3 XP",
-3
+"4 XP",
+4
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -13272,7 +13204,7 @@
 {
 "owner": "Chi Chi",
 "champ": false,
-"total": 267,
+"total": 277,
 "comm": null,
 "prev": 3515,
 "alive": false,
@@ -13371,24 +13303,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "RB",
@@ -13579,7 +13510,7 @@
 {
 "owner": "Max Cat",
 "champ": false,
-"total": 209,
+"total": 214,
 "comm": null,
 "prev": 3698,
 "alive": false,
@@ -13829,11 +13760,11 @@
 "pos": "DEF",
 "name": "Rams D",
 "team": "LAR",
-"pts": 8,
+"pts": 13,
 "comm": null,
 "bd": [
 [
-"20 pts allowed",
+"23 pts allowed",
 0
 ],
 [
@@ -13845,19 +13776,18 @@
 2
 ],
 [
-"Leading",
-0
+"Win",
+5
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 }
 ]
 },
 {
 "owner": "Lee",
 "champ": false,
-"total": 143,
+"total": 145,
 "comm": null,
 "prev": 2710,
 "alive": false,
@@ -13969,7 +13899,7 @@
 6
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -14071,7 +14001,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -14079,15 +14009,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -14105,7 +14035,7 @@
 {
 "owner": "Pizzi",
 "champ": false,
-"total": 100,
+"total": 111,
 "comm": null,
 "prev": 3912,
 "alive": false,
@@ -14176,7 +14106,7 @@
 6
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -14223,8 +14153,7 @@
 6
 ]
 ],
-"game": "NYJ 35 @ ARI 14 \u00b7 Q4 2:57",
-"on": true
+"game": "NYJ 35 @ ARI 14 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -14308,9 +14237,13 @@
 "pos": "K",
 "name": "Brandon Aubrey",
 "team": "DAL",
-"pts": -7,
+"pts": 2,
 "comm": null,
 "bd": [
+[
+"48-yd FG",
+9
+],
 [
 "2 XP",
 2
@@ -14320,8 +14253,7 @@
 -9
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "DEF",
@@ -14353,7 +14285,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -14361,15 +14293,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 }
 ]
@@ -14673,7 +14605,7 @@
 {
 "owner": "Matt CH",
 "champ": false,
-"total": 151,
+"total": 191,
 "comm": null,
 "prev": 3570,
 "alive": false,
@@ -14712,16 +14644,16 @@
 "pos": "QB",
 "name": "Bo Nix",
 "team": "DEN",
-"pts": 20,
+"pts": 43,
 "comm": null,
 "bd": [
 [
-"23 completions",
-8
+"30 completions",
+15
 ],
 [
-"239 pass yds",
-8
+"326 pass yds",
+17
 ],
 [
 "24-yd TD pass",
@@ -14732,11 +14664,15 @@
 6
 ],
 [
+"14-yd TD pass",
+7
+],
+[
 "2 INT",
 -10
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -14771,24 +14707,23 @@
 "pos": "RB",
 "name": "Blake Corum",
 "team": "LAR",
-"pts": 28,
+"pts": 38,
 "comm": null,
 "bd": [
 [
-"20 rushes",
-10
+"27 rushes",
+17
 ],
 [
-"123 rush yds",
-12
+"150 rush yds",
+15
 ],
 [
 "1-yd TD run",
 6
 ]
 ],
-"game": "DAL 20 @ LAR 30 \u00b7 Q4 4:32",
-"on": true
+"game": "DAL 23 @ LAR 30 \u00b7 Final"
 },
 {
 "pos": "WR",
@@ -14874,10 +14809,15 @@
 "pos": "TE",
 "name": "Evan Engram",
 "team": "DEN",
-"pts": 0,
+"pts": 5,
 "comm": null,
-"bd": [],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"bd": [
+[
+"30 rec yds",
+5
+]
+],
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -14903,7 +14843,7 @@
 "pos": "DEF",
 "name": "Broncos D",
 "team": "DEN",
-"pts": 3,
+"pts": 5,
 "comm": null,
 "bd": [
 [
@@ -14911,15 +14851,15 @@
 -5
 ],
 [
-"4 sacks",
-8
+"5 sacks",
+10
 ],
 [
-"Trailing",
+"Leading",
 0
 ]
 ],
-"game": "DEN 24 @ LV 30 \u00b7 Q4 8:13",
+"game": "DEN 31 @ LV 30 \u00b7 Q4 0:40",
 "on": true
 },
 {
@@ -14993,18 +14933,18 @@
 },
 {
 "t": "NYJ 35 @ ARI 14",
-"s": "Q4 2:57",
+"s": "Final",
+"live": false
+},
+{
+"t": "DEN 31 @ LV 30",
+"s": "Q4 0:40",
 "live": true
 },
 {
-"t": "DEN 24 @ LV 30",
-"s": "Q4 8:13",
-"live": true
-},
-{
-"t": "DAL 20 @ LAR 30",
-"s": "Q4 4:32",
-"live": true
+"t": "DAL 23 @ LAR 30",
+"s": "Final",
+"live": false
 },
 {
 "t": "DET @ MIN",
