@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 14:44",
+"clock": "Q3 6:17",
 "score": {
 "MIN": 10,
-"DET": 10
+"DET": 17
 },
 "players": {
 "Kirk Cousins": {
-"pass_cmp": 16,
-"pass_yds": 117,
+"pass_cmp": 17,
+"pass_yds": 121,
 "pass_td_lengths": [
 28
 ]
@@ -29,16 +29,17 @@
 "rec_yds": 12
 },
 "Jared Goff": {
-"pass_cmp": 14,
-"pass_yds": 114
+"pass_cmp": 16,
+"pass_yds": 120
 },
 "Jahmyr Gibbs": {
-"rush_att": 12,
-"rush_yds": 37,
+"rush_att": 19,
+"rush_yds": 122,
 "rec": 2,
 "rec_yds": 14,
 "rush_td_lengths": [
-14
+14,
+57
 ]
 }
 },
@@ -48,7 +49,7 @@
 36
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 },
 "Will Reichard": {
@@ -62,7 +63,7 @@
 },
 "defenses": {
 "DET": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
