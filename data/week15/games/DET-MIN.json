@@ -1,42 +1,49 @@
 {
 "status": "live",
-"clock": "Q3 6:17",
+"clock": "Q4 14:08",
 "score": {
-"MIN": 10,
-"DET": 17
+"MIN": 17,
+"DET": 24
 },
 "players": {
 "Kirk Cousins": {
-"pass_cmp": 17,
-"pass_yds": 121,
+"pass_cmp": 21,
+"pass_yds": 176,
+"int": 1,
 "pass_td_lengths": [
-28
+28,
+7
 ]
 },
 "Jordan Addison": {
-"rec": 4,
-"rec_yds": 43,
+"rush_att": 1,
+"rush_yds": 15,
+"rec": 5,
+"rec_yds": 66,
 "rec_td_lengths": [
 28
 ]
 },
 "Justin Jefferson": {
-"rec": 6,
-"rec_yds": 34
+"rec": 7,
+"rec_yds": 41,
+"rec_td_lengths": [
+7
+]
 },
 "T.J. Hockenson": {
 "rec": 2,
 "rec_yds": 12
 },
 "Jared Goff": {
-"pass_cmp": 16,
-"pass_yds": 120
+"pass_cmp": 17,
+"pass_yds": 125
 },
 "Jahmyr Gibbs": {
 "rush_att": 19,
 "rush_yds": 122,
-"rec": 2,
-"rec_yds": 14,
+"rec": 3,
+"rec_yds": 19,
 "rush_td_lengths": [
 14,
 57
@@ -49,7 +56,7 @@
 36
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 0
 },
 "Will Reichard": {
@@ -57,20 +64,22 @@
 49
 ],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 }
 },
 "defenses": {
 "DET": {
-"sacks": 3,
-"int": 0,
+"sacks": 4,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
-"def_st_td_lengths": []
+"def_st_td_lengths": [
+32
+]
 },
 "MIN": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
