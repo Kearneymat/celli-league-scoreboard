@@ -1,22 +1,22 @@
 {
 "status": "live",
-"clock": "Q4 15:00",
+"clock": "Q4 4:32",
 "score": {
-"LAR": 23,
-"DAL": 13
+"LAR": 30,
+"DAL": 20
 },
 "players": {
 "George Pickens": {
-"rec": 3,
-"rec_yds": 41
+"rec": 5,
+"rec_yds": 90
 },
 "CeeDee Lamb": {
 "rec": 1,
 "rec_yds": 12
 },
 "Blake Corum": {
-"rush_att": 15,
-"rush_yds": 96,
+"rush_att": 20,
+"rush_yds": 123,
 "rec": 2,
 "rec_yds": 5,
 "rush_td_lengths": [
@@ -24,15 +24,20 @@
 ]
 },
 "Konata Mumpfield": {
-"rec": 5,
-"rec_yds": 42
+"rush_att": 1,
+"rush_yds": 4,
+"rec": 6,
+"rec_yds": 45,
+"rec_td_lengths": [
+3
+]
 }
 },
 "kickers": {
 "Brandon Aubrey": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 1
 },
 "Brandon McManus": {
@@ -40,7 +45,7 @@
 29
 ],
 "fg_missed_dist": [],
-"xp_made": 2,
+"xp_made": 3,
 "xp_missed": 1
 }
 },

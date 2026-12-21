@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 0:46",
+"clock": "Q4 8:13",
 "score": {
-"LV": 27,
+"LV": 30,
 "DEN": 24
 },
 "players": {
 "Bo Nix": {
-"pass_cmp": 22,
-"pass_yds": 232,
+"pass_cmp": 23,
+"pass_yds": 239,
 "int": 2,
 "rush_att": 3,
 "rush_yds": 1,
@@ -18,10 +18,10 @@
 ]
 },
 "Jonah Coleman": {
-"rush_att": 7,
-"rush_yds": 43,
-"rec": 2,
-"rec_yds": 19,
+"rush_att": 8,
+"rush_yds": 45,
+"rec": 3,
+"rec_yds": 26,
 "rush_td_lengths": [
 2
 ]
@@ -38,8 +38,8 @@
 "rec_yds": 10
 },
 "Brock Bowers": {
-"rec": 5,
-"rec_yds": 80
+"rec": 7,
+"rec_yds": 98
 }
 },
 "kickers": {
@@ -54,7 +54,8 @@
 "Matt Gay": {
 "fg_made_dist": [
 23,
-30
+30,
+53
 ],
 "fg_missed_dist": [],
 "xp_made": 3,
@@ -63,7 +64,7 @@
 },
 "defenses": {
 "DEN": {
-"sacks": 3,
+"sacks": 4,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
