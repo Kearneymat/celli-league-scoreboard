@@ -1,6 +1,6 @@
 {
-"status": "live",
-"clock": "Q4 0:40",
+"status": "final",
+"clock": "Final",
 "score": {
 "LV": 30,
 "DEN": 31
@@ -10,8 +10,7 @@
 "pass_cmp": 30,
 "pass_yds": 326,
 "int": 2,
-"rush_att": 3,
-"rush_yds": 1,
+"rush_att": 4,
 "pass_td_lengths": [
 24,
 1,
@@ -39,8 +38,8 @@
 ]
 },
 "Brock Bowers": {
-"rec": 8,
-"rec_yds": 103
+"rec": 9,
+"rec_yds": 110
 }
 },
 "kickers": {
@@ -66,7 +65,7 @@
 "defenses": {
 "DEN": {
 "sacks": 5,
-"int": 0,
+"int": 1,
 "fum_rec": 0,
 "safeties": 0,
 "def_st_td_lengths": []
