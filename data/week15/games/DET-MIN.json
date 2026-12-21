@@ -1,0 +1,47 @@
+{
+"status": "live",
+"clock": "Q1 8:27",
+"score": {
+"MIN": 0,
+"DET": 3
+},
+"players": {
+"Jared Goff": {
+"pass_cmp": 5,
+"pass_yds": 35
+},
+"Jahmyr Gibbs": {
+"rush_att": 5,
+"rush_yds": 10,
+"rec": 2,
+"rec_yds": 14
+}
+},
+"kickers": {
+"Jake Bates": {
+"fg_made_dist": [
+36
+],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"DET": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"MIN": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}
