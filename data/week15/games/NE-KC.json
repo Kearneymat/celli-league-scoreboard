@@ -1,9 +1,9 @@
 {
 "status": "live",
-"clock": "Q2 2:00",
+"clock": "Halftime",
 "score": {
 "KC": 14,
-"NE": 10
+"NE": 13
 },
 "players": {
 "Kenneth Walker": {
@@ -23,10 +23,10 @@
 "rec_yds": 38
 },
 "Rhamondre Stevenson": {
-"rush_att": 10,
-"rush_yds": 43,
-"rec": 2,
-"rec_yds": 18
+"rush_att": 13,
+"rush_yds": 52,
+"rec": 3,
+"rec_yds": 24
 }
 },
 "kickers": {
@@ -38,7 +38,8 @@
 },
 "Andres Borregales": {
 "fg_made_dist": [
-45
+45,
+35
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
