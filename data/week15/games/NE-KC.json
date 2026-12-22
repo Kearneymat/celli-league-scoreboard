@@ -1,37 +1,42 @@
 {
 "status": "live",
-"clock": "Q1 3:53",
+"clock": "Q2 8:51",
 "score": {
-"KC": 7,
-"NE": 7
+"KC": 14,
+"NE": 10
 },
 "players": {
 "Kenneth Walker": {
-"rush_att": 7,
-"rush_yds": 18,
+"rush_att": 13,
+"rush_yds": 62,
 "rush_td_lengths": [
-2
+2,
+10
 ]
 },
 "Josh Downs": {},
 "Travis Kelce": {
-"rec": 2,
-"rec_yds": 19
+"rec": 3,
+"rec_yds": 38
 },
 "Rhamondre Stevenson": {
-"rush_att": 5,
-"rush_yds": 11
+"rush_att": 9,
+"rush_yds": 28,
+"rec": 1,
+"rec_yds": 1
 }
 },
 "kickers": {
 "Justin Tucker": {
 "fg_made_dist": [],
 "fg_missed_dist": [],
-"xp_made": 1,
+"xp_made": 2,
 "xp_missed": 0
 },
 "Andres Borregales": {
-"fg_made_dist": [],
+"fg_made_dist": [
+45
+],
 "fg_missed_dist": [],
 "xp_made": 1,
 "xp_missed": 0
@@ -39,7 +44,7 @@
 },
 "defenses": {
 "NE": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
