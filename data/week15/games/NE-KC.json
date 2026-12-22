@@ -1,14 +1,14 @@
 {
 "status": "live",
-"clock": "Q3 8:37",
+"clock": "Q3 1:32",
 "score": {
-"KC": 14,
+"KC": 20,
 "NE": 13
 },
 "players": {
 "Kenneth Walker": {
-"rush_att": 20,
-"rush_yds": 106,
+"rush_att": 22,
+"rush_yds": 108,
 "rush_td_lengths": [
 2,
 10
@@ -19,19 +19,22 @@
 "rec_yds": 6
 },
 "Travis Kelce": {
-"rec": 3,
-"rec_yds": 38
+"rec": 4,
+"rec_yds": 44
 },
 "Rhamondre Stevenson": {
-"rush_att": 14,
-"rush_yds": 56,
+"rush_att": 17,
+"rush_yds": 65,
 "rec": 3,
 "rec_yds": 24
 }
 },
 "kickers": {
 "Justin Tucker": {
-"fg_made_dist": [],
+"fg_made_dist": [
+27,
+48
+],
 "fg_missed_dist": [],
 "xp_made": 2,
 "xp_missed": 0
@@ -55,7 +58,7 @@
 "def_st_td_lengths": []
 },
 "KC": {
-"sacks": 2,
+"sacks": 3,
 "int": 0,
 "fum_rec": 1,
 "safeties": 0,
