@@ -1,14 +1,16 @@
 {
 "status": "live",
-"clock": "Q4 5:37",
+"clock": "Q4 1:42",
 "score": {
 "KC": 20,
-"NE": 13
+"NE": 16
 },
 "players": {
 "Kenneth Walker": {
 "rush_att": 24,
 "rush_yds": 113,
+"rec": 1,
+"rec_yds": 5,
 "rush_td_lengths": [
 2,
 10
@@ -23,8 +25,8 @@
 "rec_yds": 62
 },
 "Rhamondre Stevenson": {
-"rush_att": 22,
-"rush_yds": 76,
+"rush_att": 23,
+"rush_yds": 81,
 "rec": 3,
 "rec_yds": 24
 }
@@ -42,7 +44,8 @@
 "Andres Borregales": {
 "fg_made_dist": [
 45,
-35
+35,
+56
 ],
 "fg_missed_dist": [],
 "xp_made": 1,
@@ -58,7 +61,7 @@
 "def_st_td_lengths": []
 },
 "KC": {
-"sacks": 3,
+"sacks": 4,
 "int": 0,
 "fum_rec": 1,
 "safeties": 0,
