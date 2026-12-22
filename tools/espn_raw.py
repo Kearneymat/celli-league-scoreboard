@@ -17,9 +17,13 @@ def match(espn_name, cands):
     l = [c for c in cands if last(c) == last(espn_name)]
     if len(l) == 1:
         # avoid matching a different first initial when ESPN gives a full name
-        ef = e.split()[0][0] if e.split() else ''
-        cf = nz(ALIAS.get(l[0].lower(), l[0])).split()[0][0]
-        if ef == cf or len(e.split()[0]) <= 2: return l[0]
+        ef = e.split()[0] if e.split() else ''
+        cf = nz(ALIAS.get(l[0].lower(), l[0])).split()[0]
+        # ESPN abbreviation (e.g. 'b') -> initial match; full first name -> must be a prefix match
+        # (prevents Brian Robinson Jr. being scored as Bijan Robinson)
+        if len(ef) <= 2:
+            if ef[:1] == cf[:1]: return l[0]
+        elif ef.startswith(cf) or cf.startswith(ef): return l[0]
     return None
 for key, g in json.load(open(f)).items():
     if g.get('status') == 'pre': continue
