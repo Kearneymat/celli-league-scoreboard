@@ -158,3 +158,10 @@ PL.update({'arich': ('Anthony Richardson', 'IND'), 'arichardson': ('Anthony Rich
   'ctae': ('Carnell Tate', 'TEN'), 'tuckertb': ('Sean Tucker', 'TB'), 'aubry': ('Brandon Aubrey', 'DAL')})
 DF.update({'packer': 'GB', 'bucaneers': 'TB'})
 PL.update({'RB:tucker': ('Sean Tucker', 'TB')})
+
+# Week 16
+PL.update({'K:sauls': ('Ben Sauls', 'NYG'), 'sauls': ('Ben Sauls', 'NYG'),
+ 'helm': ('Gunnar Helm', 'TEN'), 'heim': ('Gunnar Helm', 'TEN'), 'ghelm': ('Gunnar Helm', 'TEN'),
+ 'WR:bryant': ('Pat Bryant', 'DEN'), 'pbryant': ('Pat Bryant', 'DEN'), 'patbryant': ('Pat Bryant', 'DEN'),
+ 'wallaceaz': ('Harrison Wallace III', 'ARI'), 'hwallace': ('Harrison Wallace III', 'ARI'),
+ 'gronk': ('Rob Gronkowski', ''), 'rattler': ('Spencer Rattler', 'NO'), 'gainwell': ('Kenneth Gainwell', 'PIT')})
