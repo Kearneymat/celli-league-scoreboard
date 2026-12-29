@@ -1,21 +1,22 @@
 {
 "status": "live",
-"clock": "Q4 14:01",
+"clock": "Q4 3:10",
 "score": {
-"DET": 14,
-"NYG": 7
+"DET": 17,
+"NYG": 10
 },
 "players": {
 "Jared Goff": {
-"pass_cmp": 18,
-"pass_yds": 203,
+"pass_cmp": 24,
+"pass_yds": 276,
+"fl": 1,
 "pass_td_lengths": [
 4
 ]
 },
 "Jahmyr Gibbs": {
-"rush_att": 20,
-"rush_yds": 77,
+"rush_att": 24,
+"rush_yds": 93,
 "rec": 4,
 "rec_yds": 10,
 "fl": 1,
@@ -27,8 +28,10 @@
 ]
 },
 "Jameson Williams": {
-"rec": 4,
-"rec_yds": 69
+"rush_att": 1,
+"rush_yds": 6,
+"rec": 6,
+"rec_yds": 94
 },
 "Malik Nabers": {
 "rush_att": 1,
@@ -50,7 +53,9 @@
 },
 "kickers": {
 "Jake Bates": {
-"fg_made_dist": [],
+"fg_made_dist": [
+37
+],
 "fg_missed_dist": [
 45
 ],
@@ -58,7 +63,9 @@
 "xp_missed": 0
 },
 "Ben Sauls": {
-"fg_made_dist": [],
+"fg_made_dist": [
+44
+],
 "fg_missed_dist": [
 45
 ],
@@ -68,9 +75,9 @@
 },
 "defenses": {
 "NYG": {
-"sacks": 1,
+"sacks": 3,
 "int": 0,
-"fum_rec": 1,
+"fum_rec": 2,
 "safeties": 0,
 "def_st_td_lengths": []
 },
