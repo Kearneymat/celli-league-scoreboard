@@ -1,18 +1,18 @@
 {
 "status": "live",
-"clock": "Q1 6:15",
+"clock": "Q2 14:04",
 "score": {
 "DET": 0,
 "NYG": 0
 },
 "players": {
 "Jared Goff": {
-"pass_cmp": 5,
-"pass_yds": 27
+"pass_cmp": 6,
+"pass_yds": 37
 },
 "Jahmyr Gibbs": {
-"rush_att": 5,
-"rush_yds": 23,
+"rush_att": 6,
+"rush_yds": 24,
 "rec": 1
 },
 "Jameson Williams": {
@@ -21,7 +21,7 @@
 },
 "Malik Nabers": {
 "rec": 1,
-"rec_yds": 9
+"rec_yds": 10
 },
 "Isaiah Likely": {},
 "Malachi Fields": {}
@@ -37,7 +37,9 @@
 },
 "Ben Sauls": {
 "fg_made_dist": [],
-"fg_missed_dist": [],
+"fg_missed_dist": [
+45
+],
 "xp_made": 0,
 "xp_missed": 0
 }
