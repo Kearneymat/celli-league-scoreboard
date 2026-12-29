@@ -1,23 +1,23 @@
 {
 "status": "live",
-"clock": "Q3 14:11",
+"clock": "Q3 4:36",
 "score": {
 "DET": 14,
 "NYG": 0
 },
 "players": {
 "Jared Goff": {
-"pass_cmp": 13,
-"pass_yds": 159,
+"pass_cmp": 17,
+"pass_yds": 184,
 "pass_td_lengths": [
 4
 ]
 },
 "Jahmyr Gibbs": {
-"rush_att": 12,
-"rush_yds": 54,
-"rec": 3,
-"rec_yds": 2,
+"rush_att": 17,
+"rush_yds": 62,
+"rec": 4,
+"rec_yds": 10,
 "rec_td_lengths": [
 4
 ],
@@ -32,8 +32,8 @@
 "Malik Nabers": {
 "rush_att": 1,
 "rush_yds": 2,
-"rec": 2,
-"rec_yds": 33
+"rec": 3,
+"rec_yds": 34
 },
 "Isaiah Likely": {
 "rec": 3,
@@ -64,7 +64,7 @@
 },
 "defenses": {
 "NYG": {
-"sacks": 0,
+"sacks": 1,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
