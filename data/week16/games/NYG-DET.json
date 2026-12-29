@@ -1,0 +1,62 @@
+{
+"status": "live",
+"clock": "Q1 6:15",
+"score": {
+"DET": 0,
+"NYG": 0
+},
+"players": {
+"Jared Goff": {
+"pass_cmp": 5,
+"pass_yds": 27
+},
+"Jahmyr Gibbs": {
+"rush_att": 5,
+"rush_yds": 23,
+"rec": 1
+},
+"Jameson Williams": {
+"rec": 1,
+"rec_yds": 9
+},
+"Malik Nabers": {
+"rec": 1,
+"rec_yds": 9
+},
+"Isaiah Likely": {},
+"Malachi Fields": {}
+},
+"kickers": {
+"Jake Bates": {
+"fg_made_dist": [],
+"fg_missed_dist": [
+45
+],
+"xp_made": 0,
+"xp_missed": 0
+},
+"Ben Sauls": {
+"fg_made_dist": [],
+"fg_missed_dist": [],
+"xp_made": 0,
+"xp_missed": 0
+}
+},
+"defenses": {
+"NYG": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+},
+"DET": {
+"sacks": 0,
+"int": 0,
+"fum_rec": 0,
+"safeties": 0,
+"def_st_td_lengths": []
+}
+},
+"src": "ESPN"
+}
