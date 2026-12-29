@@ -1,6 +1,6 @@
 {
 "status": "live",
-"clock": "Q4 3:10",
+"clock": "Q4 0:28",
 "score": {
 "DET": 17,
 "NYG": 10
@@ -8,15 +8,15 @@
 "players": {
 "Jared Goff": {
 "pass_cmp": 24,
-"pass_yds": 276,
+"pass_yds": 275,
 "fl": 1,
 "pass_td_lengths": [
 4
 ]
 },
 "Jahmyr Gibbs": {
-"rush_att": 24,
-"rush_yds": 93,
+"rush_att": 25,
+"rush_yds": 94,
 "rec": 4,
 "rec_yds": 10,
 "fl": 1,
@@ -40,8 +40,8 @@
 "rec_yds": 34
 },
 "Isaiah Likely": {
-"rec": 4,
-"rec_yds": 62,
+"rec": 5,
+"rec_yds": 70,
 "rec_td_lengths": [
 40
 ]
@@ -82,7 +82,7 @@
 "def_st_td_lengths": []
 },
 "DET": {
-"sacks": 0,
+"sacks": 2,
 "int": 0,
 "fum_rec": 0,
 "safeties": 0,
