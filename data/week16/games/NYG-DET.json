@@ -1,29 +1,39 @@
 {
 "status": "live",
-"clock": "Q2 14:04",
+"clock": "Q2 7:41",
 "score": {
-"DET": 0,
+"DET": 7,
 "NYG": 0
 },
 "players": {
 "Jared Goff": {
-"pass_cmp": 6,
-"pass_yds": 37
+"pass_cmp": 11,
+"pass_yds": 114,
+"pass_td_lengths": [
+4
+]
 },
 "Jahmyr Gibbs": {
-"rush_att": 6,
-"rush_yds": 24,
-"rec": 1
+"rush_att": 8,
+"rush_yds": 27,
+"rec": 3,
+"rec_yds": 2,
+"rec_td_lengths": [
+4
+]
 },
 "Jameson Williams": {
-"rec": 1,
-"rec_yds": 9
+"rec": 3,
+"rec_yds": 54
 },
 "Malik Nabers": {
 "rec": 1,
 "rec_yds": 10
 },
-"Isaiah Likely": {},
+"Isaiah Likely": {
+"rec": 1,
+"rec_yds": 3
+},
 "Malachi Fields": {}
 },
 "kickers": {
@@ -32,7 +42,7 @@
 "fg_missed_dist": [
 45
 ],
-"xp_made": 0,
+"xp_made": 1,
 "xp_missed": 0
 },
 "Ben Sauls": {
